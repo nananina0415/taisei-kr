@@ -6,6 +6,10 @@
 #include "lib/hash.glslh"
 #include "interface/particle_emitter.glslh"
 
+#ifdef BACKEND_GLES20
+#include "lib/instancing_gles20.glslh"
+#endif
+
 const float min_scale = 0.8;
 const float max_scale = 1.0;
 const float min_shrink = 0.2;
@@ -22,7 +26,12 @@ const vec3 v_up = vec3(0, -1, 0);
 
 void main(void) {
 	// instance seed is used to seed the time offset of this instance
+#ifdef BACKEND_GLES20
+	// GLES 2.0에는 gl_InstanceID가 없어 백엔드의 인스턴싱 흉내가 주는 번호를 쓴다
+	vec3 instance_seed = vec3(seed, float(R_INSTANCE_ID));
+#else
 	vec3 instance_seed = vec3(seed, float(gl_InstanceID));
+#endif
 	float t = hash13(instance_seed) + time;
 
 	// particle seed is used to seed the random properties of this particle

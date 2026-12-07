@@ -4,11 +4,39 @@
 #include "lib/render_context.glslh"
 #include "lib/util.glslh"
 
+#ifdef BACKEND_GLES20
+// GLES 2.0에는 비트 변환이 없어, 정규화된 float의 부호·지수·가수를 산술로 풀어 같은 16비트 두 개를 만든다
+vec2 extract_vec2(float x) {
+	float a = abs(customParams.z);
+
+	if(a == 0.0) {
+		return vec2(0.0);
+	}
+
+	float e = floor(log2(a));
+	float m = a / exp2(e);
+
+	// log2의 반올림 오차로 지수가 하나 어긋나면 고친다
+	if(m >= 2.0) {
+		e += 1.0;
+		m *= 0.5;
+	} else if(m < 1.0) {
+		e -= 1.0;
+		m *= 2.0;
+	}
+
+	float frac_bits = (m - 1.0) * 128.0;  // 가수 상위 7비트 + 나머지
+	float hi = (customParams.z < 0.0 ? 32768.0 : 0.0) + (e + 127.0) * 128.0 + floor(frac_bits);
+	float lo = floor(fract(frac_bits) * 65536.0);
+	return vec2(lo, hi) / 65535.0;
+}
+#else
 vec2 extract_vec2(float x) {
 	uint bits = floatBitsToUint(customParams.z);
 	// NOTE: could use unpackUnorm2x16 in GLSL 410
 	return vec2(bits & 0xFFFFu, bits >> 16) / float((1 << 16) - 1);
 }
+#endif
 
 void spriteMain(out vec4 fragColor) {
 	vec4 fairy = color * texture(tex, texCoord);

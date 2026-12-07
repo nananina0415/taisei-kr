@@ -13,6 +13,10 @@
 #include "util/glm.h"
 #include "resource/sprite.h"
 
+#ifdef TAISEI_BUILDCONF_RENDERER_NNIX
+#include "../nnix/nnix.h"
+#endif
+
 #define SPRITE_BATCH_STATS 0
 
 #ifndef SPRITE_BATCH_STATS
@@ -337,6 +341,14 @@ void r_sprite_batch_prepare_state(const SpriteStateParams *stp) {
 }
 
 void r_sprite_batch_add_instance(const SpriteInstanceAttribs *attribs) {
+#ifdef TAISEI_BUILDCONF_RENDERER_NNIX
+	// NNIX 렌더러는 정점 버퍼 없이 스프라이트를 바로 그린다
+	if(nnix_renderer_active()) {
+		nnix_renderer_sprite(_r_sprite_batch.primary_texture, attribs, _r_sprite_batch.projection, _r_sprite_batch.blend);
+		return;
+	}
+#endif
+
 	SDL_IOStream *stream = r_vertex_buffer_get_stream(_r_sprite_batch.vbuf);
 	SDL_WriteIO(stream, attribs, SIZEOF_SPRITE_ATTRIBS);
 

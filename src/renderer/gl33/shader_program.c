@@ -479,6 +479,12 @@ ShaderProgram *gl33_shader_program_link(uint num_objects, ShaderObject *shobjs[n
 	for(int i = 0; i < num_objects; ++i) {
 		ShaderObject *shobj = shobjs[i];
 		glAttachShader(prog->gl_handle, shobj->gl_handle);
+
+		// 정점 속성 위치를 셰이더에 쓸 수 없는 GLSL이면 반사 정보의 위치로 묶는다
+		for(uint b = 0; b < shobj->num_attrib_bindings; ++b) {
+			GL33AttribBinding *binding = shobj->attrib_bindings + b;
+			glBindAttribLocation(prog->gl_handle, binding->location, binding->name);
+		}
 	}
 
 	glLinkProgram(prog->gl_handle);
@@ -498,6 +504,10 @@ ShaderProgram *gl33_shader_program_link(uint num_objects, ShaderObject *shobjs[n
 		gl33_shader_program_destroy(prog);
 		return NULL;
 	}
+
+	// 셰이더 쪽 이름은 shader/lib/instancing_gles20.glslh
+	prog->instancing_attribs_loc = glGetUniformLocation(prog->gl_handle, "r_instanceAttribs");
+	prog->instancing_base_loc = glGetUniformLocation(prog->gl_handle, "r_instanceBase");
 
 	return prog;
 }

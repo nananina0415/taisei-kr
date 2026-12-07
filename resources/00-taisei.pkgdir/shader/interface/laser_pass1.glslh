@@ -6,8 +6,15 @@
 
 #ifdef VERT_STAGE
 ATTRIBUTE(0) vec3 position;
+#ifdef BACKEND_GLES20
+// GLES 2.0에는 인스턴스 속성이 없어 백엔드가 uniform 배열로 넘긴다(위치 번호는 아래 ATTRIBUTE와 같다)
+#include "../lib/instancing_gles20.glslh"
+#define instance_posAB          R_INSTANCE_ATTR(1)
+#define instance_widthAB_timeAB R_INSTANCE_ATTR(2)
+#else
 ATTRIBUTE(1) vec4 instance_posAB;
 ATTRIBUTE(2) vec4 instance_widthAB_timeAB;
+#endif
 #endif
 
 #ifdef FRAG_STAGE

@@ -299,6 +299,29 @@ static void apply_swizzle_mask(GLenum gl_target, SwizzleMask *mask) {
 	apply_swizzle(gl_target, GL_TEXTURE_SWIZZLE_A, mask->a);
 }
 
+// GL_TEXTURE_MAX_LEVEL이 없는 GL(ES 2.0)에서는 밉맵이 1단계인 텍스처에 밉맵 축소 필터를 쓰면
+// 텍스처가 불완전해져 검게 나온다. 그때는 밉맵을 쓰지 않는 필터로 바꾼다
+static GLint gl33_min_filter(Texture *tex, TextureFilterMode fmin) {
+	if(tex->params.mipmaps <= 1 && !r_supports(RFEAT_PARTIAL_MIPMAPS)) {
+		switch(fmin) {
+			case TEX_FILTER_LINEAR_MIPMAP_NEAREST:
+			case TEX_FILTER_LINEAR_MIPMAP_LINEAR:
+				fmin = TEX_FILTER_LINEAR;
+				break;
+
+			case TEX_FILTER_NEAREST_MIPMAP_NEAREST:
+			case TEX_FILTER_NEAREST_MIPMAP_LINEAR:
+				fmin = TEX_FILTER_NEAREST;
+				break;
+
+			default:
+				break;
+		}
+	}
+
+	return r_filter_to_gl_filter(fmin, tex->fmt_info);
+}
+
 Texture *gl33_texture_create(const TextureParams *params) {
 	auto tex = ALLOC(Texture, { .params = *params });
 	TextureParams *p = &tex->params;
@@ -371,7 +394,7 @@ Texture *gl33_texture_create(const TextureParams *params) {
 
 	glTexParameteri(gl_target, GL_TEXTURE_WRAP_S, r_wrap_to_gl_wrap(p->wrap.s));
 	glTexParameteri(gl_target, GL_TEXTURE_WRAP_T, r_wrap_to_gl_wrap(p->wrap.t));
-	glTexParameteri(gl_target, GL_TEXTURE_MIN_FILTER, r_filter_to_gl_filter(p->filter.min, tex->fmt_info));
+	glTexParameteri(gl_target, GL_TEXTURE_MIN_FILTER, gl33_min_filter(tex, p->filter.min));
 	glTexParameteri(gl_target, GL_TEXTURE_MAG_FILTER, r_filter_to_gl_filter(p->filter.mag, tex->fmt_info));
 
 	apply_swizzle_mask(gl_target, &tex->params.swizzle);
@@ -424,7 +447,7 @@ void gl33_texture_set_filter(Texture *tex, TextureFilterMode fmin, TextureFilter
 		gl33_bind_texture(tex, 0, -1);
 		gl33_sync_texunit(tex->binding_unit, false, true);
 		tex->params.filter.min = fmin;
-		glTexParameteri(tex->bind_target, GL_TEXTURE_MIN_FILTER, r_filter_to_gl_filter(fmin, tex->fmt_info));
+		glTexParameteri(tex->bind_target, GL_TEXTURE_MIN_FILTER, gl33_min_filter(tex, fmin));
 	}
 
 	if(tex->params.filter.mag != fmag) {

@@ -1,0 +1,28 @@
+#ifndef INSTANCING_GLES20_H
+#define INSTANCING_GLES20_H
+
+/*
+ * OpenGL ES 2.0 백엔드(gles20)의 인스턴싱 흉내.
+ * 백엔드가 인스턴스 속성을 위치(location)별로 uniform 배열 r_instanceAttribs에 넣고,
+ * 기본 도형을 복제해 정점마다 묶음 안의 인스턴스 번호(r_instanceIndex)를 붙여 그린다.
+ * 값은 src/renderer/gles20/instancing.h와 같아야 한다.
+ */
+
+#include "defs.glslh"
+
+#define R_INSTANCE_SLOTS 16
+#define R_INSTANCE_BATCH 24
+
+#ifdef VERT_STAGE
+ATTRIBUTE(7) float r_instanceIndex;
+#endif
+
+// 묶음의 첫 인스턴스 번호(gl_InstanceID 대신)
+UNIFORM(530) int r_instanceBase;
+UNIFORM(531) vec4 r_instanceAttribs[R_INSTANCE_SLOTS * R_INSTANCE_BATCH];
+
+// 위치 loc의 인스턴스 속성(vec4)
+#define R_INSTANCE_ATTR(loc) (r_instanceAttribs[int(r_instanceIndex) * R_INSTANCE_SLOTS + (loc)])
+#define R_INSTANCE_ID (r_instanceBase + int(r_instanceIndex))
+
+#endif

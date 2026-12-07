@@ -116,7 +116,8 @@ static void gl33_vertex_array_update_layout(VertexArray *varr) {
 		if(HAVE_GL_FUNC(glVertexAttribDivisor)) {
 			glVertexAttribDivisor(i, a->spec.divisor);
 		} else if(a->spec.divisor != 0) {
-			log_fatal("Renderer backend does not support instance attributes");
+			// 인스턴스 속성이 없는 GL(ES 2.0)에서는 gles20의 인스턴싱 흉내가 uniform으로 넘기므로 배열로 쓰지 않는다
+			glDisableVertexAttribArray(i);
 		}
 
 		DIAGNOSTIC(pop)

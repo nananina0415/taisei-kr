@@ -128,7 +128,7 @@ option(
 option(
     'r_default',
     type : 'combo',
-    choices : ['auto', 'gl33', 'gles30', 'sdlgpu', 'null'],
+    choices : ['auto', 'gl33', 'gles30', 'gles20', 'sdlgpu', 'null', 'nnix'],
     description : 'Which rendering backend to use by default'
 )
 
@@ -149,6 +149,13 @@ option(
 )
 
 option(
+    'r_gles20',
+    type : 'feature',
+    value : 'disabled',
+    description : 'OpenGL ES 2.0 렌더러를 빌드한다(라즈베리 파이 3 등 ES 2.0만 되는 GPU용, 셰이더 변환기가 필요하다)'
+)
+
+option(
     'r_sdlgpu',
     type : 'feature',
     value : 'auto',
@@ -162,6 +169,13 @@ option(
     value : 'auto',
     deprecated : {'true' : 'enabled', 'false' : 'disabled'},
     description : 'Build the no-op renderer (nothing is displayed). Required for --verify-replay to work properly'
+)
+
+option(
+    'r_nnix',
+    type : 'feature',
+    value : 'disabled',
+    description : 'NNIX 소프트웨어 렌더러를 빌드한다(NNIX on PI·MMIX 전용, NNIX 커널 API가 필요하다)'
 )
 
 option(

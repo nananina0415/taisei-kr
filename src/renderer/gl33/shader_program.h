@@ -18,6 +18,9 @@
 
 struct ShaderProgram {
 	GLuint gl_handle;
+	// 인스턴싱 흉내(gles20)용 uniform 위치. 없으면 -1
+	GLint instancing_attribs_loc;
+	GLint instancing_base_loc;
 	ht_str2ptr_t uniforms;
 	Uniform *magic_uniforms[NUM_MAGIC_UNIFORMS];
 	char debug_label[R_DEBUG_LABEL_SIZE];

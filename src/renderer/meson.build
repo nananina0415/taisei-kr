@@ -8,7 +8,11 @@ renderer_opts = {
     'gles30' : get_option('r_gles30').disable_auto_if(
         not (shader_transpiler_enabled or transpile_glsl)),
     'sdlgpu' : get_option('r_sdlgpu').disable_auto_if(not shader_transpiler_enabled),
+    # ESSL 1.00 셰이더는 런타임 변환기로만 만든다
+    'gles20' : get_option('r_gles20').require(shader_transpiler_enabled,
+        error_message : 'The OpenGL ES 2.0 renderer requires shader_transpiler'),
     'null' : get_option('r_null'),
+    'nnix' : get_option('r_nnix'),
 }
 
 default_renderer = get_option('r_default')
@@ -52,10 +56,12 @@ enabled_renderers = []
 
 # NOTE: Order matters here.
 subdir('null')
+subdir('nnix')
 subdir('glcommon')
 subdir('gl33')
 subdir('glescommon')
 subdir('gles30')
+subdir('gles20')
 subdir('sdlgpu')
 
 included_deps = []
@@ -93,8 +99,9 @@ r_fallbacks_macro = ' '.join(r_fallbacks_macro)
 config.set('TAISEI_BUILDCONF_RENDERER_BACKENDS', r_macro)
 config.set('TAISEI_BUILDCONF_RENDERER_FALLBACK_BACKENDS', r_fallbacks_macro)
 config.set('TAISEI_BUILDCONF_RENDERER_DEFAULT', default_renderer)
+config.set('TAISEI_BUILDCONF_RENDERER_NNIX', renderer_opts['nnix'].allowed())
 
-have_gles_renderer = renderer_opts['gles30'].allowed()
+have_gles_renderer = renderer_opts['gles30'].allowed() or renderer_opts['gles20'].allowed()
 
 if angle_enabled and not have_gles_renderer
     error('An OpenGL ES renderer is required to use ANGLE. ' +

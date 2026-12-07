@@ -52,6 +52,15 @@ static struct {
 		FramedumpSource source;
 	} framedump;
 
+	// 렌더러 비교용: 지정한 스테이지 프레임(global.frames)의 화면을 저장하고 끝낸다(TAISEI_CAPTURE_FRAMES)
+	struct {
+		char *name_prefix;
+		uint *frames;
+		uint num_frames;
+		uint next;
+		int quit_countdown;
+	} capture;
+
 	SDL_DisplayID *displays;
 	int num_displays;
 } video;
@@ -68,6 +77,7 @@ typedef struct ScreenshotTaskData {
 	char *dest_path;     // NULL if in framedump mode
 	Pixmap image;
 	uint32_t frame_num;  // for framedump mode only
+	const char *name_prefix;  // framedump·capture 모드의 파일 이름 앞부분(OS 경로)
 } ScreenshotTaskData;
 
 #define VIDEO_MIN_SIZE_FACTOR 0.8
@@ -741,9 +751,9 @@ static void *video_screenshot_task(void *arg) {
 				log_info("Saved screenshot as %s", vfs_repr(tdata->dest_path, true, &STRBUF(s)));
 			}
 		}
-	} else {  // framedump mode
-		char buf[video.framedump.name_prefix_len + FRAMEDUMP_FILENAME_EXTRA_BUFSIZE];
-		snprintf(buf, sizeof(buf), "%s" FRAMEDUMP_FILENAME_FORMAT, video.framedump.name_prefix, tdata->frame_num);
+	} else {  // framedump·capture mode
+		char buf[strlen(tdata->name_prefix) + FRAMEDUMP_FILENAME_EXTRA_BUFSIZE];
+		snprintf(buf, sizeof(buf), "%s" FRAMEDUMP_FILENAME_FORMAT, tdata->name_prefix, tdata->frame_num);
 
 		SDL_IOStream *stream = SDL_IOFromFile(buf, "wb");
 
@@ -845,9 +855,45 @@ static void video_take_framedump(void) {
 
 	auto tdata = ALLOC(ScreenshotTaskData);
 	tdata->frame_num = video.framedump.frame_count++;
+	tdata->name_prefix = video.framedump.name_prefix;
 
 	// TODO/FIXME: somehow make sure we aren't reading a stale frame here?
 	video_read_framebuffer(fb, attachment, tdata, video_take_screenshot_callback);
+}
+
+static void video_capture_frame(void) {
+	if(video.capture.quit_countdown > 0) {
+		if(--video.capture.quit_countdown == 0) {
+			log_info("Frame capture finished");
+			taisei_quit();
+		}
+		return;
+	}
+
+	if(!stage_draw_is_initialized() || video.capture.next >= video.capture.num_frames) {
+		return;
+	}
+
+	uint target = video.capture.frames[video.capture.next];
+
+	if(global.frames < target) {
+		return;
+	}
+
+	if(global.frames > target) {
+		// 이 렌더러가 프레임을 건너뛰었다(비교할 수 없으므로 알리고 다음으로 넘어간다)
+		log_warn("Frame capture: stage frame %u was not rendered (now %i)", target, global.frames);
+	} else {
+		auto tdata = ALLOC(ScreenshotTaskData);
+		tdata->frame_num = target;
+		tdata->name_prefix = video.capture.name_prefix;
+		video_read_framebuffer(NULL, FRAMEBUFFER_ATTACH_NONE, tdata, video_take_screenshot_callback);
+	}
+
+	if(++video.capture.next >= video.capture.num_frames) {
+		// 저장 작업이 끝날 시간을 두고 끝낸다
+		video.capture.quit_countdown = 60;
+	}
 }
 
 bool video_is_resizable(void) {
@@ -1003,6 +1049,41 @@ static void video_init_framedump(void) {
 	memcpy(video.framedump.name_prefix, framedump_dir, video.framedump.name_prefix_len);
 }
 
+// TAISEI_CAPTURE_FRAMES="파일 이름 앞부분;프레임,프레임,..." (프레임은 오름차순, 스테이지 프레임 global.frames)
+static void video_init_capture(void) {
+	const char *spec = env_get("TAISEI_CAPTURE_FRAMES", NULL);
+
+	if(spec == NULL || !*spec) {
+		return;
+	}
+
+	const char *sep = strchr(spec, ';');
+
+	if(!sep) {
+		log_error("TAISEI_CAPTURE_FRAMES: expected \"prefix;frame,frame,...\"");
+		return;
+	}
+
+	size_t prefix_len = sep - spec;
+	video.capture.name_prefix = mem_alloc(prefix_len + 1);
+	memcpy(video.capture.name_prefix, spec, prefix_len);
+
+	for(const char *p = sep + 1; *p;) {
+		char *end;
+		unsigned long f = strtoul(p, &end, 10);
+
+		if(end == p) {
+			break;
+		}
+
+		video.capture.frames = mem_realloc(video.capture.frames, sizeof(uint) * (video.capture.num_frames + 1));
+		video.capture.frames[video.capture.num_frames++] = f;
+		p = (*end == ',') ? end + 1 : end;
+	}
+
+	log_info("Frame capture: %u frames into %s*", video.capture.num_frames, video.capture.name_prefix);
+}
+
 void video_init(const VideoInitParams *params) {
 	video_init_sdl();
 
@@ -1079,6 +1160,7 @@ void video_init(const VideoInitParams *params) {
 	});
 
 	video_init_framedump();
+	video_init_capture();
 	log_info("Video subsystem initialized");
 }
 
@@ -1100,6 +1182,8 @@ void video_shutdown(void) {
 	dynarray_free_data(&video.fs_modes);
 	SDL_QuitSubSystem(SDL_INIT_VIDEO);
 	mem_free(video.framedump.name_prefix);
+	mem_free(video.capture.name_prefix);
+	mem_free(video.capture.frames);
 }
 
 Framebuffer *video_get_screen_framebuffer(void) {
@@ -1128,6 +1212,10 @@ void video_finish_frame(void) {
 
 	if(video.framedump.name_prefix) {
 		video_take_framedump();
+	}
+
+	if(video.capture.name_prefix) {
+		video_capture_frame();
 	}
 }
 

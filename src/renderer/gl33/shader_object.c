@@ -8,6 +8,7 @@
 
 #include "shader_object.h"
 
+#include "../common/shaderlib/reflect.h"
 #include "../glcommon/debug.h"
 #include "../glcommon/shaders.h"
 
@@ -20,8 +21,19 @@ bool gl33_shader_language_supported(const ShaderLangInfo *lang, SPIRVTranspileOp
 		});
 
 		if(transpile_opts) {
+			const ShaderLangInfo *target = &dynarray_get(&glcommon_shader_lang_table, 0);
 			transpile_opts->compile.target = SPIRV_TARGET_OPENGL_450;
-			transpile_opts->decompile.lang = &dynarray_get(&glcommon_shader_lang_table, 0);
+			transpile_opts->decompile.lang = target;
+
+			// ESSL 3.00·GLSL 3.30 미만은 정점 속성 위치를 셰이더에 쓸 수 없다.
+			// 반사 정보로 이름·위치를 받아 링크 전에 묶는다(gl33_shader_program_link)
+			GLSLVersion v = target->glsl.version;
+			if(target->lang == SHLANG_GLSL && (
+				(v.profile == GLSL_PROFILE_ES && v.version < 300) ||
+				(v.profile != GLSL_PROFILE_ES && v.version < 330)
+			)) {
+				transpile_opts->decompile.reflect = true;
+			}
 		}
 
 		return false;
@@ -107,6 +119,19 @@ ShaderObject *gl33_shader_object_compile(ShaderSource *source) {
 		});
 
 		snprintf(shobj->debug_label, sizeof(shobj->debug_label), "Shader object #%i", gl_handle);
+
+		if(source->stage == SHADER_STAGE_VERTEX && source->reflection && source->reflection->num_inputs) {
+			const ShaderReflection *r = source->reflection;
+			shobj->num_attrib_bindings = r->num_inputs;
+			shobj->attrib_bindings = ALLOC_ARRAY(r->num_inputs, GL33AttribBinding);
+
+			for(uint i = 0; i < r->num_inputs; ++i) {
+				shobj->attrib_bindings[i] = (GL33AttribBinding) {
+					.name = mem_strdup(r->inputs[i].name),
+					.location = r->inputs[i].location,
+				};
+			}
+		}
 	} else {
 		glDeleteShader(gl_handle);
 	}
@@ -114,8 +139,19 @@ ShaderObject *gl33_shader_object_compile(ShaderSource *source) {
 	return shobj;
 }
 
+static void free_attrib_bindings(ShaderObject *shobj) {
+	for(uint i = 0; i < shobj->num_attrib_bindings; ++i) {
+		mem_free(shobj->attrib_bindings[i].name);
+	}
+
+	mem_free(shobj->attrib_bindings);
+	shobj->attrib_bindings = NULL;
+	shobj->num_attrib_bindings = 0;
+}
+
 void gl33_shader_object_destroy(ShaderObject *shobj) {
 	glDeleteShader(shobj->gl_handle);
+	free_attrib_bindings(shobj);
 	mem_free(shobj);
 }
 
@@ -134,6 +170,7 @@ bool gl33_shader_object_transfer(ShaderObject *dst, ShaderObject *src) {
 	}
 
 	glDeleteShader(dst->gl_handle);
+	free_attrib_bindings(dst);
 
 	*dst = *src;
 	mem_free(src);

@@ -32,6 +32,16 @@
 // are always disabled.
 
 // Sorry, no line continuations in glsl 330…
+#ifdef BACKEND_GLES20
+// GLES 2.0(ESSL 1.00)에는 비트 연산이 없어, uniform 마스크의 기능 비트(2의 거듭제곱)는 산술로 검사한다.
+// 상수끼리의 &는 SPIR-V로 바꿀 때 미리 계산된다
+bool pbr_feature_bit(int mask, int bit) {
+	return mod(floor(float(mask) / float(bit)), 2.0) >= 1.0;
+}
+
+#define PBR_FEATURE_ENABLED(feature, features_mask) (bool((feature) & (PBR_UNCONDITIONAL_FEATURES)) || (bool((feature) & (PBR_CONDITIONAL_FEATURES)) && pbr_feature_bit(features_mask, feature)))
+#else
 #define PBR_FEATURE_ENABLED(feature, features_mask) (bool((feature) & (PBR_UNCONDITIONAL_FEATURES)) || (bool((feature) & (PBR_CONDITIONAL_FEATURES)) && bool((feature) & (features_mask))))
+#endif
 
 #endif

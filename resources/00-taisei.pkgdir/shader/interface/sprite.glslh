@@ -16,6 +16,16 @@ ATTRIBUTE(3) vec4  vertTangent;
 /*
  * Per-instance attributes
  */
+#ifdef BACKEND_GLES20
+// GLES 2.0에는 인스턴스 속성이 없어 백엔드가 uniform 배열로 넘긴다(위치 번호는 아래 ATTRIBUTE와 같다)
+#include "../lib/instancing_gles20.glslh"
+#define spriteVMTransform  mat4(R_INSTANCE_ATTR(4), R_INSTANCE_ATTR(5), R_INSTANCE_ATTR(6), R_INSTANCE_ATTR(7))
+#define spriteRGBA         R_INSTANCE_ATTR(8)
+#define spriteCustomVec    R_INSTANCE_ATTR(9)
+#define spriteCustomMatrix mat4(R_INSTANCE_ATTR(10), R_INSTANCE_ATTR(11), R_INSTANCE_ATTR(12), R_INSTANCE_ATTR(13))
+#define spriteTexRegion    R_INSTANCE_ATTR(14)
+#define spriteDimensions   (R_INSTANCE_ATTR(15).xy)
+#else
 ATTRIBUTE(4)   mat4  spriteVMTransform;
 // 5
 // 6
@@ -28,6 +38,7 @@ ATTRIBUTE(10)  mat4  spriteCustomMatrix;
 // 13
 ATTRIBUTE(14)  vec4  spriteTexRegion;
 ATTRIBUTE(15)  vec2  spriteDimensions;
+#endif
 #endif
 
 #ifdef FRAG_STAGE
