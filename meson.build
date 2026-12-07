@@ -79,6 +79,8 @@ subdir('scripts')
 
 config = configuration_data()
 
+nnix_pi_dir = meson.get_external_property('nnix_pi_dir', '')
+
 taisei_c_args = [
     '-Wall',
 
@@ -267,6 +269,18 @@ taisei_deps = [
 taisei_deps_linkwhole = [
     dep_m_linkwhole
 ]
+
+if nnix_pi_dir != ''
+    config.set('TAISEI_BUILDCONF_NNIX_PI', 1)
+    taisei_deps += declare_dependency(
+        include_directories : include_directories(meson.get_external_property('nnix_pi_include_dirs')),
+    )
+    # NNIX 런타임의 커널 audio_init과 타이세이의 오디오 백엔드 초기화 심볼을 구분한다.
+    taisei_c_args += '-Daudio_init=taisei_audio_init'
+    if meson.get_external_property('nnix_pi_kmsdrm', false)
+        taisei_c_args += '-DNNIX_PI_KMSDRM'
+    endif
+endif
 
 if host_machine.system() == 'windows'
     taisei_deps += cc.find_library('shlwapi')

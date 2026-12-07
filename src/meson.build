@@ -478,6 +478,16 @@ else
         link_with : libtaisei,
     )
 
+    if nnix_pi_dir != ''
+        taisei_main_src += files(nnix_pi_dir / 'platform.c')
+        taisei_link_args += [
+            '-Wl,--wrap=main,--wrap=exit,--wrap=SDL_PumpEvents',
+            meson.get_external_property('nnix_pi_runtime'),
+            '-L' + (meson.get_external_property('nnix_pi_sysroot') / 'usr/lib'),
+            '-lasound', '-lunwind', '-pthread', '-ldl', '-lm',
+        ]
+    endif
+
     have_taisei_exe = true
     taisei = executable(taisei_basename, taisei_main_src,
         dependencies : stages_live_reload ? libtaisei_dep.as_link_whole() : libtaisei_dep,

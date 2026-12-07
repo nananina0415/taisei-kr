@@ -173,6 +173,13 @@ static bool init_audio_device(SDL_AudioSpec *spec, SDL_AudioStreamCallback callb
 
 	int want_bufsize = config_get_int(CONFIG_MIXER_CHUNKSIZE);
 
+#ifdef TAISEI_BUILDCONF_NNIX_PI
+	// 파이에서는 시작 리소스를 읽을 때 오디오 스레드가 늦어질 여유를 버퍼에 둔다.
+	if(want_bufsize == CONFIG_CHUNKSIZE_DEFAULT) {
+		want_bufsize = 1024;
+	}
+#endif
+
 	char buf[32];
 	snprintf(buf, sizeof(buf), "%d", want_bufsize);
 	SDL_SetHint(SDL_HINT_AUDIO_DEVICE_SAMPLE_FRAMES, buf);

@@ -38,5 +38,37 @@ if host_machine.system() == 'emscripten'
     sdl3_options.add_cmake_defines({ 'EMSCRIPTEN' : true })
 endif
 
+if meson.get_external_property('nnix_pi_dir', '') != ''
+    # 파이의 HDMI 오디오는 ALSA로 연다. 조이스틱은 NNIX 런타임을 통해 읽는다.
+    pi_kmsdrm = meson.get_external_property('nnix_pi_kmsdrm', false)
+    sdl3_options.add_cmake_defines({
+        'SDL_UNIX_CONSOLE_BUILD' : true,
+        'SDL_AUDIO' : true,
+        'SDL_ALSA' : true,
+        'SDL_PIPEWIRE' : false,
+        'SDL_PULSEAUDIO' : false,
+        'SDL_JACK' : false,
+        'SDL_OSS' : false,
+        'SDL_SNDIO' : false,
+        'SDL_DISKAUDIO' : false,
+        'SDL_DUMMYAUDIO' : false,
+        'SDL_DUMMYVIDEO' : true,
+        'SDL_OFFSCREEN' : false,
+        'SDL_OPENGL' : false,
+        'SDL_OPENGLES' : pi_kmsdrm,
+        'SDL_GPU' : false,
+        'SDL_VULKAN' : false,
+        'SDL_X11' : false,
+        'SDL_WAYLAND' : false,
+        'SDL_KMSDRM' : pi_kmsdrm,
+        'SDL_RPI' : false,
+        'SDL_ROCKCHIP' : false,
+        'SDL_CAMERA' : false,
+        'SDL_HIDAPI' : false,
+        'SDL_JOYSTICK' : false,
+        'SDL_TEST_LIBRARY' : false,
+    })
+endif
+
 sdl3_subproject = cmake.subproject('sdl3', options : sdl3_options)
 sdl3_dep = sdl3_subproject.dependency('SDL3-static')
