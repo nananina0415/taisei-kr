@@ -1,0 +1,6738 @@
+# 타이세이 한국어 번역
+# 이 파일은 타이세이와 같은 라이선스로 배포됩니다.
+msgid ""
+msgstr ""
+"Project-Id-Version: taisei\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 01:49+0900\n"
+"PO-Revision-Date: 2026-12-07 00:00+0900\n"
+"Last-Translator: Taisei Korean contributors\n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/boss.c:434
+msgid "~ Spell Card Attack! ~"
+msgstr "~ 스펠 카드 발동! ~"
+
+#: src/boss.c:999
+msgid "Spell Card failed…"
+msgstr "스펠 카드 획득 실패…"
+
+#: src/boss.c:999
+msgid "Spell Card captured!"
+msgstr "스펠 카드 획득!"
+
+#: src/boss.c:1009
+msgid "Clear bonus"
+msgstr "클리어 보너스"
+
+#: src/boss.c:1010
+msgid "Time bonus"
+msgstr "시간 보너스"
+
+#: src/boss.c:1011
+msgid "Survival bonus"
+msgstr "생존 보너스"
+
+#: src/boss.c:1012
+msgid "Endurance bonus"
+msgstr "버티기 보너스"
+
+#: src/boss.c:1014
+msgid "Diff. multiplier"
+msgstr "난이도 배율"
+
+#: src/boss.c:1015 src/stagedraw.c:2028
+msgid "Total"
+msgstr "합계"
+
+#: src/boss.c:1027 src/difficulty.c:21
+msgid "Normal"
+msgstr "보통"
+
+#: src/boss.c:1028
+msgid "Survival"
+msgstr "생존"
+
+#: src/boss.c:1029
+msgid "Extra"
+msgstr "엑스트라"
+
+#: src/boss.c:1030
+msgid "Move"
+msgstr "이동"
+
+#: src/boss.c:1031 src/difficulty.c:41 src/gamepad.c:965 src/gamepad.c:976
+#: src/menu/options.c:1424
+msgid "Unknown"
+msgstr "알 수 없음"
+
+#: src/camcontrol.c:211
+msgid "Mouse input disabled "
+msgstr "마우스 입력 꺼짐 "
+
+#: src/credits.c:73
+msgid ""
+"Taisei Project\n"
+"brought to you by…"
+msgstr ""
+"타이세이 프로젝트\n"
+"함께한 사람들…"
+
+#: src/credits.c:163
+msgid "Special Thanks"
+msgstr "특별히 감사드리는 분들"
+
+#: src/credits.c:210
+#, c-format
+msgid ""
+"Visit Us\n"
+"%s\n"
+"\n"
+"And join our Discord server\n"
+"%s"
+msgstr ""
+"홈페이지\n"
+"%s\n"
+"\n"
+"디스코드 서버에도 놀러 오세요\n"
+"%s"
+
+#: src/credits.c:222
+msgid ""
+"*\n"
+"And don't forget to take it easy!"
+msgstr ""
+"*\n"
+"느긋하게 즐기는 것도 잊지 마세요!"
+
+#: src/cutscenes/cutscene.c:376
+#, c-format
+msgid "“%s”"
+msgstr "“%s”"
+
+#: src/cutscenes/intro.inc.h:2
+msgid "Introduction"
+msgstr "서장"
+
+#: src/cutscenes/intro.inc.h:7 src/cutscenes/reimu_bad_end.inc.h:7
+msgid "— The Hakurei Shrine\n"
+msgstr ""
+"— 하쿠레이 신사\n"
+
+#: src/cutscenes/intro.inc.h:8 src/cutscenes/reimu_bad_end.inc.h:8
+msgid "The shrine at the border of fantasy and reality.\n"
+msgstr ""
+"환상과 현실의 경계에 있는 신사.\n"
+
+#: src/cutscenes/intro.inc.h:9
+msgid ""
+"Three heroines of Gensōkyō sat drinking tea on a calm day at the end of "
+"summer.\n"
+msgstr ""
+"여름이 저물어 가던 어느 고요한 날, 환상향의 세 소녀가 앉아 차를 마시고 있었다.\n"
+
+#: src/cutscenes/intro.inc.h:10
+msgid "There was something unsettling in the air—"
+msgstr "어딘가 불길한 기운이 감돌았다—"
+
+#: src/cutscenes/intro.inc.h:14
+msgid "What’s got ya both so down? Did I mess up the tea?"
+msgstr "둘 다 왜 그렇게 풀 죽었어? 내가 차를 잘못 우렸나?"
+
+#: src/cutscenes/intro.inc.h:15
+msgid ""
+"\n"
+"Reimu and Yōmu shared a knowing glance.\n"
+msgstr ""
+"\n"
+"레이무와 요우무는 서로 뜻이 통한다는 듯 눈을 마주쳤다.\n"
+
+#: src/cutscenes/intro.inc.h:16
+msgid "The tea’s fine. I just feel weird. I can’t put my finger on it."
+msgstr "차는 괜찮아. 그냥 기분이 이상해. 뭐라 콕 집어 말할 수는 없지만."
+
+#: src/cutscenes/intro.inc.h:17
+msgid "I’m feeling something similar, I’m afraid."
+msgstr "저도 비슷한 느낌이 들어요."
+
+#: src/cutscenes/intro.inc.h:21
+msgid "The bells of the shrine tolled outside. Someone had made a donation.\n"
+msgstr ""
+"밖에서 신사의 방울 소리가 울렸다. 누군가 새전을 넣은 모양이었다.\n"
+
+#: src/cutscenes/intro.inc.h:22
+msgid "A minute later, there was another.\n"
+msgstr ""
+"일 분 뒤, 또 누군가가 새전을 넣었다.\n"
+
+#: src/cutscenes/intro.inc.h:23
+msgid "And another."
+msgstr "그러고는 또 한 명."
+
+#: src/cutscenes/intro.inc.h:27
+msgid "Something’s definitely not right…"
+msgstr "아무래도 뭔가 이상해…"
+
+#: src/cutscenes/intro.inc.h:28
+msgid "Isn’t it normally comforting for the shrine to receive donations?"
+msgstr "신사에 새전이 들어오면 보통은 마음이 놓이지 않나요?"
+
+#: src/cutscenes/intro.inc.h:29
+msgid "Normally it *would* be comforting, but…"
+msgstr "보통이라면 *그렇겠지만*…"
+
+#: src/cutscenes/intro.inc.h:33
+msgid ""
+"Outside the shrine, nearly every resident of Yōkai Mountain was lined up one "
+"after another.\n"
+msgstr ""
+"신사 밖에는 요괴의 산 주민이 거의 전부 줄을 서 있었다.\n"
+
+#: src/cutscenes/intro.inc.h:34
+msgid "Everyone seemed vaguely fearful."
+msgstr "다들 어딘지 모르게 겁에 질려 있었다."
+
+#: src/cutscenes/intro.inc.h:38
+msgid "Eh? What’s all this, then?"
+msgstr "어? 이게 다 무슨 일이야?"
+
+#: src/cutscenes/intro.inc.h:39
+msgid "We’ve come to ask a favour."
+msgstr "부탁이 있어서 찾아왔습니다."
+
+#: src/cutscenes/intro.inc.h:40
+msgid "What kinda favour?"
+msgstr "무슨 부탁인데?"
+
+#: src/cutscenes/intro.inc.h:44
+msgid ""
+"A mysterious force was slowly causing yōkai and humans alike to succumb to "
+"an intense feeling of “knowing everything.”\n"
+msgstr ""
+"정체 모를 힘 때문에 요괴와 인간 모두가 차츰 ‘모든 걸 안다’는 강렬한 감각에 빠져들고 있었다.\n"
+
+#: src/cutscenes/intro.inc.h:45
+msgid ""
+"It would start with figuring out trivial problems that they’d been "
+"struggling with - a technical issue with a machine, or coming up with the "
+"perfect newspaper headline.\n"
+msgstr ""
+"처음에는 기계의 고장이나 신문에 딱 맞는 제목처럼, 그동안 고심하던 사소한 문제의 답이 떠올랐다.\n"
+
+#: src/cutscenes/intro.inc.h:46
+msgid ""
+"But as it progressed, they’d become completely enthralled by it, unable to "
+"act rationally.\n"
+msgstr ""
+"하지만 증상이 심해지면 그 감각에 완전히 사로잡혀 이성적으로 행동할 수 없었다.\n"
+
+#: src/cutscenes/intro.inc.h:47
+msgid ""
+"Yōkai Mountain was usually protected by the Moriya shrine maiden, but even "
+"she had been carried away into madness."
+msgstr "평소라면 모리야의 무녀가 요괴의 산을 지켜 줬겠지만, 그녀마저 광기에 휩쓸렸다."
+
+#: src/cutscenes/intro.inc.h:51
+msgid "Sanae just keeps talking about ‘video game consoles.’"
+msgstr "사나에는 계속 ‘게임기’ 얘기만 하고 있어."
+
+#: src/cutscenes/intro.inc.h:52
+msgid "Eh? Like those toys you hook up to TVs, the kind you find at Kōrindō?"
+msgstr "어? 코린도에서 파는, 텔레비전에 연결하는 장난감 말이야?"
+
+#: src/cutscenes/intro.inc.h:53
+msgid ""
+"Right, but she just won’t stop. I’ve seen her excited, but not like this."
+msgstr "맞아, 그런데 멈출 줄을 몰라. 신난 모습은 본 적 있어도 이렇게까지는 처음이야."
+
+#: src/cutscenes/intro.inc.h:57
+msgid "Hmm. Quite fascinating."
+msgstr "흠. 무척 흥미롭군요."
+
+#: src/cutscenes/intro.inc.h:58
+msgid "Where the heck did *you* come from?!"
+msgstr "넌 대체 어디서 튀어나온 거야?!"
+
+#: src/cutscenes/intro.inc.h:59
+msgid ""
+"I couldn’t help overhearing your conversation. Based on my gut feeling, and "
+"what you’ve described, the answer is obvious."
+msgstr "지나가다 이야기를 듣게 됐어요. 제 직감과 여러분 설명을 종합해 보니 답은 뻔하네요."
+
+#: src/cutscenes/intro.inc.h:60
+msgid "Is that so? Care to share it with us?"
+msgstr "그래요? 저희에게도 알려 주실래요?"
+
+#: src/cutscenes/intro.inc.h:64
+msgid ""
+"Some entity on Yōkai Mountain is emitting a powerful eldritch lunacy, likely "
+"in all directions from a singular point, given how indiscriminate it is."
+msgstr "요괴의 산에 있는 무언가가 강력한 이계의 광기를 내뿜고 있어요. 이토록 무차별적인 걸 보면 한 지점에서 사방으로 퍼지는 듯해요."
+
+#: src/cutscenes/intro.inc.h:65
+msgid ""
+"Too much knowledge all at once… mm, mm, it can potentially be fatal, at "
+"least for those with weaker minds."
+msgstr "한꺼번에 너무 많은 지식이라… 흠, 정신력이 약한 사람에겐 치명적일 수도 있겠어요."
+
+#: src/cutscenes/intro.inc.h:66
+msgid "Heh, wanna handle it then, Sumi?"
+msgstr "헤, 그럼 스미레코 네가 맡아 볼래?"
+
+#: src/cutscenes/intro.inc.h:67
+msgid ""
+"A-ah, n-no, you all know the lay of the land better, a-after all, and with "
+"it being such a dire situation—"
+msgstr "아, 아뇨. 아무래도 여러분이 이 근방을 더 잘 아시고, 게다가 이렇게 위급한 상황에 제가—"
+
+#: src/cutscenes/intro.inc.h:71
+msgid ""
+"Yōmu became distracted at the sight of Lady Yuyuko peeking out from behind "
+"the Moriya Gods.\n"
+msgstr ""
+"요우무는 모리야의 두 신 뒤에서 빼꼼 고개를 내민 유유코 님을 보고 정신이 팔렸다.\n"
+
+#: src/cutscenes/intro.inc.h:72
+msgid "Lady Yuyuko, why are you—?"
+msgstr "유유코 님, 어째서 여기—"
+
+#: src/cutscenes/intro.inc.h:73
+msgid ""
+"The spirits seem drawn to Yōkai Mountain as well, as if they long for "
+"something. It’s growing difficult to placate them all…"
+msgstr "무언가를 갈망하는 것처럼 영혼들도 요괴의 산에 이끌리는 모양이야. 모두 달래기가 점점 힘들어져…"
+
+#: src/cutscenes/intro.inc.h:74
+msgid "I see. Shall I investigate as well?"
+msgstr "그렇군요. 저도 조사하러 갈까요?"
+
+#: src/cutscenes/intro.inc.h:75
+msgid "Please do."
+msgstr "그래, 부탁할게."
+
+#: src/cutscenes/intro.inc.h:79
+msgid ""
+"Elsewhere at the shrine, the kappa were all huddled into a group, talking "
+"intensely in hushed tones…\n"
+msgstr ""
+"신사 한쪽에서는 캇파들이 한데 모여 낮은 목소리로 열띤 이야기를 나누고 있었다…\n"
+
+#: src/cutscenes/intro.inc.h:80
+msgid ""
+"And the tengu were furiously scribbling on their notepads, as if they’d just "
+"gotten the scoop of their careers.\n"
+msgstr ""
+"텐구들은 일생일대의 특종을 잡기라도 한 듯 수첩에 정신없이 글을 휘갈겼다.\n"
+
+#: src/cutscenes/intro.inc.h:81
+msgid ""
+"Even here, away from Yōkai Mountain, the effects of the so-called ‘eldritch "
+"lunacy’ seemed to be reaching everyone…"
+msgstr "요괴의 산에서 떨어진 이곳에서도 이른바 ‘이계의 광기’는 모두에게 퍼지고 있는 듯했다…"
+
+#: src/cutscenes/marisa_bad_end.inc.h:2
+msgid "Marisa (Bad Ending)"
+msgstr "마리사 (배드 엔딩)"
+
+#: src/cutscenes/marisa_bad_end.inc.h:7
+#: src/cutscenes/marisa_extra_intro.inc.h:7
+msgid "— The Scarlet Devil Mansion\n"
+msgstr ""
+"— 홍마관\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:8
+msgid "A peculiar western mansion in an eastern wonderland.\n"
+msgstr ""
+"동방의 낙원에 자리한 기묘한 서양식 저택.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:12
+msgid ""
+"A nervous witch sat flipping through endless stacks of books, drinking tea "
+"instead of her usual sake…\n"
+msgstr ""
+"안절부절못하는 마녀가 평소 마시던 술 대신 차를 마시며 겹겹이 쌓인 책을 뒤적였다…\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:13
+msgid "Hey Patchy, do ya got any more books on Magitech?"
+msgstr "파체, 마도 기술에 관한 책 더 없어?"
+
+#: src/cutscenes/marisa_bad_end.inc.h:14
+msgid ""
+"Yes, but I doubt they’ll be of much use. That machine is beyond that subject "
+"entirely."
+msgstr "있긴 한데 별로 도움이 될 것 같진 않아. 그 기계는 그런 기술의 범주를 완전히 벗어났어."
+
+#: src/cutscenes/marisa_bad_end.inc.h:15
+msgid "Ugh, yer probably right, as usual."
+msgstr "으으, 이번에도 네 말이 맞겠지."
+
+#: src/cutscenes/marisa_bad_end.inc.h:19
+msgid "Marisa closed the book and let it slam onto the floor."
+msgstr "마리사는 책을 덮고 바닥에 쿵 떨어뜨렸다."
+
+#: src/cutscenes/marisa_bad_end.inc.h:20
+msgid "Mind your manners! That’s a very old tome!"
+msgstr "조심 좀 해! 아주 오래된 책이란 말이야!"
+
+#: src/cutscenes/marisa_bad_end.inc.h:21
+msgid ""
+"It’s so irritatin’! I thought I solved everything but now that Tower’s just "
+"sittin’ there, ‘n the whole Mountain’s been quarantined…!"
+msgstr "정말 짜증 나! 다 해결한 줄 알았는데 탑은 저렇게 떡하니 버티고 있고, 산 전체는 출입 금지라니…!"
+
+#: src/cutscenes/marisa_bad_end.inc.h:22
+msgid "It just ain’t satisfyin’, y’know?"
+msgstr "이래선 영 개운치가 않잖아, 안 그래?"
+
+#: src/cutscenes/marisa_bad_end.inc.h:26
+msgid "I could destroy it! Make it go BOOM!"
+msgstr "내가 부숴 줄게! 콰쾅 터뜨려 버릴래!"
+
+#: src/cutscenes/marisa_bad_end.inc.h:27
+msgid "Gah! … now what did I say about sneakin’ up on people, Flan?"
+msgstr "으악! …플랑, 남한테 몰래 다가가지 말라고 했지?!"
+
+#: src/cutscenes/marisa_bad_end.inc.h:28
+msgid "Sorry!"
+msgstr "미안!"
+
+#: src/cutscenes/marisa_bad_end.inc.h:29
+msgid "Thank you for the offer, Flandre, but no."
+msgstr "제안은 고마운데 됐어, 플랑드르."
+
+#: src/cutscenes/marisa_bad_end.inc.h:30
+msgid "Awww… how boring…"
+msgstr "에이… 재미없어…"
+
+#: src/cutscenes/marisa_bad_end.inc.h:34
+msgid ""
+"After having tea with the pair of them, Marisa wandered the stacks, looking "
+"for inspiration.\n"
+msgstr ""
+"두 사람과 차를 마신 마리사는 힌트라도 얻을까 싶어 책장 사이를 거닐었다.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:35
+msgid ""
+"Suddenly, she felt as if she'd stepped into a pothole, tripping and falling "
+"flat on her face.\n"
+msgstr ""
+"그러다 갑자기 움푹 팬 데라도 밟은 듯 발이 걸려 앞으로 고꾸라졌다.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:36
+msgid ""
+"When she looked back at the floor, she didn’t see anything except the "
+"expertly-organized rows of immaculate bookshelves.\n"
+msgstr ""
+"바닥을 돌아보니 티 하나 없이 잘 정돈된 책장들 말고는 아무것도 보이지 않았다.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:37
+msgid "Then, she noticed something cold and thin underneath her hand."
+msgstr "그때 손 밑에 차갑고 얇은 것이 닿았다."
+
+#: src/cutscenes/marisa_bad_end.inc.h:41
+msgid ""
+"After some time, she realized it was a ‘Smart Device’ of some kind, like a "
+"handheld computer.\n"
+msgstr ""
+"잠시 살펴보니 휴대용 컴퓨터 같은 일종의 ‘스마트 기기’였다.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:42
+msgid ""
+"This one was far more advanced than any she'd seen from the Outside World, "
+"including that young occultist’s phone.\n"
+msgstr ""
+"그 젊은 오컬트 마니아의 전화기를 포함해서, 바깥 세계에서 본 그 어떤 기기보다도 발전해 있었다.\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:43
+msgid ""
+"It behaved both as a solid and a liquid, able to rapidly change shapes by "
+"applying pressure to certain sides, into different form factors: a phone, a "
+"book, a digital typewriter with a keyboard…\n"
+msgstr ""
+"고체 같기도 하고 액체 같기도 한 이 물건은 특정 면을 누르면 순식간에 전화기, 책, 자판 달린 전자 타자기 등으로 모양이 바뀌었다…\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:44
+msgid ""
+"Once Marisa worked out how to make it display something, the title of a book "
+"appeared on its dim screen…"
+msgstr "마리사가 화면 켜는 법을 알아내자, 희미한 화면 위로 책 제목이 떠올랐다…"
+
+#: src/cutscenes/marisa_bad_end.inc.h:48
+msgid ""
+"Practical & Advanced Computational Applications of the Grand Unified Theory\n"
+"\n"
+msgstr ""
+"대통일 이론의 실용 및 고급 전산 응용\n"
+"\n"
+
+#: src/cutscenes/marisa_bad_end.inc.h:49
+msgid "— by Usami Renko"
+msgstr "— 우사미 렌코 지음"
+
+#: src/cutscenes/marisa_bad_end.inc.h:53 src/cutscenes/reimu_bad_end.inc.h:58
+#: src/cutscenes/youmu_bad_end.inc.h:52
+msgid "— Bad End —"
+msgstr "— 배드 엔드 —"
+
+#: src/cutscenes/marisa_bad_end.inc.h:53 src/cutscenes/reimu_bad_end.inc.h:58
+#: src/cutscenes/youmu_bad_end.inc.h:52
+msgid "Try to reach the end without using a Continue!"
+msgstr "컨티뉴 없이 끝까지 가 보세요!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:2
+msgid "Marisa (Extra Stage Intro)"
+msgstr "마리사 (엑스트라 스테이지 서장)"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:8
+msgid "A haunted western mansion in an eastern wonderland."
+msgstr "동방의 낙원에 자리한 귀신 들린 서양식 저택."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:12
+msgid "I get such a nervous feeling around the newcomers…"
+msgstr "새로 온 애들만 보면 어쩐지 불안해져…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:13
+msgid "They're fine, they're fine! Look at ‘er, isn’t she kinda cute?"
+msgstr "괜찮다니까, 괜찮아! 쟤 좀 봐, 귀엽지 않아?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:14
+msgid "Sure, but… you said you knew them, from another world?"
+msgstr "그래도… 너 다른 세계에서 걔들을 알았다고 했잖아?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:15
+msgid "Well, another me knew another them in another world."
+msgstr "음, 다른 세계에 있던 또 다른 내가 또 다른 걔들을 알았어."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:19
+msgid ""
+"Actually, I kinda saw every possible iteration of myself, spannin’ out over "
+"infinity, folding onto ourselves, kinda like a really incredible katana "
+"gettin’ forged. It was intense!"
+msgstr "실은 무한히 뻗어 나가는 온갖 가능성의 나를 봤어. 굉장한 일본도를 벼리듯 서로 겹겹이 포개졌다니까. 엄청났어!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:20
+msgid "It’s just like you to accidentally see the Time Knife…"
+msgstr "어쩌다 시간의 칼날까지 보고 오다니 너답군…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:21
+msgid "The what-now?"
+msgstr "무슨 칼?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:25
+msgid ""
+"Marisa had just finished accompanying Kurumi to do some ‘service’ on the "
+"Tower of Babel.\n"
+msgstr ""
+"마리사는 쿠루미를 따라 바벨탑을 ‘정비’하고 막 돌아온 참이었다.\n"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:26
+msgid ""
+"Kurumi and Remilia, the mistress of the mansion, were loudly gossiping "
+"amongst themselves off to the side of the library, laughing cheerfully over… "
+"tea?\n"
+msgstr ""
+"쿠루미와 저택의 주인 레밀리아는 도서관 한쪽에서 왁자지껄 수다를 떨고 있었다. 즐겁게 웃으며 마시는 건… 차인가?\n"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:27
+msgid "Marisa hoped it was tea, at least."
+msgstr "차였으면 좋겠다고 마리사는 생각했다."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:31
+msgid "Ah, it’s so nice to have a fresh face around here!"
+msgstr "아, 새 얼굴을 보니 얼마나 좋은지 몰라!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:32
+msgid ""
+"Yeah! It was so boring being around that egghead pseudo-gami all the time."
+msgstr "맞아! 그 잘난 척하는 사이비 신 옆에 붙어 있으려니 지루해 죽는 줄 알았어."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:33
+msgid ""
+"And my younger sister is a tad too reclusive to spend much time with me, "
+"these days…"
+msgstr "매일 방에 틀어박힌 내 동생은 요새 나랑 잘 놀아 주지도 않고…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:34
+msgid "Perhaps we could go out on the town sometime soon?"
+msgstr "조만간 같이 시내라도 나가 볼까?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:38
+msgid "Sure! Know any good spots? For, you know…"
+msgstr "좋아! 어디 좋은 데 알아? 있잖아, 그거 하기에…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:39
+msgid "Oh yes, a few, but you must keep it down for now…"
+msgstr "그럼, 몇 군데 있지. 지금은 조용히 해야 하지만…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:40
+msgid "Oi, I’m right here! No conspiring to eat humans, got it?!"
+msgstr "어이, 나 바로 옆에 있거든! 인간 잡아먹을 궁리 하지 마!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:41
+msgid "It’s perfectly consensual, dear Ms. Kirisame, I assure you."
+msgstr "키리사메 양, 상대도 완전히 동의한 일이니 걱정 붙들어 매셔요."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:45
+msgid "Forgive the young witch, she’s such a spoil-sport at times."
+msgstr "어린 마녀를 용서해 줘. 어쩔 땐 참 흥을 깨는 아이라니까."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:46
+msgid "Mm, indeed~."
+msgstr "음, 그러네~."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:47
+msgid "Ugh, and after I said y’all were cool…"
+msgstr "으으, 기껏 괜찮은 녀석들이라고 해 줬더니…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:51
+msgid ""
+"It was then that a low rumble echoed through the chambers of the mansion. "
+"Slowly at first, but then gaining in intensity."
+msgstr "그때 저택 안에 낮게 울리는 소리가 퍼졌다. 처음에는 잔잔했지만 갈수록 거세졌다."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:55
+msgid "Huh? What’s that?"
+msgstr "어? 무슨 소리지?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:56
+msgid "Perhaps the fairy maids are remodeling upstairs?"
+msgstr "요정 메이드들이 위층을 뜯어고치고 있나?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:57
+msgid ""
+"\n"
+"The mansion began to shake intense, as if down to its very foundation, "
+"before ceasing entirely, as quickly as it started.\n"
+msgstr ""
+"\n"
+"저택이 토대째 흔들리듯 거세게 떨리더니, 시작될 때만큼이나 눈 깜짝할 새 멎었다.\n"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:58
+msgid ""
+"Before the dust had a chance to settle, an eerie, long siren began blaring "
+"in the distance outside the mansion."
+msgstr "먼지가 채 가라앉기도 전에 저택 밖 먼 곳에서 섬뜩한 사이렌이 길게 울려 퍼지기 시작했다."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:62
+msgid "Huh?! That’s one of the sirens I had the kappa set up!"
+msgstr "어?! 저거 내가 캇파들한테 설치해 달라고 한 사이렌이야!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:63
+msgid "Sirens?"
+msgstr "사이렌?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:64
+msgid "Yeah, to monitor the Tower of Babel in case anything changed."
+msgstr "응, 바벨탑에 변화가 생기면 알아차리려고 달아 뒀어."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:65
+msgid "Ah heck, and I guess that means…"
+msgstr "이런, 그 말은 설마…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:69
+msgid "Y-you saw me back there, right?! You were there! I didn’t do anything!"
+msgstr "나, 나 아까 거기서 뭐 했는지 봤지?! 같이 있었잖아! 난 아무 짓도 안 했어!"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:70
+msgid ""
+"Hey, nobody's accusin’ ya of anythin’. All ya did was shut a door, right? To "
+"keep the fairies out?"
+msgstr "누가 너한테 뭐랬어? 기껏해야 문 하나 닫은 거잖아. 요정들 못 들어오게."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:71
+msgid ""
+"Y-yeah! But… but maybe it’s like that phrase? ‘One door closes, another "
+"opens'?"
+msgstr "마, 맞아! 그런데… 그 말 있잖아? ‘문 하나가 닫히면 다른 문이 열린다’는 말."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:72
+msgid "What do ya mean?"
+msgstr "무슨 뜻이야?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:76
+msgid "Kurumi got rather pale, even for a vampire."
+msgstr "흡혈귀인 걸 감안해도 쿠루미는 무척 창백해졌다."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:80
+msgid "Oh no…"
+msgstr "큰일 났네…"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:81
+msgid ""
+"Well c’mon, spit it out. ‘s not like we’ll hold it against ya if ya messed "
+"up. We’ll just go back, get the kappa, and—"
+msgstr "뭐야, 얼른 말해 봐. 네가 그르쳤어도 탓하진 않을 거야. 돌아가서 캇파들을 데리고—"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:82
+msgid "Hey, um, uh, maybe you should check it out?"
+msgstr "저기, 어, 네가 가서 확인해 줄래?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:83
+msgid "Like, alone? Because I'd just get in your way?"
+msgstr "혼자서 말이야. 난 가 봐야 방해만 될 테니까."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:87
+msgid ""
+"But, uh, you know, there might be a really powerful enemy there now? So "
+"please be careful???"
+msgstr "근데, 그, 이제 거기 진짜 센 적이 있을지도 모르거든? 그러니까 제발 조심해 줘, 응?"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:88
+msgid "Aw, are ya worried about me? That’s cute."
+msgstr "어라, 내 걱정 해 주는 거야? 귀엽네."
+
+#: src/cutscenes/marisa_extra_intro.inc.h:92
+msgid ""
+"Marisa grinned and magically summoned her broom, mounting it deftly, and "
+"shooting right out of an open window in a flash.\n"
+msgstr ""
+"마리사는 씩 웃으며 마법으로 빗자루를 불러 능숙하게 올라탄 뒤, 열린 창문으로 쏜살같이 날아갔다.\n"
+
+#: src/cutscenes/marisa_extra_intro.inc.h:93
+msgid ""
+"Her sights were set on the Tower that loomed and rumbled on the top of Yōkai "
+"Mountain…"
+msgstr "마리사가 향한 곳은 요괴의 산 정상에서 우르릉거리는 거대한 탑이었다…"
+
+#: src/cutscenes/marisa_good_end.inc.h:2
+msgid "Marisa (Good Ending)"
+msgstr "마리사 (굿 엔딩)"
+
+#: src/cutscenes/marisa_good_end.inc.h:7
+msgid "— The Moriya Shrine\n"
+msgstr ""
+"— 모리야 신사\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:8
+#: src/cutscenes/reimu_extra_intro.inc.h:8
+msgid "A workaholic shrine at the top of Yōkai Mountain."
+msgstr "요괴의 산 정상에 자리한 일 중독 신사."
+
+#: src/cutscenes/marisa_good_end.inc.h:12
+msgid ""
+"Once defeated, the newcomers agreed to turn off their ‘Tower of Babel’.\n"
+msgstr ""
+"패배한 이방인들은 자신들의 ‘바벨탑’을 끄는 데 동의했다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:13
+msgid "Elly and Kurumi were made to scrub the floors of the Moriya Shrine…\n"
+msgstr ""
+"엘리와 쿠루미는 모리야 신사의 마룻바닥을 닦아야 했다…\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:14
+msgid ""
+"… which had become filthy from the local fairies partying non-stop, and some "
+"‘political demonstrations’ by the newly-formed ‘Insect Party’."
+msgstr "…근처 요정들의 밤낮없는 잔치에다 새로 결성된 ‘곤충당’의 ‘정치 시위’까지 겹쳐 바닥이 엉망이었기 때문이다."
+
+#: src/cutscenes/marisa_good_end.inc.h:18
+msgid ""
+"—which had a brand new math co-processor, allowing it to have advanced "
+"vector processing capabilities. Combined with other improvements, such as "
+"its DVD drive—"
+msgstr "—새 수학 보조 프로세서 덕분에 고급 벡터 연산이 가능해졌어. DVD 드라이브 같은 개선점까지 더하면—"
+
+#: src/cutscenes/marisa_good_end.inc.h:19
+msgid "Ah, I see. Fascinating. Wow. Incredible."
+msgstr "아, 그렇군요. 흥미롭네요. 와. 대단해요."
+
+#: src/cutscenes/marisa_good_end.inc.h:20
+msgid "You two having fun?"
+msgstr "너희 둘, 재미있어?"
+
+#: src/cutscenes/marisa_good_end.inc.h:21
+msgid "… y-yes, ma’am."
+msgstr "…네, 네."
+
+#: src/cutscenes/marisa_good_end.inc.h:25
+msgid ""
+"Seems like it’s taking a bit more time for the madness to wear off for her. "
+"How’s all that ‘knowledge’ working out for you, newcomer?"
+msgstr "얘는 광기가 가시려면 좀 더 걸리는 모양이네. 이방인 양반, 실컷 얻은 ‘지식’은 좀 어때?"
+
+#: src/cutscenes/marisa_good_end.inc.h:26
+msgid ""
+"I remembered way more about retro video game consoles than I wanted to! And "
+"now *you’ve* gotta deal with it!"
+msgstr "내가 바라던 것보다 고전 게임기 얘기를 훨씬 많이 기억해 냈거든! 이제 *네가* 이걸 감당할 차례야!"
+
+#: src/cutscenes/marisa_good_end.inc.h:27
+msgid ""
+"\n"
+"Elly nodded and smiled politely, trying to hold back tears of boredom."
+msgstr ""
+"\n"
+"엘리는 지루해서 눈물이 나려는 걸 꾹 참으며 공손히 고개를 끄덕이고 미소 지었다."
+
+#: src/cutscenes/marisa_good_end.inc.h:31
+msgid ""
+"In the end, the newcomers seemed to calm down once the effects of the Tower "
+"had worn off, just like everyone else in Gensōkyō.\n"
+msgstr ""
+"결국 탑의 영향이 사라지자 환상향의 다른 주민들과 마찬가지로 이방인들도 한결 진정된 듯했다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:32
+msgid ""
+"During an early afternoon, Marisa arrived with a picnic basket and a grin on "
+"her face."
+msgstr "이른 오후, 마리사가 소풍 바구니를 들고 씩 웃으며 나타났다."
+
+#: src/cutscenes/marisa_good_end.inc.h:36
+msgid "Ah, Ms. Kirisame. Hello again."
+msgstr "아, 키리사메 양. 또 뵙네요."
+
+#: src/cutscenes/marisa_good_end.inc.h:37
+msgid "Yo, Elly!"
+msgstr "여, 엘리!"
+
+#: src/cutscenes/marisa_good_end.inc.h:38
+msgid "Do you… need something from me?"
+msgstr "제게… 뭐 필요한 거라도 있으세요?"
+
+#: src/cutscenes/marisa_good_end.inc.h:39
+msgid "Heck yeah I do! A drinkin’ partner!"
+msgstr "당연히 있지! 술친구!"
+
+#: src/cutscenes/marisa_good_end.inc.h:43
+msgid "Isn’t it a little early for that?"
+msgstr "술 마시기엔 좀 이르지 않나요?"
+
+#: src/cutscenes/marisa_good_end.inc.h:44
+msgid "Oh c’mon, it’s noon somewhere in the infinite multiverse, ain’t it?"
+msgstr "에이, 무한한 다중우주 어딘가는 지금 정오일 거 아냐?"
+
+#: src/cutscenes/marisa_good_end.inc.h:45
+msgid ""
+"\n"
+"Elly laughed. She wanted an excuse for a break anyways.\n"
+msgstr ""
+"\n"
+"엘리는 웃음을 터뜨렸다. 마침 쉴 핑계가 필요한 참이었다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:46
+msgid ""
+"And so, they drank, and caught up on alternate worlds, uncanny timelines, "
+"and the strangeness of their circumstances.\n"
+msgstr ""
+"그렇게 둘은 술을 마시며 평행세계와 기묘한 시간선, 그리고 자신들이 처한 이상한 상황에 대해 이야기를 나눴다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:50
+msgid ""
+"I mean, ‘course ya lost. Mathematics has always had a soft spot for magic. "
+"Don’t ya know about Isaac Newton?"
+msgstr "그러니까, 네가 질 수밖에 없었어. 수학은 예전부터 마법에 약했다니까. 아이작 뉴턴 몰라?"
+
+#: src/cutscenes/marisa_good_end.inc.h:51
+msgid ""
+"The famous European mathematician? I studied his works, yes. But what about "
+"him?"
+msgstr "그 유명한 유럽 수학자요? 저서라면 읽어 봤죠. 그런데요?"
+
+#: src/cutscenes/marisa_good_end.inc.h:52
+msgid "He was an Alchemist!"
+msgstr "그 사람 연금술사였어!"
+
+#: src/cutscenes/marisa_good_end.inc.h:53
+msgid "He was a… what?!"
+msgstr "그 사람이… 뭐였다고요?!"
+
+#: src/cutscenes/marisa_good_end.inc.h:57
+msgid ""
+"Yup. There’s even a copy of his occult book down at the library I frequent."
+msgstr "응. 내가 자주 가는 도서관에 그 사람 오컬트 책도 한 권 있거든."
+
+#: src/cutscenes/marisa_good_end.inc.h:58
+msgid "He was into a lotta wild stuff."
+msgstr "별별 걸 다 파고들었더라."
+
+#: src/cutscenes/marisa_good_end.inc.h:59
+msgid "Kinda funny ya hadn’t heard of that, actually."
+msgstr "네가 그런 얘길 못 들어 봤다니 좀 웃기네."
+
+#: src/cutscenes/marisa_good_end.inc.h:60
+msgid ""
+"Hah. That… *is* kind of funny, actually. I never ran across any of *those* "
+"books of his…"
+msgstr "하. 그건… *좀* 웃기긴 하네요. 저도 그분의 *그런* 책은 접한 적이 없거든요…"
+
+#: src/cutscenes/marisa_good_end.inc.h:64
+msgid ""
+"Oh, cheer up, will ya? Y’all’ll get to chill out here for a long as ya like."
+msgstr "에이, 기운 내라니까. 여긴 너희가 있고 싶은 만큼 쉬어 가도 돼."
+
+#: src/cutscenes/marisa_good_end.inc.h:65
+msgid "But what if this Gensōkyō collapses, too…?"
+msgstr "하지만 이 환상향도 무너지면 어쩌죠…?"
+
+#: src/cutscenes/marisa_good_end.inc.h:66
+msgid ""
+"It could! The Hakurei Barrier could fall tomorrow! But what’s the point in "
+"worryin’ about all that?"
+msgstr "그럴 수도 있지! 당장 내일이라도 하쿠레이 대결계가 무너질 수 있어! 근데 그런 걸 걱정해 봐야 뭐 해?"
+
+#: src/cutscenes/marisa_good_end.inc.h:67
+msgid "Right now, I say we enjoy what we got!"
+msgstr "지금 있는 걸 즐기자는 게 내 생각이야!"
+
+#: src/cutscenes/marisa_good_end.inc.h:71
+msgid "I suppose you’re right."
+msgstr "맞는 말씀 같네요."
+
+#: src/cutscenes/marisa_good_end.inc.h:72
+msgid "Although, I have to ask… how did you remember me?"
+msgstr "그래도 하나만 물어볼게요… 절 어떻게 기억해 낸 거죠?"
+
+#: src/cutscenes/marisa_good_end.inc.h:73
+msgid "Oh, that’s easy. Mushrooms!"
+msgstr "아, 그거야 쉽지. 버섯!"
+
+#: src/cutscenes/marisa_good_end.inc.h:74
+msgid "Mush… rooms? As in, mycelium?"
+msgstr "버… 섯이요? 균사체 말인가요?"
+
+#: src/cutscenes/marisa_good_end.inc.h:78
+msgid ""
+"Yeah! A while ago, I was cookin’ up some especially powerful ones I found in "
+"a cave near the one-armed hermit’s house…"
+msgstr "응! 얼마 전에 외팔 선인 집 근처 동굴에서 유난히 독한 버섯을 캐다 요리했거든…"
+
+#: src/cutscenes/marisa_good_end.inc.h:79
+msgid "And then, BOOM, there was a small explosion!"
+msgstr "그러더니 펑, 조그만 폭발이 일어났어!"
+
+#: src/cutscenes/marisa_good_end.inc.h:80
+msgid ""
+"Before I knew it was seein’ all sorts’a ‘versions’ of myself out there. My "
+"lives were flashin’ before my eyes!"
+msgstr "정신을 차려 보니 저마다 다른 ‘나’들이 보이더라. 내 인생들이 눈앞을 주마등처럼 지나갔어!"
+
+#: src/cutscenes/marisa_good_end.inc.h:81
+msgid ""
+"Anyway, took me a bit, but I kinda remembered that vampire girl Kurumi, and "
+"when I saw ya, and I was like, ‘Whoa, really?! For real?!’"
+msgstr "아무튼 시간이 좀 걸렸지만 흡혈귀 소녀 쿠루미가 어렴풋이 기억났고, 너까지 보니까 ‘와, 진짜?! 말도 안 돼!’ 싶었어."
+
+#: src/cutscenes/marisa_good_end.inc.h:85
+msgid "That’s ridiculous. You’re ridiculous."
+msgstr "말도 안 돼요. 당신도 말도 안 되는 사람이고요."
+
+#: src/cutscenes/marisa_good_end.inc.h:86
+msgid "But I suppose in a place like Gensōkyō, that’s not even that strange…"
+msgstr "그래도 환상향 같은 곳에선 그리 이상한 일도 아닌가 봐요…"
+
+#: src/cutscenes/marisa_good_end.inc.h:87
+msgid ""
+"… and you were such a child when I met you. It’s odd to see you all grown "
+"up, even if it’s another you entirely."
+msgstr "…그리고 처음 만났을 땐 그렇게 어렸는데. 아예 다른 세계의 당신이라지만 다 자란 모습을 보니 묘하네요."
+
+#: src/cutscenes/marisa_good_end.inc.h:88
+msgid "I’ll have you know that I’m not a day wiser! Gahaha!"
+msgstr "참고로 철은 하루치도 안 들었거든! 으하하!"
+
+#: src/cutscenes/marisa_good_end.inc.h:92
+msgid ""
+"Many residents of Gensōkyō wondered if the Tower would be a blight on the "
+"skyline for all eternity.\n"
+msgstr ""
+"환상향의 많은 주민은 저 탑이 영원히 하늘을 가리는 흉물로 남는 건 아닌지 궁금해했다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:93
+msgid ""
+"Others questioned if its power could be harnessed to serve the greater "
+"good.\n"
+msgstr ""
+"저 힘을 모두를 위해 쓸 수 있지 않을까 생각하는 이들도 있었다.\n"
+
+#: src/cutscenes/marisa_good_end.inc.h:94
+msgid ""
+"But for the guardians of Gensōkyō, they would need to be vigilant, lest it "
+"suddenly spring to life again…"
+msgstr "그러나 환상향의 수호자들은 탑이 갑자기 다시 움직일 경우를 대비해 경계를 늦출 수 없었다…"
+
+#: src/cutscenes/marisa_good_end.inc.h:98 src/cutscenes/reimu_good_end.inc.h:71
+#: src/cutscenes/youmu_good_end.inc.h:68
+msgid "— Good End —"
+msgstr "— 굿 엔드 —"
+
+#: src/cutscenes/marisa_good_end.inc.h:98 src/cutscenes/reimu_good_end.inc.h:71
+#: src/cutscenes/youmu_good_end.inc.h:68
+msgid "The Extra Stage is not ready yet, sorry! ^_^'"
+msgstr "엑스트라 스테이지는 아직 준비 중이에요! ^_^'"
+
+#: src/cutscenes/reimu_bad_end.inc.h:2
+msgid "Reimu (Bad Ending)"
+msgstr "레이무 (배드 엔딩)"
+
+#: src/cutscenes/reimu_bad_end.inc.h:9
+msgid ""
+"The Tower had powered down, yet the instigators were nowhere to be found.\n"
+msgstr ""
+"탑은 멈췄지만, 일을 벌인 자들은 어디에도 없었다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:10
+msgid "Reimu returned to her shrine, unsure if she had done anything at all.\n"
+msgstr ""
+"레이무는 자신이 뭔가 해내기는 한 건지 확신도 못 한 채 신사로 돌아왔다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:11
+msgid ""
+"The Gods and yōkai of the Mountain shuffled about the shrine quietly, with "
+"bated breath.\n"
+msgstr ""
+"산의 신들과 요괴들은 숨을 죽이고 조용히 신사 주위를 서성였다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:15
+msgid "Reimu sighed, and made her announcement.\n"
+msgstr ""
+"레이무는 한숨을 쉬고 입을 열었다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:16
+msgid ""
+"Listen up! I stopped the spread of madness, but until further notice, Yōkai "
+"Mountain is off limits!"
+msgstr "다들 들어! 광기가 퍼지는 건 막았지만, 다시 말할 때까지 요괴의 산은 출입 금지야!"
+
+#: src/cutscenes/reimu_bad_end.inc.h:20
+msgid "Nobody was pleased with that.\n"
+msgstr ""
+"반기는 이는 아무도 없었다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:21
+msgid "The Moriya Gods were visibly shocked.\n"
+msgstr ""
+"모리야의 두 신은 놀란 기색을 감추지 못했다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:22
+msgid ""
+"The kappa demanded that they be able to fetch their equipment, and tend to "
+"their hydroponic cucumber farms.\n"
+msgstr ""
+"캇파들은 장비를 챙겨 오고 오이 수경 농장을 돌볼 수 있게 해 달라고 요구했다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:23
+msgid ""
+"The tengu furiously scribbled down notes, once again as if they’d had the "
+"scoop of the century, before also beginning to make their own demands.\n"
+msgstr ""
+"텐구들은 다시 세기의 특종을 잡기라도 한 듯 정신없이 받아 적다가 자기들 요구도 늘어놓기 시작했다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:27
+msgid ""
+"Once Reimu had managed to placate the crowd, she sat in the back of the "
+"Hakurei Shrine, bottle of sake in hand.\n"
+msgstr ""
+"모인 이들을 가까스로 달랜 레이무는 술병을 손에 쥐고 하쿠레이 신사 뒤편에 앉았다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:28
+msgid ""
+"She didn’t feel like drinking, however. She cradled it without even "
+"uncorking it, sighing to herself."
+msgstr "하지만 마실 기분은 나지 않았다. 마개도 따지 않은 병을 끌어안고 나직이 한숨을 내쉬었다."
+
+#: src/cutscenes/reimu_bad_end.inc.h:32
+msgid "Oh my, a little dissatisfied, aren’t we?"
+msgstr "어머, 조금 성에 안 차나 보네?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:33
+msgid ""
+"\n"
+"Reimu was never surprised by Yukari’s sudden appearances anymore, of "
+"course.\n"
+msgstr ""
+"\n"
+"물론 레이무는 이제 유카리가 불쑥 나타나도 놀라지 않았다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:34
+msgid "It’s unlike you to stop until everything is business as usual, Reimu."
+msgstr "모든 게 평소대로 돌아올 때까지 손을 놓지 않는 게 너답잖니, 레이무."
+
+#: src/cutscenes/reimu_bad_end.inc.h:35
+msgid "Depressed?"
+msgstr "기운 없어?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:39
+msgid "Yeah. That place sucked."
+msgstr "응. 거긴 정말 끔찍했어."
+
+#: src/cutscenes/reimu_bad_end.inc.h:40
+msgid "Perhaps I should’ve gone with you, hmm?"
+msgstr "나도 따라갔어야 했나, 응?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:41
+msgid "Huh? Why? Do you wanna gap the whole thing out of Gensōkyō?"
+msgstr "응? 왜? 그걸 통째로 틈새에 넣어서 환상향 밖으로 던져 버리게?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:42
+msgid "That might be a bit much, even for me, dear."
+msgstr "얘야, 그건 나한테도 조금 벅찰 것 같구나."
+
+#: src/cutscenes/reimu_bad_end.inc.h:46
+msgid ""
+"Whatever that ‘madness’ thing was, it was getting to me, too. It made me "
+"feel frustrated and… lonely?"
+msgstr "그 ‘광기’라는 게 뭔진 몰라도 나도 영향을 받았어. 답답한 데다… 외롭다고 해야 하나?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:47
+msgid "But why would I feel lonely? It doesn’t make any sense."
+msgstr "내가 왜 외로워하지? 말도 안 되잖아."
+
+#: src/cutscenes/reimu_bad_end.inc.h:51
+msgid "So, what will you do?"
+msgstr "그래서 어떻게 할 거니?"
+
+#: src/cutscenes/reimu_bad_end.inc.h:52
+msgid ""
+"Find a way to get rid of it, eventually. I’m sure there’s an answer "
+"somewhere out there…"
+msgstr "언젠가 없앨 방법을 찾아야지. 어딘가에 답이 있긴 할 거야…"
+
+#: src/cutscenes/reimu_bad_end.inc.h:53
+msgid ""
+"\n"
+"Yukari smiled.\n"
+msgstr ""
+"\n"
+"유카리는 미소 지었다.\n"
+
+#: src/cutscenes/reimu_bad_end.inc.h:54
+msgid "Glad to hear it. It’s your duty, after all."
+msgstr "다행이네. 그게 네 일이잖니."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:2
+msgid "Reimu (Extra Stage Intro)"
+msgstr "레이무 (엑스트라 스테이지 서장)"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:7 src/cutscenes/reimu_good_end.inc.h:7
+#: src/cutscenes/youmu_good_end.inc.h:7
+msgid "— The Moriya Shrine"
+msgstr "— 모리야 신사"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:12
+msgid ""
+"Reimu was reading a book she'd borrowed from the Human Village’s book rental "
+"store, Suzunaan."
+msgstr "레이무는 인간 마을의 책 대여점 스즈나안에서 빌린 책을 읽고 있었다."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:13
+msgid ""
+"It was her first ‘science fiction’ series, apparently about a flat, circular "
+"world that floated through space on the backs of four turtles…"
+msgstr "처음 읽는 ‘공상과학’ 시리즈였다. 거북 네 마리의 등에 실려 우주를 떠다니는 납작하고 둥근 세계의 이야기인 듯했다…"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:17
+msgid "Suddenly, Yukari slid in through one of her gaps."
+msgstr "그때 유카리가 틈새 하나를 열고 스르르 들어왔다."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:18
+msgid "As usual, Reimu could feel her presence right away.\n"
+msgstr ""
+"평소처럼 레이무는 곧바로 기척을 느꼈다.\n"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:19
+msgid ""
+"Unexpectedly, Ran and Chen were also in tow, taking positions behind her "
+"with solemn, silent expressions."
+msgstr "뜻밖에도 란과 첸이 함께 따라와, 진지한 표정으로 말없이 유카리 뒤에 섰다."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:23
+msgid "My oh my, passing the time at rival shrines, are we?"
+msgstr "어머나, 경쟁 신사에서 시간을 보내고 있니?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:24
+msgid "Guard duty."
+msgstr "경비 중이야."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:25
+msgid "Hm? Not trusting enough of Ms. Kochiya to—"
+msgstr "응? 코치야 양을 그렇게 못 믿—"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:26
+msgid "No."
+msgstr "아니."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:30
+msgid "*giggle* I see."
+msgstr "*후후* 그렇구나."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:31
+msgid ""
+"\n"
+"As if on cue, Elly came running up the steps of the Moriya Shrine, "
+"breathlessly, clad in a Moriya shrine maiden uniform.\n"
+msgstr ""
+"\n"
+"때맞춰 엘리가 모리야 신사의 무녀복 차림으로 숨을 헐떡이며 계단을 뛰어 올라왔다.\n"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:35
+msgid ""
+"Ms. Hakurei! There’s been- Oh, my apologies, we have a guest. How nice to "
+"meet—"
+msgstr "하쿠레이 양! 큰일이— 아, 죄송해요. 손님이 계셨군요. 만나서 반갑—"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:36
+msgid "Wait, no, there’s no time for that!"
+msgstr "아니, 지금 그럴 시간이 없어요!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:37
+msgid "Slow down. What’s wrong?"
+msgstr "진정해. 무슨 일인데?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:41
+msgid ""
+"Elly brought out some kind of small communicator device. It projected an "
+"image into the air, like an illusion.\n"
+msgstr ""
+"엘리가 조그만 통신 장치 같은 것을 꺼냈다. 장치는 환영처럼 공중에 영상 하나를 띄웠다.\n"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:42
+msgid "It’s the Tower! It’s spinning back up!"
+msgstr "탑이에요! 다시 돌기 시작했어요!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:43
+msgid "Spinning? It looks completely stationary from here."
+msgstr "돈다고? 여기선 꿈쩍도 안 하는 것 같은데."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:44
+msgid ""
+"No! I mean it’s powering up, charging up! Whatever! It’s turning back on!!"
+msgstr "아니요! 전력이 들어가고 충전 중이라고요! 뭐든 간에 다시 켜진다니까요!!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:48
+msgid "Huh? It thought you were in control of it."
+msgstr "응? 그건 네가 제어할 수 있는 줄 알았는데."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:49
+msgid ""
+"I am! I was! I should be…! But this device isn’t letting me do anything!"
+msgstr "할 수 있어요! 전에는 됐다고요! 돼야 하는데…! 이 장치로는 아무것도 못 하겠어요!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:50
+msgid ""
+"And I thought about going back to the Tower to turn it off again, but I-… "
+"no, i-it’s not safe to."
+msgstr "탑으로 돌아가서 다시 끌까 생각도 했지만 제가… 아뇨, 거긴 위, 위험해요."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:51
+msgid "Eh? Why not?"
+msgstr "어? 왜?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:55
+msgid "Hm? What’s all this, then?"
+msgstr "응? 무슨 일이야?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:56
+msgid "Kurumi, the Tower's turning back on!"
+msgstr "쿠루미, 탑이 다시 켜지고 있어!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:57
+msgid ""
+"Huh?! But all I did was seal off the mansion's main doors, so the fairies "
+"would leave it alone, just like you asked!"
+msgstr "뭐?! 네가 시킨 대로 요정들이 놀러 오지 못하게 저택 정문만 봉쇄했는데!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:58
+msgid "I… what?!"
+msgstr "내가… 뭐?!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:62
+msgid ""
+"Y-you left me a note that said, ‘Kurumi, go close off the mansion module so "
+"the fairies stop playing inside of it'!"
+msgstr "네, 네가 쪽지에 ‘쿠루미, 요정들이 저택 안에서 놀지 못하게 저택 모듈을 닫아 둬’라고 써 놨잖아!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:63
+msgid "So I did!!"
+msgstr "그래서 그렇게 했지!!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:64
+msgid ""
+"I didn’t leave you any such note! This isn’t even my handwriting! You *know* "
+"I have a hard time with stroke order—"
+msgstr "난 그런 쪽지를 남긴 적 없어! 내 글씨체도 아니잖아! 내가 획순에 약한 거 *알면서*—"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:65
+msgid "Okay, excuse me, but what does this have to do with anything?"
+msgstr "저기, 미안한데 이게 다 무슨 상관인데?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:69
+msgid "I… I may have stolen it from someone."
+msgstr "저… 실은, 누군가에게서 그 탑을 훔쳤을지도 몰라요."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:70
+msgid "That doesn't answer my question."
+msgstr "내 질문에 답은 안 됐어."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:71
+msgid "She’s… still trapped in there. I thought I'd sealed her away, though!"
+msgstr "그 사람이… 아직 저 안에 갇혀 있어. 확실히 봉인해 뒀다고 생각했는데!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:72
+msgid "There’s no way she should've been able to escape that!"
+msgstr "거기서 빠져나올 수 있을 리가 없잖아!"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:76
+msgid ""
+"Elly and Kurumi got chilled expressions on their faces, falling completely "
+"silent.\n"
+msgstr ""
+"엘리와 쿠루미의 얼굴이 얼어붙었고 두 사람은 입을 꾹 다물었다.\n"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:77
+msgid "Reimu closed her book and sighed."
+msgstr "레이무는 책을 덮고 한숨을 쉬었다."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:81
+msgid ""
+"Alright, okay, she’s a big scary monster. I had a feeling something like "
+"this might happen…"
+msgstr "그래, 알았어. 크고 무시무시한 괴물이라고. 왠지 이런 일이 생길 것 같더라…"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:82
+msgid "Before you go, Reimu…"
+msgstr "가기 전에, 레이무…"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:83
+msgid "Huh? What now? Want to come with?"
+msgstr "응? 또 뭐야? 같이 갈래?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:87
+msgid ""
+"You do care very deeply about Gensōkyō, and everyone within it, don’t you?"
+msgstr "넌 환상향과 그 안에 사는 모두를 정말 아끼는구나. 그렇지?"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:88
+msgid ""
+"Even those who fundamenally threaten us. You even give the nastiest yōkai a "
+"chance at redemption."
+msgstr "우리 삶을 위협하는 이들까지도. 아무리 못된 요괴에게라도 잘못을 뉘우칠 기회를 주잖니."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:89
+msgid "I admire that in you."
+msgstr "네 그런 점이 참 좋아."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:93
+msgid "Ehhhh? Why are you being so sincere? It’s freaking me out."
+msgstr "에에? 왜 갑자기 진지해? 소름 돋게."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:94
+msgid "Even you think I’m a huge softie, huh? How disappointing…"
+msgstr "너까지 나더러 마음 약해 빠졌다고 생각하는구나? 실망이야…"
+
+#: src/cutscenes/reimu_extra_intro.inc.h:95
+msgid ""
+"\n"
+"Yukari remained silent, responding only with a gentle smile."
+msgstr ""
+"\n"
+"유카리는 아무 말 없이 부드럽게 미소 지었다."
+
+#: src/cutscenes/reimu_extra_intro.inc.h:99
+msgid ""
+"In the distance, the Tower of Babel began to emit a low, eerie rumble, as "
+"Reimu flew off to meet her next challenge…"
+msgstr "멀리서 바벨탑이 낮고 으스스한 소리를 내기 시작했다. 레이무는 다음 시련을 향해 날아올랐다…"
+
+#: src/cutscenes/reimu_good_end.inc.h:2
+msgid "Reimu (Good Ending)"
+msgstr "레이무 (굿 엔딩)"
+
+#: src/cutscenes/reimu_good_end.inc.h:8
+msgid "A rival shrine at the top of Yōkai Mountain."
+msgstr "요괴의 산 정상에 자리한 경쟁 신사."
+
+#: src/cutscenes/reimu_good_end.inc.h:12
+msgid ""
+"Listen, Sanae, I don’t know what a ‘speedrun’ is, and I really don’t care!"
+msgstr "들어 봐, 사나에. 난 ‘스피드런’이 뭔지도 모르고 알 바도 아니야!"
+
+#: src/cutscenes/reimu_good_end.inc.h:13
+msgid ""
+"You’re such a stick in the mud, Reimu! Listen, you like resolving incidents "
+"as quickly as possible, right?"
+msgstr "레이무는 정말 고지식하네요! 있잖아요, 이변은 최대한 빨리 해결하고 싶잖아요, 그렇죠?"
+
+#: src/cutscenes/reimu_good_end.inc.h:14
+msgid "It’s like that, except with video games!"
+msgstr "그걸 비디오 게임으로 하는 거예요!"
+
+#: src/cutscenes/reimu_good_end.inc.h:15
+msgid "I don’t know anything about ‘video games’, either!"
+msgstr "난 ‘비디오 게임’도 모른다니까!"
+
+#: src/cutscenes/reimu_good_end.inc.h:19
+msgid ""
+"The Tower had been shut down, ending the crisis of madness sweeping the "
+"land.\n"
+msgstr ""
+"탑이 꺼지면서 온 땅을 휩쓸던 광기의 위기도 끝났다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:20
+msgid ""
+"Nearly everyone had returned to normal, although a few odd souls lamented "
+"their loss of ‘knowledge’.\n"
+msgstr ""
+"별난 몇몇은 ‘지식’을 잃었다며 아쉬워했지만, 거의 모두 제정신으로 돌아왔다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:21
+msgid ""
+"Kurumi and Elly had been conscripted into sweeping the paths of the Moriya "
+"Shrine as penance for their actions.\n"
+msgstr ""
+"쿠루미와 엘리는 자신들이 저지른 일의 벌로 모리야 신사 길을 쓸게 됐다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:22
+msgid "With the occasional odd request from the Moriya Shrine Gods, of course…"
+msgstr "물론 어쩌다 한 번씩 모리야 신사의 신들에게서 별난 부탁도 들어왔다…"
+
+#: src/cutscenes/reimu_good_end.inc.h:26
+msgid "I can’t believe it! Is nuclear fusion really that simple?!"
+msgstr "믿을 수 없어! 핵융합이 이렇게 간단했다고?!"
+
+#: src/cutscenes/reimu_good_end.inc.h:27
+msgid ""
+"Y-Yes, it’s just a matter of changing that coefficient there, and shaping "
+"the magnetic containment field using—"
+msgstr "네, 네. 그냥 그 계수를 고치고 자기장 가둠 장치를 다음과 같은 방식으로—"
+
+#: src/cutscenes/reimu_good_end.inc.h:28
+msgid ""
+"Of course! I was such a fool! I can’t believe I ever bothered attempting to "
+"harness the Yatagarasu!"
+msgstr "그렇지! 내가 참 바보였어! 야타가라스의 힘을 빌리려고 애썼다니!"
+
+#: src/cutscenes/reimu_good_end.inc.h:29
+msgid ""
+"At last, I have the final key to modernizing Gensōkyō, and preventing the "
+"energy crisis from reaching us! Fusion power is now attainable!"
+msgstr "마침내 환상향을 현대화하고 에너지 위기를 막을 마지막 열쇠를 찾았어! 이제 핵융합 발전이 가능하다고!"
+
+#: src/cutscenes/reimu_good_end.inc.h:33
+msgid "O-oh dear… are you sure you’re well, ma’am?"
+msgstr "저, 저기… 정말 괜찮으신 건가요?"
+
+#: src/cutscenes/reimu_good_end.inc.h:34
+msgid "Heh heh, don’t worry, this is as normal as it gets for Kanako."
+msgstr "히히, 걱정하지 마. 저게 카나코의 평소 모습이야."
+
+#: src/cutscenes/reimu_good_end.inc.h:35
+msgid "‘Normal’? Really?"
+msgstr "‘평소’요? 정말요?"
+
+#: src/cutscenes/reimu_good_end.inc.h:36
+msgid ""
+"Kanako is a green energy fanatic. Don’t you think she’s cute when she’s like "
+"this?"
+msgstr "카나코는 친환경 에너지에 푹 빠졌거든. 저럴 때 좀 귀엽지 않니?"
+
+#: src/cutscenes/reimu_good_end.inc.h:40
+msgid ""
+"In the midst of all this, Reimu was spending more time on Yōkai Mountain, "
+"claiming she was ‘keeping watch’."
+msgstr "그 와중에 레이무는 ‘감시해야 한다’며 요괴의 산에서 더 많은 시간을 보냈다."
+
+#: src/cutscenes/reimu_good_end.inc.h:44
+msgid "Hey, Elly."
+msgstr "있잖아, 엘리."
+
+#: src/cutscenes/reimu_good_end.inc.h:45
+msgid "Ah, yes? Do you need something from me?"
+msgstr "아, 네? 제게 볼일이라도 있으신가요?"
+
+#: src/cutscenes/reimu_good_end.inc.h:46
+msgid ""
+"I’m surprised you’re not still pissed off at everyone. Not even a little bit."
+msgstr "네가 아직 다들한테 화낼 줄 알았어. 조금이라도."
+
+#: src/cutscenes/reimu_good_end.inc.h:47
+msgid "You were shouting like a dictator up there."
+msgstr "위에서 독재자처럼 고래고래 소리쳤잖아."
+
+#: src/cutscenes/reimu_good_end.inc.h:51
+msgid ""
+"It seems that the Tower's influence got to me, in the end. I thought I was "
+"stronger than that, but…"
+msgstr "저도 결국 탑의 영향을 받은 것 같아요. 그 정도는 이겨 낼 줄 알았는데…"
+
+#: src/cutscenes/reimu_good_end.inc.h:52
+msgid "Of course, I’m still sad about my own Gensōkyō, but to go that far…"
+msgstr "제 환상향 일은 여전히 슬프지만, 그렇게까지 하다니…"
+
+#: src/cutscenes/reimu_good_end.inc.h:57
+msgid "What a weird machine. I wonder what the kappa think about it."
+msgstr "이상한 기계야. 캇파들은 어떻게 생각하려나."
+
+#: src/cutscenes/reimu_good_end.inc.h:58
+msgid ""
+"The kappa won’t touch the thing, and even Kanako has talked herself out of "
+"it."
+msgstr "캇파들은 손도 안 대려고 해요. 카나코 님도 생각 끝에 손을 떼셨고요."
+
+#: src/cutscenes/reimu_good_end.inc.h:59
+msgid ""
+"Still, it’s odd how there were forgotten yōkai from another Gensōkyō, though…"
+msgstr "그나저나 다른 환상향에서 잊힌 요괴들이 왔다니 참 이상하네…"
+
+#: src/cutscenes/reimu_good_end.inc.h:60
+msgid "Ah, whatever. As long as it stays quiet."
+msgstr "에이, 됐어. 잠잠하기만 하면 돼."
+
+#: src/cutscenes/reimu_good_end.inc.h:64
+msgid ""
+"With the maddening feelings gone, everyone seemed to relax more than usual, "
+"like a burden had been lifted off of them.\n"
+msgstr ""
+"미칠 것 같던 기분이 가라앉자 모두가 짐을 내려놓은 듯 평소보다도 느긋해졌다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:65
+msgid ""
+"But for some reason, Reimu in particular seemed to have a difficult time "
+"settling down.\n"
+msgstr ""
+"그런데 어째서인지 유독 레이무는 마음을 놓기 어려워했다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:66
+msgid ""
+"And even as some grew to accept the Tower of Babel looming in the skyline, "
+"there were frequent mutterings over potentially getting rid of it entirely.\n"
+msgstr ""
+"하늘을 가리고 우뚝 선 바벨탑을 받아들이는 이들이 늘어나는 가운데, 아예 없애 버리자는 수군거림도 그치지 않았다.\n"
+
+#: src/cutscenes/reimu_good_end.inc.h:67
+msgid ""
+"Although, nobody had any clue how, except, perhaps, a certain ‘gap yōkai’…"
+msgstr "방법을 아는 이는 아무도 없었지만, 어쩌면 어떤 ‘틈새 요괴’라면 모를 일이었다…"
+
+#: src/cutscenes/scene_impl.h:60
+msgid "Reimu"
+msgstr "레이무"
+
+#: src/cutscenes/scene_impl.h:61
+msgid "Marisa"
+msgstr "마리사"
+
+#: src/cutscenes/scene_impl.h:62
+msgid "Yōmu"
+msgstr "요우무"
+
+#: src/cutscenes/scene_impl.h:63
+msgid "Yukari"
+msgstr "유카리"
+
+#: src/cutscenes/scene_impl.h:64
+msgid "Kanako"
+msgstr "카나코"
+
+#: src/cutscenes/scene_impl.h:65
+msgid "Suwako"
+msgstr "스와코"
+
+#: src/cutscenes/scene_impl.h:66
+msgid "Sanae"
+msgstr "사나에"
+
+#: src/cutscenes/scene_impl.h:67
+msgid "Sumireko"
+msgstr "스미레코"
+
+#: src/cutscenes/scene_impl.h:68
+msgid "Yuyuko"
+msgstr "유유코"
+
+#: src/cutscenes/scene_impl.h:69 src/dialog/dialog_macros.h:76
+#: src/menu/charprofile.c:159 src/stages/stage6/elly.c:29
+msgid "Elly"
+msgstr "엘리"
+
+#: src/cutscenes/scene_impl.h:70 src/dialog/dialog_macros.h:74
+#: src/menu/charprofile.c:137 src/stages/stage4/kurumi.c:57
+msgid "Kurumi"
+msgstr "쿠루미"
+
+#: src/cutscenes/scene_impl.h:71
+msgid "Remilia"
+msgstr "레밀리아"
+
+#: src/cutscenes/scene_impl.h:72
+msgid "Flandre"
+msgstr "플랑드르"
+
+#: src/cutscenes/scene_impl.h:73
+msgid "Patchouli"
+msgstr "파츄리"
+
+#: src/cutscenes/youmu_bad_end.inc.h:2
+msgid "Yōmu (Bad Ending)"
+msgstr "요우무 (배드 엔딩)"
+
+#: src/cutscenes/youmu_bad_end.inc.h:7
+msgid "— The Tower of Babel"
+msgstr "— 바벨탑"
+
+#: src/cutscenes/youmu_bad_end.inc.h:8
+msgid "The infernal machine from another world."
+msgstr "다른 세계에서 온 지옥의 기계."
+
+#: src/cutscenes/youmu_bad_end.inc.h:12
+msgid "At the foot of the Tower that now imposed itself on Gensōkyō’s skyline…"
+msgstr "이제 환상향의 하늘을 가리고 우뚝 선 탑 밑에서…"
+
+#: src/cutscenes/youmu_bad_end.inc.h:13
+msgid ""
+"…the greatest swordswoman of Gensōkyō and the Netherworld, Konpaku Yōmu, "
+"stood over a makeshift grave, praying.\n"
+msgstr ""
+"…환상향과 명계 최고의 검사, 콘파쿠 요우무가 임시로 만든 무덤 앞에서 기도를 올렸다.\n"
+
+#: src/cutscenes/youmu_bad_end.inc.h:14
+msgid ""
+"No, she hadn’t murdered her opponent. It was, perhaps, a little more "
+"troubling than that…"
+msgstr "상대를 죽인 건 아니었다. 어쩌면 그보다 조금 더 마음에 걸리는 일이었다…"
+
+#: src/cutscenes/youmu_bad_end.inc.h:18
+msgid "Tell me again… she simply vanished? In mid-air?"
+msgstr "다시 말해 줄래… 그냥 사라졌다고? 공중에서?"
+
+#: src/cutscenes/youmu_bad_end.inc.h:19
+msgid "Yes. One moment she was there, and the next, she was not."
+msgstr "네. 분명 눈앞에 있었는데 순식간에 자취를 감췄어요."
+
+#: src/cutscenes/youmu_bad_end.inc.h:20
+msgid ""
+"The vampire girl from before also disappeared, in addition to all of the "
+"loitering fairies."
+msgstr "아까 그 흡혈귀 소녀도, 주위를 어슬렁거리던 요정들도 다 사라졌어요."
+
+#: src/cutscenes/youmu_bad_end.inc.h:21
+msgid ""
+"It was as if everything within it ceased to exist entirely, except myself."
+msgstr "저 빼고는 그 안에 있던 모든 게 통째로 존재를 멈춘 것 같았어요."
+
+#: src/cutscenes/youmu_bad_end.inc.h:25
+msgid ""
+"Thus, I must assume I have caused their demise in some way, despite my best "
+"intentions."
+msgstr "그러니 좋은 뜻으로 했어도 제가 어떻게든 그들을 죽게 한 게 아닐까 싶어요."
+
+#: src/cutscenes/youmu_bad_end.inc.h:26
+msgid ""
+"That woman, Elly… we knew each other for such a short time, yet her passion "
+"and fury affected me so deeply."
+msgstr "그 엘리라는 분… 아주 잠깐 만났는데도 그분의 열정과 분노가 제게 깊이 와 닿았어요."
+
+#: src/cutscenes/youmu_bad_end.inc.h:27
+msgid ""
+"Hmm… I don’t sense any lost souls here, and nobody like that passed through "
+"the Netherworld."
+msgstr "흠… 여기서 길 잃은 영혼은 느껴지지 않고, 명계를 지나간 이들 중에도 그런 사람은 없었어."
+
+#: src/cutscenes/youmu_bad_end.inc.h:28
+msgid ""
+"I doubt she has truly died, then… ah, but all this ‘parallel universes’ "
+"stuff is beyond me, hehehe."
+msgstr "정말 죽었을 것 같지는 않아… 아, 그래도 ‘평행우주’ 같은 건 도무지 모르겠네, 후후."
+
+#: src/cutscenes/youmu_bad_end.inc.h:32
+msgid ""
+"The Tower had ceased functioning, returning the land and yōkai around it to "
+"some semblance of status quo.\n"
+msgstr ""
+"탑이 가동을 멈추면서 주변 땅과 요괴들은 어느 정도 평소 모습을 되찾았다.\n"
+
+#: src/cutscenes/youmu_bad_end.inc.h:33
+msgid ""
+"But the instigators were nowhere to be found. It was as if they had never "
+"existed.\n"
+msgstr ""
+"하지만 일을 벌인 자들은 어디에도 없었다. 애초에 존재하지 않았던 것처럼.\n"
+
+#: src/cutscenes/youmu_bad_end.inc.h:34
+msgid ""
+"Yōmu's newfound fearlessness had been tempered as well, replaced with a "
+"sense of loss."
+msgstr "요우무가 새로이 얻은 두려움 없는 마음도 누그러지고, 그 자리에는 상실감이 남았다."
+
+#: src/cutscenes/youmu_bad_end.inc.h:38
+msgid "Thank you for humouring your humble servant’s odd request, Lady Yuyuko."
+msgstr "보잘것없는 하인의 엉뚱한 부탁을 들어주셔서 감사해요, 유유코 님."
+
+#: src/cutscenes/youmu_bad_end.inc.h:39
+msgid "Oh my, think nothing of it! You did great!"
+msgstr "어머, 별말을 다 하네! 정말 잘했어!"
+
+#: src/cutscenes/youmu_bad_end.inc.h:40
+msgid ""
+"But since we’re in the neighbourhood… do you think the kappa are running one "
+"of their famous festival grill stands?"
+msgstr "그런데 여기까지 온 김에… 캇파들이 그 유명한 축제 노점에서 꼬치를 굽고 있을까?"
+
+#: src/cutscenes/youmu_bad_end.inc.h:41
+msgid "As a celebration for the incident being resolved, perhaps…?"
+msgstr "이변 해결을 축하하는 자리로 괜찮지 않을까요…?"
+
+#: src/cutscenes/youmu_bad_end.inc.h:42
+msgid "We could go on a fun date! And I’m feeling a bit peckish…"
+msgstr "즐겁게 데이트하는 거지! 마침 출출하기도 하고…"
+
+#: src/cutscenes/youmu_bad_end.inc.h:46
+msgid ""
+"The kappa of Yōkai Mountain were throwing a ‘Gaze Upon The Incredible Tower "
+"(From A Safe Distance)’ festival, to encourage human and yōkai tourism after "
+"everyone had been scared off by the Tower.\n"
+msgstr ""
+"탑에 겁먹은 인간과 요괴들의 발길을 돌려 보려고 요괴의 산 캇파들은 ‘굉장한 탑 구경하기 (안전한 거리에서)’ 축제를 열고 있었다.\n"
+
+#: src/cutscenes/youmu_bad_end.inc.h:47
+msgid "Although, Yōmu found it difficult to enjoy herself, of course.\n"
+msgstr ""
+"물론 요우무는 마음껏 즐기기 어려웠다.\n"
+
+#: src/cutscenes/youmu_bad_end.inc.h:48
+msgid ""
+"Somewhere, somehow, she hoped the furiously righteous scythe-bearer was "
+"still out there, waiting for their rematch…"
+msgstr "맹렬할 만큼 정의로웠던 그 낫잡이가 어딘가에서 재대결을 기다리고 있기를 바랄 뿐이었다…"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:2
+msgid "Yōmu (Extra Stage Intro)"
+msgstr "요우무 (엑스트라 스테이지 서장)"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:7
+msgid "— The Netherworld"
+msgstr "— 명계"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:8
+msgid "The nexus between life and death."
+msgstr "삶과 죽음이 이어지는 곳."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:12
+msgid ""
+"The blademasters, Konpaku Yōmu and Elly, were enjoying a twilight duel "
+"between the sakura trees of the ethereal realm.\n"
+msgstr ""
+"황혼 무렵, 검의 달인 콘파쿠 요우무와 엘리는 저승의 벚나무 사이에서 가볍게 겨루고 있었다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:13
+msgid ""
+"The swordswoman was showing the scythe-bearer one of her favourite past-"
+"times: the mid-air bisecting sakura petals.\n"
+msgstr ""
+"검사는 낫잡이에게 자신이 가장 즐기는 소일거리 가운데 하나인 공중의 벚꽃잎 두 동강 내기를 보여 주고 있었다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:14
+msgid "Yōmu was quite proud of herself, and Elly equally as impressed."
+msgstr "요우무는 무척 뿌듯했고 엘리도 그만큼 감탄했다."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:18
+msgid ""
+"During their merriment, there was an interruption, as Elly fished some small "
+"device out of her dress pocket.\n"
+msgstr ""
+"한창 즐거운 와중에, 엘리가 옷 주머니를 뒤적여 작은 장치를 꺼내 들었다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:19
+msgid ""
+"It was a communication device of some sort that seemed to be vibrating "
+"vigorously, projecting an illusion into the air…\n"
+msgstr ""
+"일종의 통신 장치인 듯했다. 몹시 떨리며 공중에 환영을 띄웠다…\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:20
+msgid "Elly's expression suddenly ran cold."
+msgstr "엘리의 표정이 순간 싸늘하게 굳었다."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:24
+msgid "Hm? Is something the matter, my dear?"
+msgstr "응? 무슨 일이라도 있으신가요?"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:25
+msgid "The Tower…! No, it can’t be! But I…!"
+msgstr "탑이…! 아냐, 그럴 리가! 하지만 나는…!"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:26
+msgid "Has something changed?"
+msgstr "뭔가 달라졌나요?"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:27
+msgid "It’s turning back on! In fact, at its current rate of power, it could—"
+msgstr "다시 켜지고 있어요! 게다가 지금처럼 출력이 올라가면—"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:31
+msgid "… there’s no other explanation for this."
+msgstr "…이걸 설명할 다른 방법이 없어요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:32
+msgid "It’s her… the one I told you about."
+msgstr "그 여자예요… 전에 말했던."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:33
+msgid ""
+"The one who rescued me, but also manipulated me. The one I… ‘liberated’ the "
+"Tower from."
+msgstr "저를 구했지만 조종하기도 한 여자요. 제가 탑을 ‘해방’시킬 때 상대했던 그 사람이에요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:37
+msgid "Yōmu took a deep breath, sheathed her swords, and sighed.\n"
+msgstr ""
+"요우무는 깊게 숨을 들이쉬고 칼을 집어넣은 뒤 한숨을 내쉬었다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:38
+msgid "I see. So, she’s arrived on her own after all."
+msgstr "그렇군요. 결국 제 발로 찾아왔다는 거네요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:39
+msgid ""
+"I-I thought she would be imprisoned forever, until we were ready! But "
+"somehow, somehow she’s—"
+msgstr "저, 저희가 준비될 때까지 영원히 갇혀 있을 줄 알았어요! 그런데 어떻게, 어떻게 그 사람이—"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:40
+msgid ""
+"… she’s freed herself from her prison, and she no doubt intends to finish "
+"what she started."
+msgstr "…스스로 감옥을 빠져나왔군요. 분명 시작한 일을 끝낼 생각일 테고요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:41
+msgid "I see. Then it appears we no longer possess the luxury of time."
+msgstr "그렇군요. 그렇다면 느긋하게 있을 여유는 없겠네요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:45
+msgid "Yōmu took Elly's hands between her own, grinning confidently.\n"
+msgstr ""
+"요우무는 엘리의 두 손을 꼭 잡고 자신 있게 씩 웃었다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:46
+msgid "Elly! Let’s face her now, together!"
+msgstr "엘리! 지금 함께 맞서요!"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:47
+msgid "I-I… I thought we'd have more time! It’s too soon!"
+msgstr "저, 저는… 시간이 더 있을 줄 알았어요! 너무 일러요!"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:48
+msgid ""
+"I’m worried the machine will influence me again! I can’t put you at risk "
+"again, and I can’t go with you!"
+msgstr "다시 기계의 영향을 받을까 두려워요! 또 당신을 위험에 빠뜨릴 순 없어요. 함께 갈 수 없어요!"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:49
+msgid "Please forgive me, Yōmu!"
+msgstr "저를 용서해 줘요, 요우무!"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:53
+msgid "I completely understand."
+msgstr "충분히 이해해요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:54
+msgid "You… do?"
+msgstr "…이해한다고요?"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:55
+msgid ""
+"Yes, of course. There’s a time and place to face one’s fears. This is not "
+"your time or place, even somewhat literally."
+msgstr "네, 물론이죠. 두려움과 맞설 때와 장소는 정해져 있어요. 엘리에겐 지금도, 여기도 아니에요. 말 그대로의 뜻도 조금은 있고요."
+
+#: src/cutscenes/youmu_extra_intro.inc.h:56
+msgid ""
+"However, don’t think you've gotten off so easily. When I return, it shall be "
+"your turn to pay for dinner. Understand?"
+msgstr "그래도 이렇게 쉽게 넘어갈 생각은 말아요. 돌아오면 저녁은 당신이 사는 차례예요. 알겠죠?"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:60
+msgid "Elly couldn’t help but laugh, despite her fears.\n"
+msgstr ""
+"엘리는 두려움 속에서도 웃음을 참지 못했다.\n"
+
+#: src/cutscenes/youmu_extra_intro.inc.h:61
+msgid ""
+"After bidding Elly and Lady Yuyuko farewell, Yōmu returned to Gensōkyō, and "
+"headed towards the infernal Tower, as it began to shake and groan with "
+"impending doom…"
+msgstr "엘리와 유유코 님에게 작별을 고한 요우무는 환상향으로 돌아왔다. 탑은 닥쳐올 재앙을 알리듯 진동하며 신음했고, 요우무는 그 지옥의 탑을 향해 나아갔다…"
+
+#: src/cutscenes/youmu_good_end.inc.h:2
+msgid "Yōmu (Good Ending)"
+msgstr "요우무 (굿 엔딩)"
+
+#: src/cutscenes/youmu_good_end.inc.h:8
+msgid "A dignified shrine at the top of Yōkai Mountain."
+msgstr "요괴의 산 정상에 자리한 위엄 있는 신사."
+
+#: src/cutscenes/youmu_good_end.inc.h:12
+msgid ""
+"Atop the Mountain, the Tower of Babel stood silently, as if a sleeping giant."
+msgstr "산 정상의 바벨탑은 잠든 거인처럼 고요히 서 있었다."
+
+#: src/cutscenes/youmu_good_end.inc.h:13
+msgid ""
+"Below, at the not-so-humble Moriya Shrine, two blademasters were exchanging "
+"the techniques of their craft…"
+msgstr "그 아래, 제법 으리으리한 모리야 신사에서 두 달인은 서로의 검술을 나누고 있었다…"
+
+#: src/cutscenes/youmu_good_end.inc.h:17
+msgid ""
+"I’m sure you’re aware that the classic scythe was used by farmers, and was "
+"sometimes repurposed as a makeshift weapon—"
+msgstr "전통적인 낫은 농부들이 쓰던 도구였는데, 가끔 급한 대로 무기로도 썼다는 건 알고 계시겠죠—"
+
+#: src/cutscenes/youmu_good_end.inc.h:18
+msgid ""
+"Yes, of course. Some of the finest martial arts evolved from the practices "
+"of common folk—"
+msgstr "네, 물론이에요. 가장 뛰어난 무술 중에도 평범한 사람들의 일상에서 나온 게 있어요—"
+
+#: src/cutscenes/youmu_good_end.inc.h:22
+msgid ""
+"After the incident, Elly and Kurumi agreed to surrender, and disabled the "
+"Tower's ability to ‘enlighten’.\n"
+msgstr ""
+"이변이 끝난 뒤, 엘리와 쿠루미는 항복하고 탑의 ‘깨달음’을 주는 기능을 껐다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:23
+msgid ""
+"Their dispositions softened considerably, and they apologized profusely for "
+"what they had tried to do.\n"
+msgstr ""
+"둘은 한결 온순해졌고, 저지르려던 일을 두고 거듭 사과했다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:24
+msgid ""
+"But even as everyone else returned to their usual selves, it seemed that "
+"Konpaku Yōmu had retained nearly all of the newfound confidence…"
+msgstr "모두가 평소 모습으로 돌아갔지만, 콘파쿠 요우무에게는 새로 얻은 자신감이 거의 그대로 남은 듯했다…"
+
+#: src/cutscenes/youmu_good_end.inc.h:28
+msgid "This Gensōkyō is so different compared to the one I was used to."
+msgstr "이 환상향은 제가 알던 곳과 너무 달라요."
+
+#: src/cutscenes/youmu_good_end.inc.h:29
+msgid "What was your Gensōkyō like, if I may ask?"
+msgstr "혹시 당신의 환상향은 어떤 곳이었는지 물어봐도 될까요?"
+
+#: src/cutscenes/youmu_good_end.inc.h:30
+msgid ""
+"Mostly, a lot smaller. Practically barren compared to this one. It felt more "
+"like a road-side food stand."
+msgstr "일단 훨씬 작았어요. 여기와 비교하면 거의 황량했어요. 길가의 포장마차 같은 느낌이었죠."
+
+#: src/cutscenes/youmu_good_end.inc.h:31
+msgid "Hmm, fascinating…"
+msgstr "흠, 흥미롭네요…"
+
+#: src/cutscenes/youmu_good_end.inc.h:35
+msgid ""
+"I know I said this before, but I still feel like a fool after everything."
+msgstr "전에도 한 얘기지만, 다 끝나고 보니 여전히 제가 바보 같아요."
+
+#: src/cutscenes/youmu_good_end.inc.h:36
+msgid "I was miserable about my home, but to go that far…"
+msgstr "고향 때문에 괴로웠다고 해도 그렇게까지 하다니…"
+
+#: src/cutscenes/youmu_good_end.inc.h:37
+msgid "It seems like the one most overcome by madness was myself."
+msgstr "광기에 가장 깊이 사로잡힌 건 저 자신이었던 것 같아요."
+
+#: src/cutscenes/youmu_good_end.inc.h:38
+msgid ""
+"I know everyone here accepted my apology, but I’m still truly sorry for what "
+"I did."
+msgstr "모두 제 사과를 받아 주셨지만, 제가 한 일은 정말 죄송해요."
+
+#: src/cutscenes/youmu_good_end.inc.h:42
+msgid "Your pain was legitimate, even if your expression of it was not."
+msgstr "그 마음을 표현한 방식은 잘못됐어도, 느꼈던 아픔은 진짜였어요."
+
+#: src/cutscenes/youmu_good_end.inc.h:43
+msgid ""
+"Now that you've recognized that, you are welcome here, like anyone else."
+msgstr "이제 그걸 깨달았으니, 여느 사람과 마찬가지로 이곳에서 환영받을 거예요."
+
+#: src/cutscenes/youmu_good_end.inc.h:44
+msgid ""
+"Tomorrow, provided Lady Yuyuko has no business for me, I would like to show "
+"you what the Netherworld and Gensōkyō have to offer!"
+msgstr "내일 유유코 님이 따로 시키실 일이 없다면, 명계와 환상향을 구경시켜 드리고 싶어요!"
+
+#: src/cutscenes/youmu_good_end.inc.h:45
+msgid ""
+"Perhaps we could even visit a popular ramen shop nearby. I’m feeling "
+"generous, so it shall be my treat!"
+msgstr "근처에 인기 있는 라멘집에도 가 볼까요? 기분 좋으니 제가 한턱낼게요!"
+
+#: src/cutscenes/youmu_good_end.inc.h:49
+msgid "O-oh! S-sure, that would be wonderful!"
+msgstr "아, 아! 조, 좋아요. 정말 근사하겠네요!"
+
+#: src/cutscenes/youmu_good_end.inc.h:50
+msgid "W-Well, I ought to return to my duties at the shrine."
+msgstr "그, 그럼 신사 일로 돌아가 봐야겠어요."
+
+#: src/cutscenes/youmu_good_end.inc.h:51
+msgid ""
+"I hope the green-haired shrine maiden doesn’t talk my ear off about obsolete "
+"entertainment technology again…"
+msgstr "초록 머리 무녀가 또 철 지난 오락 기기 얘기로 귀가 아프게 하지 않았으면 좋겠네요…"
+
+#: src/cutscenes/youmu_good_end.inc.h:52
+msgid ""
+"I commend you for complying with your penance, despite its… cruel hardships."
+msgstr "그… 혹독한 고난 속에서도 벌을 묵묵히 받으시다니 훌륭해요."
+
+#: src/cutscenes/youmu_good_end.inc.h:53
+msgid ""
+"\n"
+"The pair of them laughed.\n"
+msgstr ""
+"\n"
+"두 사람은 웃음을 터뜨렸다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:57
+msgid ""
+"The two blademasters had become practically inseparable in an incredibly "
+"short time.\n"
+msgstr ""
+"두 달인은 믿기 어려울 만큼 짧은 시간 안에 떼려야 뗄 수 없는 사이가 됐다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:58
+msgid ""
+"As they spent many evenings dueling, practicing, and drinking merrily, many "
+"folks commented on how they had never seen Yōmu so thrilled."
+msgstr "둘이 밤마다 겨루고 수련하며 즐겁게 술을 마시니, 요우무가 저렇게 신난 건 처음 본다는 이야기가 여기저기서 나왔다."
+
+#: src/cutscenes/youmu_good_end.inc.h:62
+msgid ""
+"Despite the incident being resolved, nobody had figured out how to remove "
+"the Tower, and most were too anxious to even think about it.\n"
+msgstr ""
+"이변은 해결됐지만 탑을 치울 방법은 아무도 찾지 못했다. 대부분은 생각만 해도 불안해했다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:63
+msgid ""
+"And with its lingering, menacing visage blighting the skyline, many wondered "
+"if the Tower was truly inert and harmless.\n"
+msgstr ""
+"흉물스러운 모습으로 하늘을 가리는 탑을 보며, 많은 이가 탑이 정말 멈췄고 무해해졌는지 의문을 품었다.\n"
+
+#: src/cutscenes/youmu_good_end.inc.h:64
+msgid ""
+"Meanwhile, in the Netherworld, a certain gap yōkai and her ghostly companion "
+"discussed details of an ancient future’s past…"
+msgstr "한편 명계에서는 어느 틈새 요괴와 그 유령 친구가 오래된 미래의 과거에 대해 이야기를 나눴다…"
+
+#: src/dialog/dialog_macros.h:71 src/menu/charprofile.c:93
+#: src/stages/stage1/cirno.c:27
+msgid "Cirno"
+msgstr "치르노"
+
+#: src/dialog/dialog_macros.h:71 src/menu/charprofile.c:94
+msgid "Thermodynamic Ice Fairy"
+msgstr "열역학의 얼음 요정"
+
+#: src/dialog/dialog_macros.h:72 src/menu/charprofile.c:104
+#: src/stages/stage2/hina.c:43
+msgid "Kagiyama Hina"
+msgstr "카기야마 히나"
+
+#: src/dialog/dialog_macros.h:72 src/menu/charprofile.c:105
+msgid "Gyroscopic Pestilence God"
+msgstr "자이로스코프의 액신"
+
+#: src/dialog/dialog_macros.h:73 src/menu/charprofile.c:126
+msgid "Wriggle Nightbug"
+msgstr "리글 나이트버그"
+
+#: src/dialog/dialog_macros.h:73 src/menu/charprofile.c:127
+msgid "Insect Rights Activist"
+msgstr "곤충 권리 운동가"
+
+#: src/dialog/dialog_macros.h:74 src/menu/charprofile.c:138
+msgid "High-Society Phlebotomist"
+msgstr "사교계의 채혈사"
+
+#: src/dialog/dialog_macros.h:75 src/menu/charprofile.c:148
+#: src/stages/stage5/iku.c:112
+msgid "Nagae Iku"
+msgstr "나가에 이쿠"
+
+#: src/dialog/dialog_macros.h:75 src/menu/charprofile.c:149
+msgid "Fulminologist of the Heavens"
+msgstr "천상계의 낙뢰학자"
+
+#: src/dialog/dialog_macros.h:76 src/menu/charprofile.c:160
+msgid "The Theoretical Reaper"
+msgstr "이론의 사신"
+
+#: src/dialog/marisa.c:23
+msgid "Snow again? But I just put away my winter coat."
+msgstr "또 눈이야? 겨울 코트 이제 막 넣어 뒀는데."
+
+#: src/dialog/marisa.c:25
+msgid "…even though it’s half-way through summer already."
+msgstr "…벌써 한여름인데 말이야."
+
+#: src/dialog/marisa.c:28
+msgid "Don’t you like the cold weather???"
+msgstr "넌 추운 날씨가 싫어???"
+
+#: src/dialog/marisa.c:32
+msgid "It should be winter all the time!"
+msgstr "언제나 겨울이어야 해!"
+
+#: src/dialog/marisa.c:35
+msgid "Mind paying to get my coat cleaned, then?"
+msgstr "그럼 내 코트 세탁비 좀 내 줄래?"
+
+#: src/dialog/marisa.c:37
+msgid "I was gonna get it done in the fall, but now…"
+msgstr "가을에 맡기려고 했는데 이젠…"
+
+#: src/dialog/marisa.c:40
+msgid "Why would I do that?! You’re never going to pay me back!"
+msgstr "내가 그걸 왜 내?! 넌 어차피 나한테 안 갚을 거잖아!"
+
+#: src/dialog/marisa.c:43
+msgid "I’m gonna turn you into an ice cube!"
+msgstr "얼음덩어리로 만들어 줄게!"
+
+#: src/dialog/marisa.c:46
+msgid "Really? I prefer shaved ice, myself."
+msgstr "그래? 난 빙수가 좋은데."
+
+#: src/dialog/marisa.c:60
+msgid "Why don’t you go play with your new friend, the one from Hell?"
+msgstr "지옥에서 온 네 새 친구랑 놀지 그래?"
+
+#: src/dialog/marisa.c:61
+msgid "Maybe then it’d be more of a fair fight."
+msgstr "그럼 좀 상대가 될지도 모르잖아."
+
+#: src/dialog/marisa.c:63
+msgid "Ouch…"
+msgstr "아야…"
+
+#: src/dialog/marisa.c:64
+msgid "I-I mean, last time she lost! And next time, you will too!"
+msgstr "내, 내 말은, 지난번엔 걔가 졌어! 다음엔 너도 질 거야!"
+
+#: src/dialog/marisa.c:66
+msgid "Sure, sure."
+msgstr "그래, 그래."
+
+#: src/dialog/marisa.c:82
+msgid "Geez, this place is kinda sad now."
+msgstr "이런, 여기도 쓸쓸해졌네."
+
+#: src/dialog/marisa.c:83
+msgid "What would be causin’ the yōkai to get all weird, anyways?"
+msgstr "대체 뭐 때문에 요괴들이 다 이상해졌지?"
+
+#: src/dialog/marisa.c:86
+msgid "Why hello, Ms. Kirisame."
+msgstr "어머, 안녕하세요, 키리사메 양."
+
+#: src/dialog/marisa.c:89
+msgid "You seem to be as reckless as always. I recommend turning back."
+msgstr "여전히 무모하시네요. 돌아가시는 게 좋겠어요."
+
+#: src/dialog/marisa.c:92
+msgid "Thanks for the advice! I’ll be ignoring it, though."
+msgstr "충고는 고마워! 흘려들을 거지만."
+
+#: src/dialog/marisa.c:93
+msgid "See ya."
+msgstr "나중에 봐."
+
+#: src/dialog/marisa.c:97
+msgid "Oh my… you’re quite the rebellious one, aren’t you?"
+msgstr "어머나… 참 반항적이시군요?"
+
+#: src/dialog/marisa.c:98
+msgid "Such confidence, ignoring my warning like that."
+msgstr "제 경고를 무시하시다니 자신감이 넘치세요."
+
+#: src/dialog/marisa.c:101
+msgid "I’ll take that as a compliment."
+msgstr "칭찬으로 들을게."
+
+#: src/dialog/marisa.c:104
+msgid ""
+"And do you know what happens to naughty girls who don’t listen to their "
+"elders?"
+msgstr "어른 말 안 듣는 못된 아이가 어떻게 되는지 아세요?"
+
+#: src/dialog/marisa.c:105
+msgid "They get showered in misfortune for years!"
+msgstr "몇 년이고 불행을 뒤집어쓰게 된답니다!"
+
+#: src/dialog/marisa.c:118
+msgid "You’re way more snippy than usual today."
+msgstr "오늘따라 평소보다 훨씬 까칠하네."
+
+#: src/dialog/marisa.c:119
+msgid "It’s kinda annoyin’, honestly."
+msgstr "솔직히 좀 짜증 나."
+
+#: src/dialog/marisa.c:121
+msgid "H-how mean…"
+msgstr "너무, 너무해요…"
+
+#: src/dialog/marisa.c:122
+msgid "Don’t you see I was just trying to keep you safe…?"
+msgstr "당신이 위험할까 봐 그랬던 건데 모르시겠어요…?"
+
+#: src/dialog/marisa.c:124
+msgid "Don’t get all motherly on me now."
+msgstr "갑자기 엄마처럼 굴지 마."
+
+#: src/dialog/marisa.c:126
+msgid "I’ve had enough of that for a lifetime."
+msgstr "그런 건 이제 지긋지긋하거든."
+
+#: src/dialog/marisa.c:142
+msgid ""
+"Geez, everyone’s getting even more reckless the further up I go. What gives?"
+msgstr "에이, 위로 갈수록 다들 더 무모해지네. 뭐가 문제야?"
+
+#: src/dialog/marisa.c:145
+msgid "Wait ‘til you meet their leader!"
+msgstr "우두머리를 만나 보면 더 놀랄걸!"
+
+#: src/dialog/marisa.c:148
+msgid "Yeah, I’m gonna have to ask their leader a bunch‘a questions for sure."
+msgstr "그래, 그 우두머리한텐 물을 게 한두 가지가 아니야."
+
+#: src/dialog/marisa.c:151
+msgid "Feel free to go ahead. I’m listening."
+msgstr "얼마든지 물어봐. 듣고 있어."
+
+#: src/dialog/marisa.c:153
+msgid "Oh, you’re the messenger?"
+msgstr "어, 전령이야?"
+
+#: src/dialog/marisa.c:155
+msgid "Mind passin’ a message along?"
+msgstr "말 좀 전해 줄래?"
+
+#: src/dialog/marisa.c:159
+msgid "Um, OBVIOUSLY I’m not the messenger!"
+msgstr "척 봐도 전령은 아니잖아!"
+
+#: src/dialog/marisa.c:161
+msgid "Yeah, I’m the great leader of Insectkind!"
+msgstr "그래, 내가 곤충족의 위대한 지도자야!"
+
+#: src/dialog/marisa.c:164
+msgid "Great leader? What, did the insects unionize or somethin’?"
+msgstr "위대한 지도자? 뭐야, 곤충들도 노조라도 만들었어?"
+
+#: src/dialog/marisa.c:167
+msgid "No! I told you, I’m the leader! The mastermind!"
+msgstr "아냐! 내가 지도자라고 했잖아! 총지휘자!"
+
+#: src/dialog/marisa.c:169
+msgid "So, what’s your question?"
+msgstr "그래서 뭘 묻고 싶은데?"
+
+#: src/dialog/marisa.c:172
+msgid "Hmm, guess I forgot."
+msgstr "흠, 까먹었나 봐."
+
+#: src/dialog/marisa.c:173
+msgid "What’s yer deal, anyways?"
+msgstr "넌 그래서 뭘 어쩌려고?"
+
+#: src/dialog/marisa.c:176
+msgid "We insects have three demands:"
+msgstr "우리 곤충의 요구는 세 가지다."
+
+#: src/dialog/marisa.c:177
+msgid "First: say nay to insect spray!"
+msgstr "첫째, 살충제는 사절!"
+
+#: src/dialog/marisa.c:178
+msgid "Second: swat the swatters!"
+msgstr "둘째, 파리채는 우리가 후려친다!"
+
+#: src/dialog/marisa.c:180
+msgid "Third: the right to bite!"
+msgstr "셋째, 물어뜯을 권리를 달라!"
+
+#: src/dialog/marisa.c:181
+msgid "Fourth—!"
+msgstr "넷째—!"
+
+#: src/dialog/marisa.c:184
+msgid ""
+"Okay okay, this is great ‘n all, but I’ve honestly got more important stuff "
+"to do."
+msgstr "그래, 그래. 다 좋은데 난 솔직히 더 중요한 일이 있거든."
+
+#: src/dialog/marisa.c:185
+msgid "… and ya don’t got a clue about what’s goin’ on, do ya?"
+msgstr "…그리고 넌 무슨 일이 벌어지는지 하나도 모르지?"
+
+#: src/dialog/marisa.c:189
+msgid "Maybe I know more than you think."
+msgstr "내가 네 생각보다 많이 알 수도 있잖아."
+
+#: src/dialog/marisa.c:191
+msgid "But it’s NOTHING I’d tell an usurper of Insectkind’s glory!"
+msgstr "하지만 곤충족의 영광을 빼앗으려는 놈한텐 한마디도 안 할 거야!"
+
+#: src/dialog/marisa.c:205
+msgid "Tougher than usual, but not tough enough."
+msgstr "평소보다야 셌는데, 아직 멀었네."
+
+#: src/dialog/marisa.c:206
+msgid "Where’d ya pick up those new moves, anyway?"
+msgstr "그나저나 그 새 기술은 어디서 배웠어?"
+
+#: src/dialog/marisa.c:208
+msgid "Aw! It was, um… the great vision of our glorious Insect past!"
+msgstr "아! 그게, 음… 위대한 곤충의 과거를 환상으로 봤어!"
+
+#: src/dialog/marisa.c:209
+msgid "It was in the age of Car—… Carb—… the age of Carbs!"
+msgstr "석… 석탄… 그러니까 탄수화물 시대였어!"
+
+#: src/dialog/marisa.c:212
+msgid "‘Glorious insect past’? ‘Carbs’?"
+msgstr "‘위대한 곤충의 과거’? ‘탄수화물’?"
+
+#: src/dialog/marisa.c:214
+msgid ""
+"Oh, ya must mean the Carboniferous Period. With the giant bug- err, insects, "
+"‘n all that."
+msgstr "아, 석탄기 얘기구나. 거대한 벌레, 아니, 곤충이 살았던 시대."
+
+#: src/dialog/marisa.c:215
+msgid "I remember that doctor at Eientei goin’ off about it once."
+msgstr "예전에 영원정의 의사가 그 얘기를 신나게 했던 게 기억나."
+
+#: src/dialog/marisa.c:217
+msgid "Only time I’d seen her so excited…"
+msgstr "그 사람이 그렇게 신난 건 처음 봤는데…"
+
+#: src/dialog/marisa.c:219
+msgid "Yeah, that!"
+msgstr "그래, 그거!"
+
+#: src/dialog/marisa.c:221
+msgid "Do you want to be an ally in our glorious conquest…?"
+msgstr "우리의 위대한 정복에 동참할래…?"
+
+#: src/dialog/marisa.c:224
+msgid "Maybe later."
+msgstr "다음에."
+
+#: src/dialog/marisa.c:226
+msgid "Probably never."
+msgstr "아마 평생 안 하겠지만."
+
+#: src/dialog/marisa.c:243
+msgid "Oh wow, a mysterious, magical mansion!"
+msgstr "와, 신비한 마법의 저택이네!"
+
+#: src/dialog/marisa.c:245
+msgid "… how generic can you get?"
+msgstr "…이보다 더 뻔할 수 있나?"
+
+#: src/dialog/marisa.c:248
+msgid "And to top it off, a western witch!"
+msgstr "거기다 서양 마녀까지!"
+
+#: src/dialog/marisa.c:250
+msgid "Seen it a thousand times already. It’s such a boring motif."
+msgstr "천 번은 더 봤어. 정말 지겨운 소재야."
+
+#: src/dialog/marisa.c:253
+msgid "Right? But I make up for it with my devilish charm."
+msgstr "그렇지? 그 대신 내가 악마 같은 매력이 있잖아."
+
+#: src/dialog/marisa.c:256
+msgid "But that theme is so overdone…"
+msgstr "그런 소재는 너무 우려먹었다고…"
+
+#: src/dialog/marisa.c:258
+msgid "What’s next? A maid?"
+msgstr "다음은 뭔데? 메이드?"
+
+#: src/dialog/marisa.c:260
+msgid ""
+"A little girl with almost no dialogue who becomes a fan-favourite anyways?"
+msgstr "대사는 거의 없는데도 인기 폭발하는 어린 여자애?"
+
+#: src/dialog/marisa.c:261
+msgid "One that’ll have her personality massacred by the fans?"
+msgstr "팬들 손에 성격이 완전히 망가지는 그런 애?"
+
+#: src/dialog/marisa.c:264
+msgid ""
+"Maybe they’ll even make her something edgy like a vampire to drive up sales."
+msgstr "매출 올리겠다고 자극적으로 흡혈귀 같은 걸로 만들지도 모르지."
+
+#: src/dialog/marisa.c:267
+msgid "Ugh! Maybe I’ve been reading too much manga that those tengu churn out."
+msgstr "으! 텐구들이 찍어 내는 만화를 너무 많이 읽었나 봐."
+
+#: src/dialog/marisa.c:270
+msgid "The tengu write manga now?"
+msgstr "이제 텐구들이 만화도 그려?"
+
+#: src/dialog/marisa.c:272
+msgid "Writin’ pure ficiton is more honest for them, I guess."
+msgstr "순전히 지어낸 글을 쓰는 편이 그 녀석들한텐 더 정직하겠네."
+
+#: src/dialog/marisa.c:276
+msgid "Yeah, duh?"
+msgstr "당연하지!"
+
+#: src/dialog/marisa.c:277
+msgid "Of course, most of it is garbage that only weirdos like!"
+msgstr "물론 대부분 괴짜나 좋아할 쓰레기고!"
+
+#: src/dialog/marisa.c:279
+msgid "And don’t EVEN get me started on certain character designs! So generic!"
+msgstr "몇몇 캐릭터 디자인 얘기는 꺼내지도 마! 너무 뻔하다고!"
+
+#: src/dialog/marisa.c:282
+msgid "Maybe they oughta hire someone with some fashion sense."
+msgstr "옷 입는 감각 좀 있는 사람을 뽑아야겠어."
+
+#: src/dialog/marisa.c:285
+msgid "That’d be me, then!"
+msgstr "그게 바로 나야!"
+
+#: src/dialog/marisa.c:286
+msgid "My ideas would surely make a splash, if they’d recognize my talent!"
+msgstr "내 재능을 알아주기만 하면 내 아이디어가 큰 반향을 일으킬 거라고!"
+
+#: src/dialog/marisa.c:289
+msgid "Eh? Maybe…"
+msgstr "어? 그럴지도…"
+
+#: src/dialog/marisa.c:292
+msgid "Huh?!"
+msgstr "뭐?!"
+
+#: src/dialog/marisa.c:295
+msgid "Your outfit’s missin’ somethin'…"
+msgstr "네 옷차림에 뭔가 빠졌거든…"
+
+#: src/dialog/marisa.c:298
+msgid "H-Hmph! I could say the same about you!"
+msgstr "흥, 흥! 너한테도 똑같이 말할 수 있거든!"
+
+#: src/dialog/marisa.c:300
+msgid "Seriously, it’s just a plain generic witch outfit!"
+msgstr "진짜 뻔하고 평범한 마녀 옷이잖아!"
+
+#: src/dialog/marisa.c:303
+msgid "That’s just because it’s summer!"
+msgstr "그건 지금 여름이라 그래!"
+
+#: src/dialog/marisa.c:305
+msgid ""
+"My winter petticoats are legendary. Girls across Gensōkyō talk about ‘em."
+msgstr "내 겨울철 페티코트는 전설이라고. 환상향 여자애들 사이에서도 소문났어."
+
+#: src/dialog/marisa.c:307
+msgid "In fact, there’s a few of ‘em, uh, deeper inside this mansion."
+msgstr "사실 몇 벌은, 어, 이 저택 안쪽에 있어."
+
+#: src/dialog/marisa.c:309
+msgid "So I’ll be headin’ in, then."
+msgstr "그럼 들어가 볼게."
+
+#: src/dialog/marisa.c:313
+msgid "Oh, I’m not letting you go without a fight!"
+msgstr "한판 붙기 전엔 못 가!"
+
+#: src/dialog/marisa.c:315
+msgid "Let’s see who’s the most fashionable here, witch!"
+msgstr "여기서 누가 제일 옷을 잘 입는지 보자고, 마녀!"
+
+#: src/dialog/marisa.c:329
+msgid "Whoever has the best petticoat wins. It’s a scientific fact."
+msgstr "페티코트가 멋진 쪽이 이겨. 과학적으로 증명된 사실이지."
+
+#: src/dialog/marisa.c:331
+msgid "… but since when do I care about scientific facts?"
+msgstr "…그런데 내가 언제부터 과학적 사실을 따졌지?"
+
+#: src/dialog/marisa.c:333
+msgid "W-wait, what was I doing again?"
+msgstr "자, 잠깐, 내가 뭐 하고 있었더라?"
+
+#: src/dialog/marisa.c:334
+msgid "(Y-yeah, that’s it, play it off as amnesia…"
+msgstr "(그, 그래, 기억상실인 척 넘어가는 거야…"
+
+#: src/dialog/marisa.c:335
+msgid "(But, hmm… haven’t I seen this nerdy-looking girl before…?)"
+msgstr "(그런데 흠… 이런 책벌레처럼 생긴 애를 어디서 본 적 없나…?)"
+
+#: src/dialog/marisa.c:336
+msgid "Uuu, I don’t remember anything at all!!"
+msgstr "으으, 아무것도 기억이 안 나!!"
+
+#: src/dialog/marisa.c:339
+msgid "Ah, sorry, sorry. I think ya slipped ‘n hit your head."
+msgstr "아, 미안. 네가 미끄러지면서 머리를 부딪쳤나 봐."
+
+#: src/dialog/marisa.c:341
+msgid "I’m Gensōkyō’s… petticoat inspector."
+msgstr "난 환상향의… 페티코트 검사관이야."
+
+#: src/dialog/marisa.c:343
+msgid "I’m here to inspect the petticoats in this here mansion."
+msgstr "이 저택의 페티코트를 검사하러 왔어."
+
+#: src/dialog/marisa.c:345
+msgid "Ya were just lettin’ me in, so I’ll be off, then."
+msgstr "네가 막 들어가라고 했으니 이만 간다."
+
+#: src/dialog/marisa.c:348
+msgid "Uhm, I kind of doubt that…"
+msgstr "어, 아무래도 아닌 것 같은데…"
+
+#: src/dialog/marisa.c:350
+msgid "Not that I could stop you, anyways…"
+msgstr "어차피 내가 널 막을 수도 없겠지만…"
+
+#: src/dialog/marisa.c:352
+msgid "Ugh, I didn’t sign up to get beaten like this!"
+msgstr "으, 이렇게 두들겨 맞으려고 지원한 건 아닌데!"
+
+#: src/dialog/marisa.c:355
+msgid "‘Sign up’? I thought you didn’t remember anything."
+msgstr "‘지원’했다고? 아무것도 기억 안 난다며."
+
+#: src/dialog/marisa.c:358
+msgid "N-Nevermind!"
+msgstr "아, 아무것도 아냐!"
+
+#: src/dialog/marisa.c:375
+msgid "This place is fascinatin’!"
+msgstr "여기 정말 흥미진진한데!"
+
+#: src/dialog/marisa.c:376
+msgid "I gotta tell Nitori!"
+msgstr "니토리한테 알려 줘야겠어!"
+
+#: src/dialog/marisa.c:379
+msgid "I would not recommend getting too enamoured, young witch."
+msgstr "너무 푹 빠지진 말거라, 어린 마녀야."
+
+#: src/dialog/marisa.c:381
+msgid "I’m surprised to see you here. How have you been?"
+msgstr "여기서 널 보다니 뜻밖이구나. 그동안 어떻게 지냈니?"
+
+#: src/dialog/marisa.c:383
+msgid "What grimoire would this be in…?"
+msgstr "이런 건 어느 마도서에 나오려나…?"
+
+#: src/dialog/marisa.c:384
+msgid "Hmm… probably a major illusion of some kind…?"
+msgstr "음… 아마 대규모 환영 마법 같은 거겠지…?"
+
+#: src/dialog/marisa.c:385
+msgid ""
+"That’d be easier than making the bricks weightless, ‘n it’s a good disguise…"
+msgstr "벽돌을 가볍게 하는 것보다 쉽고, 위장하기도 좋으니까…"
+
+#: src/dialog/marisa.c:389
+msgid "… pardon me, are you conversing with yourself?"
+msgstr "…실례지만, 지금 혼잣말하는 거니?"
+
+#: src/dialog/marisa.c:392
+msgid "Huh? No, I was askin’ ya a question."
+msgstr "어? 아니, 너한테 물었는데."
+
+#: src/dialog/marisa.c:394
+msgid "An interesting theory, I suppose."
+msgstr "흥미로운 가설이구나."
+
+#: src/dialog/marisa.c:396
+msgid "It’d make sense though, right?"
+msgstr "그래도 말이 되잖아, 그렇지?"
+
+#: src/dialog/marisa.c:398
+msgid ""
+"It appeared outta nowhere. If it were real brick, the air displacement alone "
+"woulda caused a huge noise…"
+msgstr "허공에서 갑자기 나타났잖아. 진짜 벽돌이었다면 공기가 밀려나는 소리만으로도 엄청 시끄러웠을걸…"
+
+#: src/dialog/marisa.c:399
+msgid "And it’d take so much power, too."
+msgstr "필요한 힘도 엄청날 테고."
+
+#: src/dialog/marisa.c:400
+msgid "Definitely an illusion, then."
+msgstr "그럼 분명 환영이야."
+
+#: src/dialog/marisa.c:402
+msgid "The premise of your theory is flawed, unfortunately."
+msgstr "안됐지만 네 가설은 전제부터 틀렸어."
+
+#: src/dialog/marisa.c:405
+msgid "The technology on display here is beyond our current comprehension."
+msgstr "여기 쓰인 기술은 지금 우리의 이해를 넘어선단다."
+
+#: src/dialog/marisa.c:408
+msgid "Technology? Whoa, so yer sayin’ this is REAL brick?!"
+msgstr "기술? 잠깐, 그럼 이게 진짜 벽돌이라는 거야?!"
+
+#: src/dialog/marisa.c:410
+msgid "*tap tap*"
+msgstr "*톡 톡*"
+
+#: src/dialog/marisa.c:412
+msgid ""
+"It’s so cold it’s almost creepy, like it was suckin’ magic right outta my "
+"fingers."
+msgstr "소름 돋을 만큼 차가운데. 손가락에서 마력을 빨아 가는 것 같아."
+
+#: src/dialog/marisa.c:414
+msgid "But that means the tower… has corporeal form?!"
+msgstr "그럼 이 탑에… 실체가 있단 말이야?!"
+
+#: src/dialog/marisa.c:415
+msgid "Dang! Now I GOTTA meet the owner!"
+msgstr "세상에! 이젠 주인을 꼭 만나 봐야겠어!"
+
+#: src/dialog/marisa.c:416
+msgid "What grimoires does she got to pull somethin’ like this off?!"
+msgstr "이런 걸 해낼 정도면 대체 어떤 마도서가 있는 거야?!"
+
+#: src/dialog/marisa.c:419
+msgid "I-I would imagine she does not use grimoires, or magic."
+msgstr "내, 내가 보기엔 그 사람은 마도서도, 마법도 쓰지 않아."
+
+#: src/dialog/marisa.c:421
+msgid ""
+"This is highly complex machinery, likely relying on advanced computational—"
+msgstr "고도의 연산에 의존하는 아주 복잡한 기계로 보이는데—"
+
+#: src/dialog/marisa.c:423
+msgid "But then, what’s the power source?"
+msgstr "그럼 동력원은 뭔데?"
+
+#: src/dialog/marisa.c:424
+msgid "Not even nuclear fusion could sustain somethin’ like this!"
+msgstr "핵융합으로도 이 정도는 감당 못 할 텐데!"
+
+#: src/dialog/marisa.c:427
+msgid "I-I am not sure of its exact mechanics—"
+msgstr "나, 나도 정확한 원리는 모르겠구나—"
+
+#: src/dialog/marisa.c:430
+msgid "Where’d y’say she was?"
+msgstr "아까 어디에 있다고 했지?"
+
+#: src/dialog/marisa.c:433
+msgid "You mean…?"
+msgstr "누구를…?"
+
+#: src/dialog/marisa.c:436
+msgid "The owner, o’ course! Upstairs, right?"
+msgstr "당연히 주인 말이지! 위층에 있지?"
+
+#: src/dialog/marisa.c:439
+msgid ""
+"Perhaps the thin atmosphere at this elevation has gotten to you. I will not "
+"divulge any further information, for your own protection."
+msgstr "너무 높이 올라와 공기가 희박한 탓인가 보구나. 너를 위해 더는 아무것도 알려 주지 않겠어."
+
+#: src/dialog/marisa.c:442
+msgid "What’s her name?"
+msgstr "이름은 뭔데?"
+
+#: src/dialog/marisa.c:444
+msgid "Why are you not listening to me…?"
+msgstr "왜 내 말을 안 듣는 거니…?"
+
+#: src/dialog/marisa.c:447
+msgid "Do ya got any tips on talkin’ to her, maybe make her loosen up a bit?"
+msgstr "대화할 때 요령 있어? 긴장을 좀 풀어 주려면 어떻게 하면 돼?"
+
+#: src/dialog/marisa.c:449
+msgid "I don’t wanna blow my chance."
+msgstr "기회를 날리고 싶진 않거든."
+
+#: src/dialog/marisa.c:452
+msgid ""
+"I am trying to spare you further peril, yet all you can do is talk over me. "
+"Be more considerate."
+msgstr "더 큰 위험을 피하게 해 주려는데, 넌 내 말을 끊기만 하는구나. 상대를 좀 배려하렴."
+
+#: src/dialog/marisa.c:453
+msgid ""
+"I had expectations that you would be able to approach this with a clear head "
+"and resolve this incident, but it seems—"
+msgstr "네가 냉정하게 접근해서 이변을 해결하길 기대했는데, 아무래도—"
+
+#: src/dialog/marisa.c:456
+msgid "Ah, I see, I see. I’ll have to turn on the ol’ Kirisame charm."
+msgstr "아, 알겠다. 이럴 땐 키리사메만의 매력을 꺼내야지."
+
+#: src/dialog/marisa.c:459
+msgid "I get it, I get it."
+msgstr "알았어, 알았다고."
+
+#: src/dialog/marisa.c:460
+msgid "Haven’t done ‘femme fatale’ in a while, but…"
+msgstr "‘마성의 여자’ 놀이도 오랜만이지만…"
+
+#: src/dialog/marisa.c:464
+msgid "Enough!"
+msgstr "그만!"
+
+#: src/dialog/marisa.c:465
+msgid ""
+"It is said that specifically applied electro-stimulation can ease the mind."
+msgstr "알맞게 전기 자극을 주면 정신을 가라앉힐 수 있다고 하더구나."
+
+#: src/dialog/marisa.c:467
+msgid "Allow me to put that into practice for you!"
+msgstr "네게 직접 실천해 보마!"
+
+#: src/dialog/marisa.c:479
+msgid "So this place runs on electricity, eh? Hmm…"
+msgstr "그럼 여긴 전기로 돌아가는 거였네? 흠…"
+
+#: src/dialog/marisa.c:493
+msgid "Oof, I hope that didn’t make my hair too frizzy."
+msgstr "아야, 머리가 너무 곱슬곱슬해진 건 아니겠지."
+
+#: src/dialog/marisa.c:495
+msgid "Y’know, for my big first impression ‘n all."
+msgstr "첫인상이 중요한 자리라서 말이야."
+
+#: src/dialog/marisa.c:498
+msgid "F-For the last time, she’ll have nothing to teach you…"
+msgstr "마, 마지막으로 말하는데, 그 사람한테 배울 건 없단다…"
+
+#: src/dialog/marisa.c:499
+msgid ""
+"Her powers rely on technology and the scientific method. Of that much, I am "
+"sure."
+msgstr "그 힘은 기술과 과학적 방법에 기반해 있어. 그것만은 확실해."
+
+#: src/dialog/marisa.c:502
+msgid ""
+"The one time Sanae’s not around to geek out about all the sciencey stuff, eh?"
+msgstr "하필 이럴 때 과학 얘기에 신날 사나에가 없네, 그치?"
+
+#: src/dialog/marisa.c:505
+msgid ""
+"Ah well, I know how to operate one of those Intelligent Phones, and that’s "
+"plenty advanced, so I should be fine."
+msgstr "뭐, 나도 그 최첨단이라는 지능형 전화기 정도는 다룰 줄 아니까 괜찮겠지."
+
+#: src/dialog/marisa.c:507
+msgid "By the way, have ya been hearing that strange voice?"
+msgstr "그런데 너도 이상한 목소리 들려?"
+
+#: src/dialog/marisa.c:509
+msgid "Strange voice?"
+msgstr "이상한 목소리?"
+
+#: src/dialog/marisa.c:512
+msgid "Yeah, it keeps tellin’ me that I’m not thinkin’ straight or whatever."
+msgstr "응. 계속 정신을 똑바로 못 차리고 있다느니 뭐라느니 해."
+
+#: src/dialog/marisa.c:513
+msgid "Probably just those weird madness rays tryin’ to get me."
+msgstr "그 이상한 광기 광선이 날 노리는 모양이지."
+
+#: src/dialog/marisa.c:516
+msgid "Ugh, you fool."
+msgstr "으, 이 바보."
+
+#: src/dialog/marisa.c:518
+msgid ""
+"But perhaps you are thinking just well enough to resolve this incident after "
+"all…"
+msgstr "하지만 이변을 해결할 정도로는 정신이 멀쩡할지도 모르겠구나…"
+
+#: src/dialog/marisa.c:521
+msgid "Ah! There’s that voice again!"
+msgstr "아! 또 그 목소리다!"
+
+#: src/dialog/marisa.c:523
+msgid "So strange…"
+msgstr "참 이상하네…"
+
+#: src/dialog/marisa.c:540
+msgid "I’ve been waiting for you to make your move."
+msgstr "네가 움직이기를 기다리고 있었다."
+
+#: src/dialog/marisa.c:542
+msgid "Sneaking around as you are, and yet still so loud somehow."
+msgstr "숨어 다닌다는 게 어쩜 그렇게 시끄러운지."
+
+#: src/dialog/marisa.c:545
+msgid "Hmm…"
+msgstr "흐음…"
+
+#: src/dialog/marisa.c:548
+msgid ""
+"Did you really think I wouldn’t notice all the commotion you caused inside "
+"the tower?"
+msgstr "네가 탑 안에서 벌인 소동을 정말 내가 모를 줄 알았느냐?"
+
+#: src/dialog/marisa.c:550
+msgid "Hmmmmmmm…"
+msgstr "흐으으으음…"
+
+#: src/dialog/marisa.c:553
+msgid "Stop being an insolent brat and speak up!"
+msgstr "건방 떨지 말고 입을 열어라!"
+
+#: src/dialog/marisa.c:556
+msgid "… sigh."
+msgstr "…하아."
+
+#: src/dialog/marisa.c:559
+msgid "… w-what is it?"
+msgstr "…뭐, 뭐지?"
+
+#: src/dialog/marisa.c:561
+msgid "Ya don’t look like a magician after all."
+msgstr "넌 아무리 봐도 마법사처럼 안 보이네."
+
+#: src/dialog/marisa.c:562
+msgid "I’m pretty disappointed."
+msgstr "꽤 실망인데."
+
+#: src/dialog/marisa.c:563
+msgid "Honestly, this might be the most disappointing incident yet."
+msgstr "솔직히 지금까지 이변 중에 제일 실망스러울지도 모르겠어."
+
+#: src/dialog/marisa.c:566
+msgid "You’re after… magic?"
+msgstr "네가 찾는 게… 마법이라고?"
+
+#: src/dialog/marisa.c:568
+msgid "Hah! You’ll regret wasting your time on such nonsense."
+msgstr "하! 그런 헛소리에 시간을 낭비한 걸 후회할 거다."
+
+#: src/dialog/marisa.c:569
+msgid "Soon, you’ll see the error of—"
+msgstr "머지않아 네 잘못을 깨—"
+
+#: src/dialog/marisa.c:571
+msgid "Do ya know how boring it is to be a magician in Gensōkyō these days?"
+msgstr "요즘 환상향에서 마법사로 사는 게 얼마나 따분한지 알아?"
+
+#: src/dialog/marisa.c:574
+msgid "I couldn’t possibly care about—"
+msgstr "내가 그런 걸 알 바는—"
+
+#: src/dialog/marisa.c:576
+msgid "Seriously! Recently it’s just been ‘God this’ and ‘Otherworld that’."
+msgstr "진짜라고! 요즘엔 ‘신’이니 ‘다른 세계’니 하는 것뿐이잖아."
+
+#: src/dialog/marisa.c:577
+msgid "Reimu’s been pickin’ up some sweet skills, but me? Nothin’!"
+msgstr "레이무는 멋진 기술을 이것저것 익히는데 난? 하나도 없어!"
+
+#: src/dialog/marisa.c:578
+msgid "Gods use magic too, but they’re like her! They don’t need books!"
+msgstr "신들도 마법을 쓰지만 걔처럼 책이 필요 없거든!"
+
+#: src/dialog/marisa.c:579
+msgid "But I do! And I end up empty handed every dang time!"
+msgstr "근데 난 필요하다고! 매번 빈손으로 돌아오고!"
+
+#: src/dialog/marisa.c:582
+msgid "I SAID I don’t CARE about your stupid little sorc—"
+msgstr "네 하찮은 마법 따위엔 관심 *없다*고 했—"
+
+#: src/dialog/marisa.c:584
+msgid ""
+"I saw this place ‘n I was all, ‘Whoa! Is this all enchantments ‘n stuff?!’"
+msgstr "여길 보고 ‘와! 이거 다 마법 걸린 거 아냐?!’ 싶었어."
+
+#: src/dialog/marisa.c:586
+msgid "I got really excited!"
+msgstr "엄청 신났다니까!"
+
+#: src/dialog/marisa.c:587
+msgid "‘Maybe I could get a new trump-card outta this’ is what I thought."
+msgstr "‘여기서 새 비장의 패를 얻을지도 몰라’ 하고 생각했어."
+
+#: src/dialog/marisa.c:589
+msgid "But obviously yer a shinigami or somethin’. And I didn’t see a library…"
+msgstr "근데 넌 보아하니 사신인가 뭔가고, 도서관도 안 보이더라…"
+
+#: src/dialog/marisa.c:590
+msgid "I guess that oarfish from before was right."
+msgstr "아까 그 산갈치의 말이 맞았나 보네."
+
+#: src/dialog/marisa.c:591
+msgid "Master Spark’s good ‘n all, but it’ll only get me so far in life…"
+msgstr "마스터 스파크도 좋지만, 그것만 가지고는 한계가 있거든…"
+
+#: src/dialog/marisa.c:594 src/dialog/youmu.c:226 src/dialog/youmu.c:542
+msgid "…"
+msgstr "…"
+
+#: src/dialog/marisa.c:595
+msgid "*sigh*"
+msgstr "*하아*"
+
+#: src/dialog/marisa.c:596
+msgid "Are you finally done?"
+msgstr "이제 다 했느냐?"
+
+#: src/dialog/marisa.c:598
+msgid "Is this some kind of joke?!"
+msgstr "지금 장난하는 거냐?!"
+
+#: src/dialog/marisa.c:600
+msgid "How does every version of you just keep mocking me?!"
+msgstr "어느 세계의 너든 어쩜 그렇게 나를 놀려 대는 거냐?!"
+
+#: src/dialog/marisa.c:602
+msgid ""
+"What, you mean last time? At least then you were guardin’ some powerful "
+"thingy I coulda used."
+msgstr "뭐, 지난번 말이야? 그땐 적어도 내가 써먹을 만한 굉장한 걸 지키고 있었잖아."
+
+#: src/dialog/marisa.c:603
+msgid "I’m tryin’ to remember, was that timeline a bust, too?"
+msgstr "기억을 더듬어 보는데, 그 시간선도 꽝이었나?"
+
+#: src/dialog/marisa.c:605
+msgid ""
+"At least I met Yūka, right? Did ya know she ended up givin’ me my trademark "
+"spell?"
+msgstr "적어도 유카를 만났잖아. 내 대표 주문도 결국 걔한테 배운 거 알아?"
+
+#: src/dialog/marisa.c:606
+msgid "Not right then, ‘n not voluntarily, but—"
+msgstr "그 자리에서 배운 것도, 걔가 순순히 알려 준 것도 아니지만—"
+
+#: src/dialog/marisa.c:609
+msgid "Y-you remember that?! But how—?!"
+msgstr "그, 그걸 기억한다고?! 하지만 어떻게—?!"
+
+#: src/dialog/marisa.c:610
+msgid ""
+"… ugh, nevermind! It’s not as if you could possibly grasp the Tower’s true "
+"power."
+msgstr "…으, 관둬! 어차피 네가 이 탑의 진정한 힘을 이해할 리도 없겠지."
+
+#: src/dialog/marisa.c:612
+msgid ""
+"After all, I can already sense your feeble mind succumbing to its might!"
+msgstr "이미 네 나약한 정신이 그 힘에 굴복하는 게 느껴지니까!"
+
+#: src/dialog/marisa.c:615
+msgid "Eh? I’m not depressed or anythin’. I’m just disappointed."
+msgstr "어? 나 우울한 거 아니야. 그냥 실망했다고."
+
+#: src/dialog/marisa.c:618
+msgid ""
+"I-It’s not about being ‘depressed’! It’s about being overwhelmed with the "
+"vast knowledge of the universe!"
+msgstr "‘우울’한 게 아, 아니야! 우주의 방대한 지식에 정신이 압도된다는 거다!"
+
+#: src/dialog/marisa.c:619
+msgid ""
+"Once you realize the true potential of reality, you’ll go mad with knowledge!"
+msgstr "현실의 진정한 가능성을 깨닫고 나면 넌 지식에 미쳐 버릴 거야!"
+
+#: src/dialog/marisa.c:620
+msgid "Don’t you see?! Nothing can stop us now! For we are—!"
+msgstr "모르겠느냐?! 이제 아무도 우릴 막을 수 없다! 왜냐하면 우리는—!"
+
+#: src/dialog/marisa.c:623
+msgid ""
+"But I’m already mad with knowledge! Why do ya think I drink all the time?!"
+msgstr "난 이미 지식에 미쳐 있는데! 내가 왜 맨날 술을 마시겠어?!"
+
+#: src/dialog/marisa.c:624
+msgid "My mind’s always racin’ with this ‘n that…"
+msgstr "온갖 생각이 정신없이 머릿속을 쏘다닌다고…"
+
+#: src/dialog/marisa.c:625
+msgid ""
+"Ya think this is any different than how I usually live?! Get over y’erself!"
+msgstr "그게 내 평소랑 뭐가 다르다는 거야?! 잘난 척 좀 작작 해!"
+
+#: src/dialog/marisa.c:627
+msgid "Now, I gotta ask… ya really, seriously don’t got anything?"
+msgstr "자, 하나 물어볼게… 정말, 진지하게 아무것도 없어?"
+
+#: src/dialog/marisa.c:628
+msgid "A single bookshelf?! A few loose scribbled notes?!"
+msgstr "책장 하나라도?! 휘갈겨 놓은 쪽지 몇 장쯤은?!"
+
+#: src/dialog/marisa.c:629
+msgid ""
+"Heck, I’ll even take one of those little glowy tablet thingies with all "
+"those ‘Pee Dee Effs’ on ‘em! They're so bright they hurt my eyes, but—"
+msgstr "아니, 그 ‘피 디 에프’ 잔뜩 들어 있는 반짝이는 판때기라도 좋아! 너무 밝아서 눈은 아프지만—"
+
+#: src/dialog/marisa.c:632
+msgid ""
+"Since you’re OBVIOUSLY treating this as a joke, I REFUSE to speak with you "
+"any longer!"
+msgstr "이렇게 장난으로만 받아들이니 너와는 더 이상 말하지 않겠다!"
+
+#: src/dialog/marisa.c:635
+msgid ""
+"Oh c’mon, turn the madness-whatever off ‘n we’ll go out for drinks! There’s "
+"this nice new bar in town with a cute—"
+msgstr "에이, 그 광기인지 뭔지 하는 거 끄고 술이나 마시러 가자! 마을에 새로 생긴 술집에 귀여운—"
+
+#: src/dialog/marisa.c:637
+msgid "There’s no force in this world that would make me turn back now!"
+msgstr "이 세상 그 어떤 힘도 이제 나를 물러서게 할 수 없어!"
+
+#: src/dialog/marisa.c:640
+msgid "Someone as ‘ordinary’ as you getting in our way may be impressive…"
+msgstr "너처럼 ‘평범한’ 자가 우리의 앞을 가로막다니 놀랍긴 하다만…"
+
+#: src/dialog/marisa.c:642
+msgid "But there’s no place for sorcery in our enlightened vision of Gensōkyō!"
+msgstr "계몽된 환상향에는 마법이 들어설 자리가 없다!"
+
+#: src/dialog/marisa.c:644
+msgid "Now, succumb to the madness!"
+msgstr "자, 광기에 굴복해라!"
+
+#: src/dialog/marisa.c:657
+msgid "Are ya sure ya don’t got a spellbook laying around?! Nothin’ at all?!"
+msgstr "정말 어디 굴러다니는 마법책 한 권도 없는 거야?! 하나도?!"
+
+#: src/dialog/marisa.c:659
+msgid "Are you still on about that?! Fine, see what good it does you!"
+msgstr "아직도 그 얘기냐?! 좋아, 어디 써먹어 봐라!"
+
+#: src/dialog/marisa.c:661
+msgid ""
+"Your pitiful magic amounts to nothing against the true nature of reality!"
+msgstr "네 보잘것없는 마법은 현실의 참된 본질 앞에 아무것도 아니다!"
+
+#: src/dialog/reimu.c:46
+msgid "Snow during summer? This is certainly familiar…"
+msgstr "한여름에 눈이라니. 어디서 본 광경인데…"
+
+#: src/dialog/reimu.c:52
+msgid "Nobody can stop me now!"
+msgstr "이젠 아무도 날 못 막아!"
+
+#: src/dialog/reimu.c:56
+msgid "Mwahahaha!"
+msgstr "으하하하!"
+
+#: src/dialog/reimu.c:59
+msgid "What’s gotten into you all of a sudden?"
+msgstr "갑자기 왜 저러는 거야?"
+
+#: src/dialog/reimu.c:63
+msgid "Gah! Y-you again?! Are you here to get in the way of my plans?!"
+msgstr "으악! 또, 또 너야?! 내 계획을 방해하러 왔어?!"
+
+#: src/dialog/reimu.c:65
+msgid "What ‘plans'? Freezing frogs?"
+msgstr "무슨 ‘계획’? 개구리 얼리게?"
+
+#: src/dialog/reimu.c:67
+msgid "Anyway, I don’t really care. So if you could just—"
+msgstr "아무튼 내 알 바는 아니야. 그러니까 비켜 주면—"
+
+#: src/dialog/reimu.c:71
+msgid "I’ll never tell you! Prepare to be chilled to the bone!"
+msgstr "절대 말 안 할 거야! 뼛속까지 얼려 줄 테니까 각오해!"
+
+#: src/dialog/reimu.c:90
+msgid "Chill out! I didn’t mean it like that!"
+msgstr "열 좀 식혀! 그런 뜻 아니었어!"
+
+#: src/dialog/reimu.c:92
+msgid "You could have just let me through, you know."
+msgstr "그냥 지나가게 해 주면 됐잖아."
+
+#: src/dialog/reimu.c:93
+msgid "Not fair! You broke the rules! I wasn’t ready yet…"
+msgstr "불공평해! 반칙이야! 아직 준비 안 됐었어…"
+
+#: src/dialog/reimu.c:112
+msgid ""
+"With those loudmouthed kappa gone, the mountain feels practically deserted."
+msgstr "시끄러운 캇파들이 없으니 산이 텅 빈 것 같네."
+
+#: src/dialog/reimu.c:114
+msgid "I almost miss them."
+msgstr "조금 그립기까지 한걸."
+
+#: src/dialog/reimu.c:117
+msgid "Ah, it’s Ms. Hakurei."
+msgstr "아, 하쿠레이 양이시군요."
+
+#: src/dialog/reimu.c:121
+msgid "I thought you might come."
+msgstr "오실지도 모른다고 생각했어요."
+
+#: src/dialog/reimu.c:123
+msgid "But once again, you’re trying to go places you shouldn’t."
+msgstr "하지만 또 가지 말아야 할 곳에 가려 하시네요."
+
+#: src/dialog/reimu.c:124
+msgid "What a troubled girl…"
+msgstr "참 골치 아픈 아가씨군요…"
+
+#: src/dialog/reimu.c:127
+msgid "So much for ‘deserted’…"
+msgstr "‘텅 비었다’는 말이 무색하네…"
+
+#: src/dialog/reimu.c:129
+msgid "Do you even know what you’re protecting me from this time?"
+msgstr "이번엔 뭘 막으려는지는 알아?"
+
+#: src/dialog/reimu.c:134
+msgid ""
+"A bright girl like you should know that Yōkai Mountain is especially "
+"dangerous today."
+msgstr "하쿠레이 양처럼 영리한 분이라면 오늘 요괴의 산이 특히 위험하다는 걸 아실 거예요."
+
+#: src/dialog/reimu.c:136
+msgid "You ought to turn back now, my dear."
+msgstr "지금 돌아가시는 게 좋겠어요."
+
+#: src/dialog/reimu.c:139
+msgid "(She… she completely ignored my question.)"
+msgstr "(내, 내 질문은 완전히 무시했어.)"
+
+#: src/dialog/reimu.c:141
+msgid "Does it matter that the Gods asked me to come this time?"
+msgstr "이번엔 신들이 부탁해서 온 건데, 그래도?"
+
+#: src/dialog/reimu.c:145
+msgid "I know better than the mountain Gods this time."
+msgstr "이번에는 제가 산의 신들보다 더 잘 알아요."
+
+#: src/dialog/reimu.c:146
+msgid "If you do not turn back immediately, I’ll have to repel you by force."
+msgstr "당장 돌아가지 않으시면 힘으로 쫓아낼 수밖에 없겠네요."
+
+#: src/dialog/reimu.c:149
+msgid "So annoying…"
+msgstr "귀찮아 죽겠네…"
+
+#: src/dialog/reimu.c:166
+msgid "So I lost… you can keep going then, I suppose."
+msgstr "제가 졌네요… 그럼 계속 가셔도 좋겠어요."
+
+#: src/dialog/reimu.c:168
+msgid ""
+"You should know by now that I can handle it. Why are you being so "
+"overbearing?"
+msgstr "나 혼자서도 할 수 있는 거 이제 알잖아. 왜 이렇게 간섭하는 거야?"
+
+#: src/dialog/reimu.c:169
+msgid ""
+"Just don’t say I didn’t warn you, when you inevitably get mauled by "
+"whatever’s out there…"
+msgstr "저 너머에 있는 무언가에 호되게 당하시거든 제가 경고하지 않았다는 말은 마세요…"
+
+#: src/dialog/reimu.c:172
+msgid "(Ignored again…)"
+msgstr "(또 무시당했어…)"
+
+#: src/dialog/reimu.c:188
+msgid ""
+"Aside from everyone being whipped up into a frenzy, I can’t see anything "
+"abnormal yet."
+msgstr "다들 과하게 들떠 있다는 것 말고는 아직 이상한 게 안 보이네."
+
+#: src/dialog/reimu.c:191
+msgid "Well, to your human eyes, insects may seem ‘normal’…"
+msgstr "뭐, 인간의 눈에 곤충은 그저 ‘평범’해 보이겠지…"
+
+#: src/dialog/reimu.c:195
+msgid "… but there was a time when we reigned supreme!"
+msgstr "…하지만 우리도 세상을 호령하던 때가 있었어!"
+
+#: src/dialog/reimu.c:198
+msgid "Eh? You? Aren’t you a bit far from home?"
+msgstr "어? 너는? 집에서 좀 멀리 나온 거 아니야?"
+
+#: src/dialog/reimu.c:199
+msgid ""
+"Besides, ‘reigned supreme’? I’ve never heard of insects ruling over Gensōkyō."
+msgstr "게다가 ‘세상을 호령’했다고? 곤충이 환상향을 지배했단 소린 들어 본 적 없는데."
+
+#: src/dialog/reimu.c:203
+msgid "'Far from home'? But you’ve intruded on my secret lair!"
+msgstr "‘집에서 멀다’고? 네가 내 비밀 소굴에 쳐들어온 거잖아!"
+
+#: src/dialog/reimu.c:205
+msgid "Haven’t you heard of the Car—…"
+msgstr "너 석… 들어 본 적 없어?"
+
+#: src/dialog/reimu.c:206
+msgid "Carb—…"
+msgstr "석탄…"
+
+#: src/dialog/reimu.c:208
+msgid "That period of history?"
+msgstr "그 역사에 나오는 시대 말이야."
+
+#: src/dialog/reimu.c:209
+msgid "It was the greatest time, everyone should’ve heard of it by now!"
+msgstr "역사상 가장 위대한 시대였는데 이제는 다들 알아야 정상이라고!"
+
+#: src/dialog/reimu.c:211
+msgid ""
+"Seems pretty far-fetched to me, honestly. But you yōkai are always coming up "
+"with the craziest theories…"
+msgstr "솔직히 좀 터무니없는데. 뭐, 너희 요괴들은 워낙 별난 소리를 잘하니까…"
+
+#: src/dialog/reimu.c:214
+msgid "Don’t lump us great insects in with common yōkai!"
+msgstr "우리 위대한 곤충을 평범한 요괴랑 싸잡지 마!"
+
+#: src/dialog/reimu.c:216
+msgid "I’m going to restore us to our rightful glory of old!"
+msgstr "난 우리를 과거에 마땅히 누렸던 영광으로 되돌릴 거야!"
+
+#: src/dialog/reimu.c:219
+msgid "Giant insects? But you’re tiny."
+msgstr "거대 곤충? 넌 조그맣잖아."
+
+#: src/dialog/reimu.c:221
+msgid "And I still don’t know what you mean by ‘glory of old.’"
+msgstr "게다가 ‘과거의 영광’이 뭔지 아직 모르겠고."
+
+#: src/dialog/reimu.c:225
+msgid "You don’t seem very educated about our history."
+msgstr "우리 역사를 잘 모르는 모양이네."
+
+#: src/dialog/reimu.c:226
+msgid "Allow me to be your teacher!"
+msgstr "내가 스승이 되어 주지!"
+
+#: src/dialog/reimu.c:240
+msgid "Giant insects roaming Gensōkyō, huh?"
+msgstr "거대한 곤충이 환상향을 돌아다닌다라?"
+
+#: src/dialog/reimu.c:241
+msgid "Sounds like one of Sanae’s ‘nuclear’ experiments."
+msgstr "사나에가 하는 ‘핵’ 실험 같은데."
+
+#: src/dialog/reimu.c:243
+msgid "B-but I saw it clearly… the glorious past of insectkind…"
+msgstr "하, 하지만 똑똑히 봤는데… 곤충족의 영광스러운 과거를…"
+
+#: src/dialog/reimu.c:246
+msgid "Don’t you have a pretty sweet deal as it is, though?"
+msgstr "그래도 지금 꽤 잘 지내고 있잖아?"
+
+#: src/dialog/reimu.c:247
+msgid "You practically own Gensōkyō’s forests."
+msgstr "환상향의 숲은 사실상 네 거잖아."
+
+#: src/dialog/reimu.c:249
+msgid "But can’t we ever hope for more…?"
+msgstr "그래도 더 큰 꿈을 꾸면 안 돼…?"
+
+#: src/dialog/reimu.c:267
+msgid "Huh? There’s a mansion jutting out of this tower?"
+msgstr "어? 이 탑에서 저택이 삐져나와 있잖아?"
+
+#: src/dialog/reimu.c:269
+msgid "This makes even less sense than usual."
+msgstr "평소보다도 더 말이 안 되는데."
+
+#: src/dialog/reimu.c:275
+msgid "And who are you supposed to be?"
+msgstr "그리고 넌 또 누구야?"
+
+#: src/dialog/reimu.c:279
+msgid "Oi, that’s what I should be asking!"
+msgstr "야, 내가 할 말이거든!"
+
+#: src/dialog/reimu.c:282 src/dialog/youmu.c:322
+msgid "…?"
+msgstr "…?"
+
+#: src/dialog/reimu.c:284
+msgid "And what are you doing, anyways?"
+msgstr "아무튼 여기서 뭐 하는 거야?"
+
+#: src/dialog/reimu.c:285
+msgid "Are you behind all these… strange thoughts everyone’s having?"
+msgstr "다들 이런… 이상한 생각을 하는 게 네 짓이야?"
+
+#: src/dialog/reimu.c:289
+msgid ""
+"I have no idea what you mean by ‘strange thoughts’, but I’ll be honest with "
+"you…"
+msgstr "‘이상한 생각’이 무슨 말인지 모르겠는데, 솔직히 말해서…"
+
+#: src/dialog/reimu.c:290
+msgid "Your clothing is giving me some strange thoughts!"
+msgstr "네 옷차림 때문에 내가 다 이상한 생각이 들어!"
+
+#: src/dialog/reimu.c:291
+msgid "Where’d you even get that outfit?! Dumpster diving?! For real!"
+msgstr "그 옷 대체 어디서 주웠어?! 쓰레기통 뒤졌어?! 진짜!"
+
+#: src/dialog/reimu.c:294
+msgid "Ugh, another prissy mansion-dweller."
+msgstr "으, 또 저택에 사는 깐깐한 녀석이네."
+
+#: src/dialog/reimu.c:296
+msgid "I thought I remembered you from somewhere, but no. Absolutely not."
+msgstr "어디서 본 얼굴 같은데, 아냐. 절대 그럴 리 없어."
+
+#: src/dialog/reimu.c:298
+msgid "Just… stop whatever it is you’re doing, right now."
+msgstr "무슨 짓을 하고 있든 그냥… 지금 당장 그만둬."
+
+#: src/dialog/reimu.c:301
+msgid "Once you get some fashion sense, maybe I will!"
+msgstr "네가 옷 입을 줄 알게 되면 그때 생각해 볼게!"
+
+#: src/dialog/reimu.c:304
+msgid "… so you *are* behind this, huh?"
+msgstr "…역시 네 짓 *맞구나*?"
+
+#: src/dialog/reimu.c:306
+msgid "Besides, haven’t you ever seen a shrine maiden before?"
+msgstr "게다가 무녀 처음 봐?"
+
+#: src/dialog/reimu.c:309
+msgid "You’re a shrine maiden?"
+msgstr "네가 무녀라고?"
+
+#: src/dialog/reimu.c:311
+msgid "More like… BRINE maiden!"
+msgstr "무녀는 무슨… 무채색녀겠지!"
+
+#: src/dialog/reimu.c:314
+msgid "T-this is what a shrine maiden wears. It’s a uniform."
+msgstr "무, 무녀는 이렇게 입어. 지정된 복장이라고."
+
+#: src/dialog/reimu.c:316
+msgid "Uniform? Are you kidding me?!"
+msgstr "지정 복장? 장난해?!"
+
+#: src/dialog/reimu.c:317
+msgid ""
+"I’ve seen a real shrine maiden before, and she didn’t look anything like you!"
+msgstr "진짜 무녀를 본 적 있는데 너랑은 완전히 달랐어!"
+
+#: src/dialog/reimu.c:318
+msgid ""
+"What’s with those patterns, anyways? It’s completely unorthodox! It’s not "
+"even using the right type of fabric!"
+msgstr "무늬는 또 왜 저래? 엉터리잖아! 옷감 종류부터 틀렸다고!"
+
+#: src/dialog/reimu.c:320
+msgid "Get out of here, fake-maiden!"
+msgstr "가짜 무녀는 썩 꺼져!"
+
+#: src/dialog/reimu.c:323
+msgid "… ARGH!"
+msgstr "…으아악!"
+
+#: src/dialog/reimu.c:325
+msgid "Listen!! It’s HARD to find clothes I can wear every day on the job!"
+msgstr "잘 들어!! 매일 일할 때 입을 옷을 찾기가 얼마나 힘든데!"
+
+#: src/dialog/reimu.c:326
+msgid "It has to fit a certain style!"
+msgstr "입어야 하는 양식이 따로 있단 말이야!"
+
+#: src/dialog/reimu.c:327
+msgid "And only a few fabrics feel good to wear!"
+msgstr "거기다 입어서 편한 옷감도 몇 안 돼!"
+
+#: src/dialog/reimu.c:328
+msgid "I can’t stand scratchy wool or slippery silk!"
+msgstr "따가운 모직이나 미끈거리는 비단은 질색이라고!"
+
+#: src/dialog/reimu.c:329
+msgid "Everything else feels terrible against my skin—"
+msgstr "다른 건 다 피부에 닿을 때 끔찍한데—"
+
+#: src/dialog/reimu.c:332
+msgid "Whoa, hey, sorry, didn’t mean to make you all—"
+msgstr "워, 미안. 이렇게까지 화나게 할 생각은—"
+
+#: src/dialog/reimu.c:336
+msgid "I *hate* prissy mansion dwellers!"
+msgstr "깐깐한 저택 인간들은 정말 *싫어*!"
+
+#: src/dialog/reimu.c:338
+msgid "Let’s just get this over with!"
+msgstr "얼른 끝내자!"
+
+#: src/dialog/reimu.c:352
+msgid "That’s what you get for insulting my outfit like that."
+msgstr "내 옷차림을 모욕했으니 당연한 결과야."
+
+#: src/dialog/reimu.c:354
+msgid "Ouch ouch ouch…"
+msgstr "아야야야…"
+
+#: src/dialog/reimu.c:355
+msgid "W-wait, what happened?"
+msgstr "자, 잠깐, 무슨 일이야?"
+
+#: src/dialog/reimu.c:357
+msgid "What do you mean ‘what happened’?"
+msgstr "무슨 일이냐니, 그게 무슨 소리야?"
+
+#: src/dialog/reimu.c:359
+msgid "(M-maybe if I fake having amnesia… yeah, that’s it…!)"
+msgstr "(기, 기억상실인 척하면… 그래, 그거야…!)"
+
+#: src/dialog/reimu.c:361
+msgid "O-oof, my head! Ow! How did I even get here???"
+msgstr "아, 머리야! 아파! 내가 어쩌다 여기 온 거지???"
+
+#: src/dialog/reimu.c:362
+msgid "W-wait! Aren’t you that girl from a long while back?"
+msgstr "자, 잠깐! 너 오래전에 봤던 그 여자애 아니야?"
+
+#: src/dialog/reimu.c:365
+msgid "I don’t remember you at all."
+msgstr "난 네가 전혀 기억 안 나."
+
+#: src/dialog/reimu.c:367
+msgid "But somehow, so familiar…"
+msgstr "하지만 어쩐지 익숙해…"
+
+#: src/dialog/reimu.c:369
+msgid ""
+"This feeling is annoying, whatever it is. Make it stop, or tell me how to "
+"make it stop."
+msgstr "뭐든 간에 이 기분은 짜증 나. 그만두든지, 그만두는 법을 알려 줘."
+
+#: src/dialog/reimu.c:372
+msgid "Huh? I-I don’t know! I barely remember anything!"
+msgstr "응? 나, 난 몰라! 기억이 거의 안 나!"
+
+#: src/dialog/reimu.c:373
+msgid "(Ugh, her outfit really does suck though…)"
+msgstr "(으, 그래도 저 옷은 진짜 별로네…)"
+
+#: src/dialog/reimu.c:375
+msgid "(Just another victim…?)"
+msgstr "(얘도 피해자일 뿐인가…?)"
+
+#: src/dialog/reimu.c:377
+msgid "I’ll deal with you after I figure out whatever's happening here."
+msgstr "여기서 대체 무슨 일이 벌어지는지 알아낸 뒤에 너를 상대할게."
+
+#: src/dialog/reimu.c:394
+msgid "I’ve got a bad feeling about this…"
+msgstr "느낌이 안 좋은데…"
+
+#: src/dialog/reimu.c:396
+msgid "Or maybe I’m just feeling nauseous with this tower’s constant spinning."
+msgstr "아니면 탑이 계속 돌아서 속이 울렁거리는 건가."
+
+#: src/dialog/reimu.c:402
+msgid "Or perchance it a side effect of the tower’s mere presence?"
+msgstr "아니면 탑이 여기 있다는 것 자체가 일으키는 부작용일지도 모르지요."
+
+#: src/dialog/reimu.c:404
+msgid "Oh, it’s you. Why did you attack me earlier, anyway?"
+msgstr "아, 너구나. 그나저나 아까는 왜 날 공격했어?"
+
+#: src/dialog/reimu.c:408
+msgid "Ah, apologies. It must have been friendly fire."
+msgstr "아, 죄송합니다. 아군을 잘못 쏜 모양이에요."
+
+#: src/dialog/reimu.c:410
+msgid "Things are quite hectic here. I beg your understanding."
+msgstr "여기 사정이 좀 어수선하니 너그러이 봐주세요."
+
+#: src/dialog/reimu.c:411
+msgid "But it has been a while, has it not?"
+msgstr "그런데 정말 오랜만이지요?"
+
+#: src/dialog/reimu.c:414
+msgid "Err, right, yes, it has been a while. Nice to see you again."
+msgstr "어, 그래. 오랜만이네. 다시 봐서 반가워."
+
+#: src/dialog/reimu.c:417
+msgid "This tower is unlike anything I have seen before."
+msgstr "이런 탑은 한 번도 본 적이 없습니다."
+
+#: src/dialog/reimu.c:418
+msgid ""
+"Since word spread through the clouds, I’ve learned that the culprit is "
+"connected to ‘parallel universes.’"
+msgstr "구름 위까지 소문이 퍼지면서 범인이 ‘평행우주’와 관련됐다는 걸 알게 됐어요."
+
+#: src/dialog/reimu.c:421
+msgid ""
+"You mean like Otherworlds? That’s not too out of the ordinary these days."
+msgstr "이계 같은 거야? 요즘엔 그리 드문 일도 아닌데."
+
+#: src/dialog/reimu.c:423
+msgid ""
+"This feels different though. It’s like the walls are sucking up faith into a "
+"void."
+msgstr "그래도 이건 느낌이 달라. 벽이 신앙을 허공으로 빨아들이는 것 같아."
+
+#: src/dialog/reimu.c:424
+msgid "I’m surprised the fairies are surviving at all…"
+msgstr "요정들이 버티고 있는 게 신기할 정도라고…"
+
+#: src/dialog/reimu.c:426
+msgid "But what are you even doing here?"
+msgstr "근데 넌 여기서 뭘 하는 거야?"
+
+#: src/dialog/reimu.c:429
+msgid "It is not just the Netherworld and Gensōkyō being affected."
+msgstr "명계와 환상향만 영향을 받는 게 아닙니다."
+
+#: src/dialog/reimu.c:431
+msgid ""
+"In Bhava-agra, the Eldest Daughter’s personality has experienced some "
+"changes, too."
+msgstr "유정천에서도 큰아가씨의 성격이 조금 변했어요."
+
+#: src/dialog/reimu.c:434
+msgid "It’s spreading that fast?!"
+msgstr "그렇게 빨리 퍼진다고?!"
+
+#: src/dialog/reimu.c:437
+msgid "Initially, I had no plans towards interfering."
+msgstr "처음에는 끼어들 생각이 없었습니다."
+
+#: src/dialog/reimu.c:440
+msgid ""
+"However, the tower’s psychological effects began to intensify, and I began "
+"to fear that nobody would take charge."
+msgstr "하지만 탑이 정신에 주는 영향이 강해져서, 아무도 나서지 않을까 걱정됐어요."
+
+#: src/dialog/reimu.c:443
+msgid "(Do people have this little faith in me…?)"
+msgstr "(다들 그렇게 나를 못 믿나…?)"
+
+#: src/dialog/reimu.c:446
+msgid "As more minds began to fall prey, I considered a theory…"
+msgstr "정신을 빼앗기는 사람이 늘면서 한 가지 가설을 세웠습니다…"
+
+#: src/dialog/reimu.c:448
+msgid "Is this machine incompatible with the existence of fantasy?"
+msgstr "이 기계는 환상이 존재하는 세계에 들어맞지 않는 게 아닐까요?"
+
+#: src/dialog/reimu.c:450
+msgid "That may be why you feel a sense of dread about the place."
+msgstr "그래서 이곳에서 불길한 느낌이 드는 걸지도 몰라요."
+
+#: src/dialog/reimu.c:453
+msgid "Well, that settles it. Where’s the owner, then?"
+msgstr "그래, 그럼 됐어. 주인은 어디 있는데?"
+
+#: src/dialog/reimu.c:456
+msgid "To be frank, I am not sure whether you are up to the task."
+msgstr "솔직히 이 일을 맡아도 괜찮으실지 모르겠어요."
+
+#: src/dialog/reimu.c:457
+msgid ""
+"You are still relatively composed, yes, but your mental state seems to be "
+"deteriorating."
+msgstr "아직은 비교적 침착하시지만, 정신 상태가 나빠지고 있는 듯합니다."
+
+#: src/dialog/reimu.c:460
+msgid "Deteriorating? But I just got here!"
+msgstr "나빠져? 나 이제 막 왔는데!"
+
+#: src/dialog/reimu.c:463
+msgid ""
+"You are still so worrisome. You ought to go home before you lose yourself."
+msgstr "여전히 걱정을 끼치시는군요. 자아를 잃기 전에 돌아가시는 게 좋아요."
+
+#: src/dialog/reimu.c:466
+msgid "No!"
+msgstr "싫어!"
+
+#: src/dialog/reimu.c:469
+msgid "I beg your pardon?"
+msgstr "뭐라고요?"
+
+#: src/dialog/reimu.c:471
+msgid "Don’t keep telling me how little you think of me. I’m sick of it!"
+msgstr "나를 그렇게 못 미덥다고 자꾸 말하지 마. 지긋지긋해!"
+
+#: src/dialog/reimu.c:473
+msgid "I’m going to give everyone a reason to have faith in me!"
+msgstr "모두가 날 믿어도 된다는 걸 보여 줄 거야!"
+
+#: src/dialog/reimu.c:475
+msgid "It seems your resolve is unwavering. Very well, then."
+msgstr "결심이 확고하시군요. 좋아요."
+
+#: src/dialog/reimu.c:476
+msgid "Allow me to test your resistance to their infuriating machine!"
+msgstr "그 성가신 기계를 얼마나 버틸 수 있는지 확인해 보지요!"
+
+#: src/dialog/reimu.c:489
+msgid "Thunder clouds? Are we really that high up?"
+msgstr "먹구름? 우리가 그렇게 높이 올라왔어?"
+
+#: src/dialog/reimu.c:502
+msgid "Ah…"
+msgstr "아…"
+
+#: src/dialog/reimu.c:503
+msgid "I was wrong for doubting you, I suppose…"
+msgstr "당신을 의심한 제가 틀렸군요…"
+
+#: src/dialog/reimu.c:506
+msgid "Somehow I don’t feel too satisfied by that."
+msgstr "어쩐지 속이 후련하지가 않아."
+
+#: src/dialog/reimu.c:509
+msgid "To be honest with you, I’m glad you arrived after all."
+msgstr "솔직히 말하면 그래도 와 주셔서 다행이에요."
+
+#: src/dialog/reimu.c:510
+msgid "I know now that I would not have been able to defeat her."
+msgstr "이제 보니 저 혼자서는 그 사람을 이길 수 없었겠어요."
+
+#: src/dialog/reimu.c:512
+msgid ""
+"Since you’re still able to think clearly, perhaps Gensōkyō will be saved "
+"after all."
+msgstr "아직 정신이 또렷하시니, 환상향을 구할 수도 있겠군요."
+
+#: src/dialog/reimu.c:515
+msgid "Finally."
+msgstr "이제야 말이 통하네."
+
+#: src/dialog/reimu.c:517
+msgid "But you’re right. This is bigger than Gensōkyō."
+msgstr "하지만 네 말이 맞아. 이건 환상향만의 일이 아니야."
+
+#: src/dialog/reimu.c:518
+msgid "I’ll need to take this seriously."
+msgstr "진지하게 임해야겠어."
+
+#: src/dialog/reimu.c:521
+msgid "Glad to hear it."
+msgstr "다행입니다."
+
+#: src/dialog/reimu.c:537
+msgid "Well, well, well. It seems a faithful rat trespassed on our domain."
+msgstr "이거 보게. 믿음 깊은 쥐 한 마리가 우리 영역에 들어왔군."
+
+#: src/dialog/reimu.c:541
+msgid "How strange. You should’ve lost your mind by now."
+msgstr "이상하군. 지금쯤은 미쳐 버렸어야 할 텐데."
+
+#: src/dialog/reimu.c:544
+msgid "Just turn it off already."
+msgstr "이거나 당장 꺼."
+
+#: src/dialog/reimu.c:545
+msgid "I’m not in the mood to argue, so don’t push me!"
+msgstr "말싸움할 기분 아니니 더 자극하지 마!"
+
+#: src/dialog/reimu.c:549
+msgid "Bold of you to barge into MY tower and give ME orders!"
+msgstr "*내* 탑에 쳐들어와 *나한테* 명령하다니 대담하군!"
+
+#: src/dialog/reimu.c:550
+msgid "I still remember what you did to Lady Kazami and I back then!"
+msgstr "네가 그때 카자미 님과 나한테 한 짓을 아직도 기억한다!"
+
+#: src/dialog/reimu.c:553
+msgid "And what was that, again?"
+msgstr "그게 뭐였더라?"
+
+#: src/dialog/reimu.c:554
+msgid "I’m getting a familiar feeling just looking at you, but…"
+msgstr "널 보니 어쩐지 익숙한 기분은 드는데…"
+
+#: src/dialog/reimu.c:557
+msgid "Is this a joke?! Are you trying to mock me?!"
+msgstr "지금 장난하나?! 날 놀리는 거야?!"
+
+#: src/dialog/reimu.c:560
+msgid ""
+"I think I would’ve remembered a giant tower that makes people go mad with "
+"power!"
+msgstr "사람을 힘에 취해 미치게 만드는 거대한 탑이라면 기억했을 것 같은데!"
+
+#: src/dialog/reimu.c:561
+msgid ""
+"The least you can do when accusing someone is to tell them what they’ve "
+"supposedly done!"
+msgstr "남을 탓하려면 적어도 무슨 짓을 했다는 건지 말해 줘야지!"
+
+#: src/dialog/reimu.c:564
+msgid "Ah. I see."
+msgstr "아. 그렇군."
+
+#: src/dialog/reimu.c:566
+msgid "Fine. I will."
+msgstr "좋아. 말하지."
+
+#: src/dialog/reimu.c:568
+msgid ""
+"This tower is a recent invention. Its mere existence is revolutionary in "
+"several scientific fields."
+msgstr "이 탑은 새로 만든 발명품이다. 그 존재만으로도 여러 과학 분야에 혁명을 일으킬 수 있지."
+
+#: src/dialog/reimu.c:569
+msgid ""
+"The denizens of this Gensōkyō ought to have been thankful for its vast "
+"scientific knowledge…"
+msgstr "이 환상향의 주민들은 탑이 가져다준 방대한 과학 지식에 감사해야 할 텐데…"
+
+#: src/dialog/reimu.c:570
+msgid "But alas, we have other plans."
+msgstr "안타깝게도 우리에겐 다른 계획이 있다."
+
+#: src/dialog/reimu.c:573
+msgid "‘This’ Gensōkyō…?"
+msgstr "‘이’ 환상향…?"
+
+#: src/dialog/reimu.c:576
+msgid "Somehow, it feels like more of a punishment."
+msgstr "어쩐지 벌을 주는 것처럼 느껴지는데."
+
+#: src/dialog/reimu.c:577
+msgid "Ever heard of ‘ignorance is bliss’?"
+msgstr "‘모르는 게 약’이라는 말 들어 봤어?"
+
+#: src/dialog/reimu.c:578
+msgid ""
+"There won’t be anyone to rule over, or whatever, if you make them all lose "
+"it."
+msgstr "죄다 정신줄을 놓게 만들면 지배할 사람도 남아 있지 않을 거야."
+
+#: src/dialog/reimu.c:580
+msgid ""
+"The Tower of Babel is capable of ‘enlightening’ those fortunate to be around "
+"it."
+msgstr "바벨탑은 주변에 있을 행운을 누리는 이들을 ‘계몽’할 수 있다."
+
+#: src/dialog/reimu.c:582
+msgid "Anyone unable to comprehend its brilliance will be driven to madness."
+msgstr "그 찬란함을 이해하지 못하는 자는 누구든 광기에 빠지게 된다."
+
+#: src/dialog/reimu.c:584
+msgid ""
+"But this is simply retribution for the crimes that have been committed "
+"against us!"
+msgstr "하지만 이건 우리에게 저지른 죄를 갚아 주는 것일 뿐이다!"
+
+#: src/dialog/reimu.c:587
+msgid "‘Parallel universes’, is that it?"
+msgstr "결국 ‘평행우주’라는 거야?"
+
+#: src/dialog/reimu.c:590
+msgid "Hmm? Is that what you think this Gensōkyō is?"
+msgstr "응? 네 눈에는 이 환상향이 그렇게 보이나?"
+
+#: src/dialog/reimu.c:593
+msgid "You tell me! You’re the megalomaniac!"
+msgstr "나한테 묻지 마! 과대망상에 빠진 건 너잖아!"
+
+#: src/dialog/reimu.c:595
+msgid "Do you hate me because some other Reimu did something? Is that it?"
+msgstr "다른 레이무가 뭔가 했다고 날 미워하는 거야? 그래?"
+
+#: src/dialog/reimu.c:596
+msgid "But then what does that have to do with any of us?!"
+msgstr "그게 대체 우리하고 무슨 상관인데?!"
+
+#: src/dialog/reimu.c:598
+msgid "For a ‘scientist’, you’re not making a whole lot of sense!"
+msgstr "‘과학자’치고는 앞뒤가 영 안 맞네!"
+
+#: src/dialog/reimu.c:601
+msgid "Perhaps you’ve simply forgotten, like you have of the rest of us!"
+msgstr "다른 우리 동료들처럼, 너도 그냥 잊어버린 것일지 모르지!"
+
+#: src/dialog/reimu.c:603
+msgid ""
+"Only the privileged, such as Lady Kazami, made it out! The rest of us were "
+"lost!"
+msgstr "카자미 님처럼 특별한 이들만 빠져나왔어! 나머지는 사라졌지!"
+
+#: src/dialog/reimu.c:606
+msgid "You mean Kazami Yūka? And I suppose… Alice, too?"
+msgstr "카자미 유카 말하는 거야? 그리고 설마… 앨리스도?"
+
+#: src/dialog/reimu.c:607
+msgid ""
+"I remember when I first met Alice, and she said some weird things too, just "
+"like you are now."
+msgstr "앨리스를 처음 만났을 때도 지금 너처럼 이상한 소리를 했던 게 기억나."
+
+#: src/dialog/reimu.c:609
+msgid "But she didn’t go around threatening everyone!"
+msgstr "하지만 걔는 돌아다니며 모두를 위협하진 않았어!"
+
+#: src/dialog/reimu.c:612
+msgid ""
+"We weren’t as lucky! And as reparation, we will take control of this "
+"Gensōkyō!"
+msgstr "우린 그렇게 운이 좋지 않았어! 그 대가로 이 환상향을 손에 넣겠다!"
+
+#: src/dialog/reimu.c:613
+msgid "We will make it so we will NEVER be forgotten!"
+msgstr "다시는, 절대로 우리가 잊히지 않게 하겠어!"
+
+#: src/dialog/reimu.c:616
+msgid "Even in Gensōkyō, you can be forgotten, huh?"
+msgstr "환상향에서조차 잊힐 수 있구나?"
+
+#: src/dialog/reimu.c:617
+msgid ""
+"What a miserable thought. No wonder I felt terrible just seeing this place!"
+msgstr "정말 비참한 생각이야. 이곳을 보기만 해도 기분이 끔찍했던 이유를 알겠네!"
+
+#: src/dialog/reimu.c:619
+msgid "Turn it off, or being forgotten will be the least of your worries!"
+msgstr "탑을 꺼. 안 그러면 잊히는 것쯤은 아무것도 아닐 줄 알아!"
+
+#: src/dialog/reimu.c:623
+msgid "It’s too late for that! Soon, all of Gensōkyō will become enlightened!"
+msgstr "그러기엔 너무 늦었어! 머지않아 온 환상향이 계몽될 테니까!"
+
+#: src/dialog/reimu.c:625
+msgid ""
+"Don’t you understand, pitiful shrine maiden? Science is an unfathomable "
+"power, surpassed by nothing!"
+msgstr "아직도 모르나, 가엾은 무녀야? 과학은 무엇으로도 넘어설 수 없는, 헤아릴 수 없는 힘이다!"
+
+#: src/dialog/reimu.c:626
+msgid "We won’t be forgotten again!"
+msgstr "우리는 다신 잊히지 않을 거야!"
+
+#: src/dialog/reimu.c:639
+msgid "Is that it? Are you finally done?"
+msgstr "그게 다야? 이제 끝났어?"
+
+#: src/dialog/reimu.c:640
+msgid "Y-you think this is over?! The time of reckoning is upon you!"
+msgstr "이, 이게 끝인 줄 아느냐?! 이제 심판의 시간이다!"
+
+#: src/dialog/reimu.c:641
+msgid "Gaze upon the ultimate truth of the universe, and tremble!"
+msgstr "우주의 궁극적인 진실을 보고 전율해라!"
+
+#: src/dialog/youmu.c:24
+msgid "I suppose falling snow can be just as pretty as cherry blossoms…"
+msgstr "내리는 눈도 벚꽃만큼 예쁠 수 있군요…"
+
+#: src/dialog/youmu.c:27
+msgid "Hey!"
+msgstr "이봐!"
+
+#: src/dialog/youmu.c:30
+msgid "I’m cooler than you, so get off my lake!"
+msgstr "내가 너보다 더 쿨하니까 내 호수에서 나가!"
+
+#: src/dialog/youmu.c:32
+msgid "I can see you’re quite cold, yes."
+msgstr "네, 상당히 차가우신 건 알겠네요."
+
+#: src/dialog/youmu.c:34
+msgid ""
+"I tend to dislike dueling those weaker than myself, so I’d appreciate it if "
+"you’d step aside."
+msgstr "저보다 약한 분과 겨루는 건 별로 좋아하지 않아요. 비켜 주시면 감사하겠어요."
+
+#: src/dialog/youmu.c:37
+msgid "Hah! Maybe YOU should step aside, then!"
+msgstr "하! 그럼 너야말로 비켜야 하는 거 아냐!"
+
+#: src/dialog/youmu.c:40
+msgid ""
+"I suppose it’s as good a time as any to practice my Snowflake-Destruction "
+"Technique."
+msgstr "마침 눈송이 베기 기술을 연습하기엔 좋은 때군요."
+
+#: src/dialog/youmu.c:44
+msgid ""
+"But if I turn you into a snowflake, you’ll have to chop yourself in half!"
+msgstr "하지만 널 눈송이로 만들면 네 몸을 반으로 잘라야 할걸!"
+
+#: src/dialog/youmu.c:58
+msgid "The cold is no good for such fine blades…"
+msgstr "추위는 이런 명검에 좋지 않은데…"
+
+#: src/dialog/youmu.c:60
+msgid "Y-you should be careful with t-those!"
+msgstr "그, 그런 거 함부로 휘두르면 위험해!"
+
+#: src/dialog/youmu.c:63
+msgid "Yes, that’s what I was just saying."
+msgstr "네, 방금 그 말을 했어요."
+
+#: src/dialog/youmu.c:80
+msgid "So this is Yōkai Mountain…"
+msgstr "여기가 요괴의 산이군요…"
+
+#: src/dialog/youmu.c:81
+msgid "A shame, I’ve heard this is usually quite a lovely place."
+msgstr "안타깝네요. 평소에는 무척 아름다운 곳이라고 들었는데."
+
+#: src/dialog/youmu.c:84
+msgid "Oh my, what’s this? A new face?"
+msgstr "어머, 이게 누구지? 처음 보는 분이네요."
+
+#: src/dialog/youmu.c:86
+msgid "And who might you be, dear?"
+msgstr "누구신가요, 아가씨?"
+
+#: src/dialog/youmu.c:88
+msgid "Konpaku Yōmu. I am on a mission from Lady Yuyuko to investigate—"
+msgstr "콘파쿠 요우무입니다. 유유코 님의 명을 받아 조사하러—"
+
+#: src/dialog/youmu.c:91
+msgid ""
+"I’ve never heard of this ‘Lady Yuyuko’ you speak of, but I can’t let this "
+"slide."
+msgstr "그 ‘유유코 님’이라는 분은 들어 본 적이 없지만, 그냥 보낼 순 없겠어요."
+
+#: src/dialog/youmu.c:94
+msgid ""
+"Young girls such as yourself shouldn’t be sent to do such dangerous errands!"
+msgstr "아가씨 같은 어린애한테 그런 위험한 심부름을 시키면 안 된다고요!"
+
+#: src/dialog/youmu.c:97
+msgid "‘Y-Young girl’?! I’ll have you know that I am an expert swordswoman—"
+msgstr "‘어, 어린애’요?! 전 검술의 달인이라고요—"
+
+#: src/dialog/youmu.c:98
+msgid "—having mastered my technique over *decades*—"
+msgstr "—*수십 년*에 걸쳐 기술을 연마한—"
+
+#: src/dialog/youmu.c:99
+msgid "—dare I say even the best in Gensōkyō—"
+msgstr "—감히 환상향 최고라고 할 만한 검사예요—"
+
+#: src/dialog/youmu.c:102
+msgid ""
+"Aww… but you’re so adorable! No way someone like you could be into that."
+msgstr "어머… 너무 귀여운데! 아가씨 같은 분이 그런 일에 빠질 리 없잖아요."
+
+#: src/dialog/youmu.c:103
+msgid ""
+"Are you sure this ‘expert swordswoman’ thing isn’t just some sort of teenage "
+"phase?"
+msgstr "그 ‘검술의 달인’이라는 거, 사춘기에 잠깐 거쳐 가는 단계 아니에요?"
+
+#: src/dialog/youmu.c:106
+msgid "It’s not a PHASE, mo—"
+msgstr "잠깐이 아니야, 엄—"
+
+#: src/dialog/youmu.c:108
+msgid "…!!"
+msgstr "…!!"
+
+#: src/dialog/youmu.c:123
+msgid "Did you just call me ‘mom’…?"
+msgstr "방금 나더러 ‘엄마’라고 했어요…?"
+
+#: src/dialog/youmu.c:126
+msgid "I did not."
+msgstr "안 했습니다."
+
+#: src/dialog/youmu.c:127
+msgid "It must be the madness overcoming you."
+msgstr "광기가 정신을 잠식해서 그래요."
+
+#: src/dialog/youmu.c:128
+msgid "Yes, indeed."
+msgstr "네, 그렇겠지요."
+
+#: src/dialog/youmu.c:131
+msgid "My, my…~"
+msgstr "어머, 어머…~"
+
+#: src/dialog/youmu.c:134
+msgid "Don’t you dare."
+msgstr "그만두세요."
+
+#: src/dialog/youmu.c:150
+msgid "The further I go into this forest, the more restless I feel."
+msgstr "숲속으로 들어갈수록 마음이 더 불편해지는군요."
+
+#: src/dialog/youmu.c:152
+msgid "Something is definitely amiss."
+msgstr "분명 뭔가 잘못됐어요."
+
+#: src/dialog/youmu.c:155
+msgid "Amiss?"
+msgstr "잘못됐다고?"
+
+#: src/dialog/youmu.c:157
+msgid "Perhaps you’re frightened by our growing, overwhelming influence?"
+msgstr "날이 갈수록 커지는 우리의 압도적인 영향력이 두려운가?"
+
+#: src/dialog/youmu.c:160
+msgid "Bugs do not concern me at the moment."
+msgstr "지금은 벌레에 신경 쓸 때가 아니에요."
+
+#: src/dialog/youmu.c:163
+msgid "Oh, so all insects are ‘bugs’ now, hmm? I see how it is!"
+msgstr "어, 그럼 모든 곤충이 ‘벌레’란 거야? 그렇군, 그런 거군!"
+
+#: src/dialog/youmu.c:165
+msgid "Ever heard of beetles? Flies? Show us some respect!"
+msgstr "딱정벌레나 파리 얘기는 들어 봤어? 존중 좀 해 줘!"
+
+#: src/dialog/youmu.c:168
+msgid "Apologies, I meant no offense."
+msgstr "죄송해요. 모욕할 뜻은 없었어요."
+
+#: src/dialog/youmu.c:170
+msgid ""
+"I am on a mission from Lady Yuyuko to end whatever is causing the disturbance"
+"—"
+msgstr "소동의 원인을 막으라는 유유코 님의 명을 받고 왔어요—"
+
+#: src/dialog/youmu.c:173
+msgid "Oh, oh, I understand now."
+msgstr "아, 아, 이제 알겠다."
+
+#: src/dialog/youmu.c:175
+msgid ""
+"The power wielded by an army of giant insects would surely raise some "
+"concerns."
+msgstr "거대 곤충 군단의 힘이 제법 걱정될 테지."
+
+#: src/dialog/youmu.c:177
+msgid "Simply put, we want to restore our rightful place in history!"
+msgstr "쉽게 말해, 역사에서 마땅히 우리 것이었던 자리를 되찾으려는 거야!"
+
+#: src/dialog/youmu.c:178
+msgid ""
+"It’s only natural that the lower inhabitants of the mountain would get "
+"nervous in the face of our natural dominance."
+msgstr "산의 하등한 주민들이 타고난 우리 우월함 앞에서 긴장하는 건 당연한 일이지."
+
+#: src/dialog/youmu.c:180
+msgid "Your apology is accepted. You shall not fear our wrath—"
+msgstr "사과는 받아 주겠다. 우리의 분노를 두려워할 필요는—"
+
+#: src/dialog/youmu.c:183
+msgid "… no, no, bugs alone wouldn’t cause this kind of disturbance…"
+msgstr "…아뇨, 벌레만으로는 이런 소동이 날 리 없어요…"
+
+#: src/dialog/youmu.c:185
+msgid "All they’re capable of is ruining my carefully manicured garden."
+msgstr "기껏해야 정성 들여 다듬은 제 정원이나 망칠 수 있겠죠."
+
+#: src/dialog/youmu.c:187
+msgid "Did you just say you’re…"
+msgstr "방금 네가 뭐라고 했어…"
+
+#: src/dialog/youmu.c:189
+msgid "… a gardener?!"
+msgstr "…정원사라고?!"
+
+#: src/dialog/youmu.c:194
+msgid "Your true face is finally revealed!"
+msgstr "드디어 본색을 드러냈구나!"
+
+#: src/dialog/youmu.c:195
+msgid ""
+"My light shines brighter than ever now! I shall teach this lowly usurper due "
+"respect!"
+msgstr "내 빛은 그 어느 때보다 눈부셔! 이 천한 찬탈자에게 예의를 가르쳐 주마!"
+
+#: src/dialog/youmu.c:196
+msgid "So that we may live above beyond your green thumb once and for all!"
+msgstr "네 원예 솜씨 아래서 짓밟히는 일은 이제 끝이야!"
+
+#: src/dialog/youmu.c:210
+msgid "Are you aware of the legend of the Tonbokiri?"
+msgstr "톤보키리의 전설을 아시나요?"
+
+#: src/dialog/youmu.c:211
+msgid ""
+"It was said its blade could cut insects in half simply by them landing on it."
+msgstr "벌레가 칼날에 앉기만 해도 반으로 잘렸다지요."
+
+#: src/dialog/youmu.c:213
+msgid "Undoubtedly, that is what has transpired today."
+msgstr "오늘도 분명 그 일이 벌어졌군요."
+
+#: src/dialog/youmu.c:215
+msgid "That’s not the past I saw…"
+msgstr "내가 본 과거는 그런 게 아니었는데…"
+
+#: src/dialog/youmu.c:217
+msgid "How unfortunate for you."
+msgstr "안됐군요."
+
+#: src/dialog/youmu.c:219
+msgid ""
+"Fear not. I will end your delusional madness and restore justice and order "
+"to the—"
+msgstr "걱정 마세요. 제가 당신의 망상과 광기를 끝내고 정의와 질서를—"
+
+#: src/dialog/youmu.c:221
+msgid "… ugh, that’s a little much, even for me, isn’t it?"
+msgstr "…으, 저한테도 이건 좀 과하죠?"
+
+#: src/dialog/youmu.c:223
+msgid "Seems about right, honestly…"
+msgstr "솔직히 딱 너답긴 한데…"
+
+#: src/dialog/youmu.c:242
+msgid "A-ha, I must be close to the true entrance now."
+msgstr "아하, 진짜 입구가 이제 가까운가 봐요."
+
+#: src/dialog/youmu.c:244
+msgid "This tower… I can already feel it…"
+msgstr "이 탑… 벌써 느껴져요…"
+
+#: src/dialog/youmu.c:246
+msgid "Could this be a challenge worthy of my skills…?!"
+msgstr "드디어 제 실력에 걸맞은 도전이…?!"
+
+#: src/dialog/youmu.c:250
+msgid "Really? This mansion is actually pretty trashy, though."
+msgstr "그래? 사실 이 저택은 꽤 볼품없는데."
+
+#: src/dialog/youmu.c:252
+msgid "Who might you be?"
+msgstr "누구신가요?"
+
+#: src/dialog/youmu.c:256
+msgid "Hmph! I’m Kurumi, a lone black rose drowning in a sea of bad taste!"
+msgstr "흥! 난 촌스러움의 바다에 빠진 한 송이 검은 장미, 쿠루미야!"
+
+#: src/dialog/youmu.c:257
+msgid "You better remember that!"
+msgstr "잘 기억해 둬!"
+
+#: src/dialog/youmu.c:260
+msgid "Perhaps I will."
+msgstr "그래야겠네요."
+
+#: src/dialog/youmu.c:262
+msgid "Are you an associate of this… mansion-tower’s denizens, then?"
+msgstr "그럼 이… 저택 탑 주민의 동료인가요?"
+
+#: src/dialog/youmu.c:265
+msgid "Of course not! Who do you take me for?!"
+msgstr "당연히 아니지! 날 뭘로 보는 거야?!"
+
+#: src/dialog/youmu.c:266
+msgid ""
+"No WAY I’d want to associate myself with the dweebs running this mansion!"
+msgstr "이 저택을 운영하는 촌뜨기들과 어울릴 생각은 추호도 없어!"
+
+#: src/dialog/youmu.c:267
+msgid "They dress like they’ve fallen out of a bad 80s anime!"
+msgstr "다들 엉터리 80년대 애니에서 튀어나온 옷을 입었다고!"
+
+#: src/dialog/youmu.c:270
+msgid "I see. I have no immediate reason to distrust you."
+msgstr "그렇군요. 지금으로선 딱히 의심할 이유가 없네요."
+
+#: src/dialog/youmu.c:272
+msgid "… what’s an ‘80s anime’, though, if I may ask?"
+msgstr "…그런데 ‘80년대 애니’가 뭔지 여쭤봐도 될까요?"
+
+#: src/dialog/youmu.c:275
+msgid "I don’t know, don’t ask me!"
+msgstr "나도 몰라, 나한테 묻지 마!"
+
+#: src/dialog/youmu.c:276
+msgid ""
+"The lady in the tower talks about it a lot, so it must be something horrible "
+"for sure."
+msgstr "탑의 아가씨가 자주 얘기하니까 분명 끔찍한 거겠지."
+
+#: src/dialog/youmu.c:279
+msgid "Didn’t you just say you weren’t associated with them?"
+msgstr "방금 그들과 어울리지 않는다고 하지 않았나요?"
+
+#: src/dialog/youmu.c:281
+msgid "Yeah, but I was lying to see how gullible you were."
+msgstr "응. 네가 얼마나 잘 속나 보려고 거짓말했어."
+
+#: src/dialog/youmu.c:284
+msgid "O-of course. I-I knew that."
+msgstr "무, 물론 저도 알았어요."
+
+#: src/dialog/youmu.c:286
+msgid "I wanted to see if you’d come clean."
+msgstr "솔직하게 털어놓나 보려던 거예요."
+
+#: src/dialog/youmu.c:288
+msgid "My true challenge lies beyond you. Step aside."
+msgstr "진짜 도전은 당신 너머에 있어요. 비켜요."
+
+#: src/dialog/youmu.c:292
+msgid "Nope. You’ve got a dance with a gorgeous vampire scheduled first!"
+msgstr "싫은데. 그 전에 아름다운 흡혈귀와의 춤이 예정돼 있거든!"
+
+#: src/dialog/youmu.c:293
+msgid "En garde, brooding swordsgirl!"
+msgstr "무기를 들어라, 음침한 검사 소녀!"
+
+#: src/dialog/youmu.c:307
+msgid "Despite your inferior technique, I must thank you."
+msgstr "기술은 한 수 아래였지만 감사드려야겠네요."
+
+#: src/dialog/youmu.c:308
+msgid ""
+"‘Dancing’ with you has been a pleasant distraction on the path to completing "
+"my mission."
+msgstr "당신과의 ‘춤’은 임무를 수행하는 길에 즐거운 여흥이었어요."
+
+#: src/dialog/youmu.c:310
+msgid "Tell your ‘leader’ that I am coming for them."
+msgstr "‘우두머리’에게 제가 갈 거라고 전해 주세요."
+
+#: src/dialog/youmu.c:312
+msgid "(She earnestly talks like a manga anti-hero…)"
+msgstr "(진심으로 만화 속 안티 히어로 같은 말을 하네…)"
+
+#: src/dialog/youmu.c:314
+msgid "O-Oh, okay then!"
+msgstr "아, 알았어!"
+
+#: src/dialog/youmu.c:316
+msgid "I’m sick of guarding this creepy, spooky mansion anyways."
+msgstr "어차피 이 소름 끼치고 으스스한 저택을 지키는 데 질렸거든."
+
+#: src/dialog/youmu.c:319
+msgid "S-… spooky?"
+msgstr "으… 으스스하다고요?"
+
+#: src/dialog/youmu.c:324
+msgid ""
+"… yeah! I thought it was gonna be all ‘scientific’ or whatever, but then "
+"they made it haunted, with like, ghosts and stuff!"
+msgstr "…응! ‘과학적’인 곳인 줄 알았는데 말이야. 유령 같은 게 나오는 귀신의 집으로 만들어 버렸어!"
+
+#: src/dialog/youmu.c:327
+msgid "G-…"
+msgstr "유…"
+
+#: src/dialog/youmu.c:328
+msgid "GHOSTS?!"
+msgstr "유령이라고요?!"
+
+#: src/dialog/youmu.c:330
+msgid "Scary vengeful ghosts! Trying to kill you, even!"
+msgstr "무서운 원령들이야! 널 죽이려고 들기까지 해!"
+
+#: src/dialog/youmu.c:331
+msgid "But surely a strong swordsgirl like yourself could handle it."
+msgstr "하지만 너처럼 강한 검사라면 분명 감당할 수 있겠지."
+
+#: src/dialog/youmu.c:334
+msgid "B-Bring it on! Nothing will stand in my way!"
+msgstr "어, 어디 와 보라죠! 아무것도 제 앞을 막을 수는 없어요!"
+
+#: src/dialog/youmu.c:337
+msgid "(Teehee, so gullible.)"
+msgstr "(히히, 잘도 속네.)"
+
+#: src/dialog/youmu.c:354
+msgid "Incredible. Truly astounding."
+msgstr "놀라워요. 정말 대단하군요."
+
+#: src/dialog/youmu.c:356
+msgid "Yes, the final battle approaches. I can feel it."
+msgstr "그래요, 결전이 다가와요. 느낄 수 있어요."
+
+#: src/dialog/youmu.c:358
+msgid ""
+"Will it be a legendary duel? One to go down in the history of Gensōkyō?!"
+msgstr "환상향 역사에 길이 남을 전설적인 결투가 될까요?!"
+
+#: src/dialog/youmu.c:361
+msgid "Oh, the gardener from the Netherworld?"
+msgstr "어, 명계의 정원사로군요?"
+
+#: src/dialog/youmu.c:363
+msgid "It’s no surprise to see you here."
+msgstr "여기서 뵐 줄 알았어요."
+
+#: src/dialog/youmu.c:364
+msgid "Your mistress has been taken by the Tower’s presence, I assume?"
+msgstr "모시던 분이 탑의 영향에 사로잡히셨나요?"
+
+#: src/dialog/youmu.c:367
+msgid "Lady Yuyuko is in a safe, undisclosed location."
+msgstr "유유코 님은 알려 드릴 수 없는 안전한 곳에 계세요."
+
+#: src/dialog/youmu.c:369
+msgid "The Hakurei Shrine, I presume?"
+msgstr "하쿠레이 신사겠지요?"
+
+#: src/dialog/youmu.c:372
+msgid "Wh-who told you?! Are you in league with them too?!"
+msgstr "누, 누가 말했어요?! 당신도 한패인가요?!"
+
+#: src/dialog/youmu.c:375
+msgid "Of course not, but where else would she be at a time like this?"
+msgstr "그럴 리가요. 하지만 이런 때 그분이 달리 어디에 계시겠어요?"
+
+#: src/dialog/youmu.c:378
+msgid "Hmph. Perhaps we have become too predictable."
+msgstr "흠. 저희 행동을 너무 짐작하기 쉬워진 걸지도 모르겠네요."
+
+#: src/dialog/youmu.c:379
+msgid "I am here to settle this matter. You need not concern yourself—"
+msgstr "제가 이 일을 해결하러 왔으니 신경 쓰지 않으셔도—"
+
+#: src/dialog/youmu.c:382
+msgid "On the contrary, I would say."
+msgstr "오히려 그 반대라고 말씀드리고 싶군요."
+
+#: src/dialog/youmu.c:385
+msgid "I decided to do some research on my own."
+msgstr "저도 자체적으로 조사해 보기로 했어요."
+
+#: src/dialog/youmu.c:386
+msgid "This tower is controlled by a machine…"
+msgstr "이 탑은 어떤 기계가 제어하고 있어요…"
+
+#: src/dialog/youmu.c:388
+msgid ""
+"… and the machine’s effects seem to go well beyond Gensōkyō’s boundaries."
+msgstr "…그리고 기계의 영향은 환상향의 경계를 훨씬 넘는 것 같군요."
+
+#: src/dialog/youmu.c:391
+msgid "Including the heavens, I presume? I see."
+msgstr "천계까지 포함해서요? 그렇군요."
+
+#: src/dialog/youmu.c:393
+msgid "Fear not. I will allow nothing to stand in my way."
+msgstr "걱정 마세요. 그 무엇도 제 앞길을 막지 못할 테니까요."
+
+#: src/dialog/youmu.c:395
+msgid ""
+"Konpaku Yōmu, the greatest swordswoman to live and die, will settle this "
+"incident once and—"
+msgstr "살아서도 죽어서도 최고의 검사인 콘파쿠 요우무가 이변을 단번에—"
+
+#: src/dialog/youmu.c:398
+msgid ""
+"It seems that the machine has also overinflated your ego, Swordswoman of "
+"Hakugyokurō."
+msgstr "기계가 자존심까지 부풀린 모양이군요, 백옥루의 검사님."
+
+#: src/dialog/youmu.c:400
+msgid "Would caution not be prudent in this situation?"
+msgstr "이런 상황에서는 조심하는 편이 좋지 않겠어요?"
+
+#: src/dialog/youmu.c:403
+msgid "Overinflated ego? Nonsense."
+msgstr "자존심이 부풀었다고요? 말도 안 돼요."
+
+#: src/dialog/youmu.c:404
+msgid ""
+"During my recent battles, I have achieved a flow state most blademasters "
+"only dream of!"
+msgstr "최근의 전투에서 저는 웬만한 검객이 꿈만 꾸는 무아지경에 이르렀어요!"
+
+#: src/dialog/youmu.c:406
+msgid ""
+"Through that, I have realized the true form of my previously-incomplete "
+"yōkai-vanquishing technique!"
+msgstr "그 경지에서 이제껏 미완성이던 제 요괴 퇴치 기술의 진정한 형태를 깨달았죠!"
+
+#: src/dialog/youmu.c:409
+msgid "Is that so?"
+msgstr "그래요?"
+
+#: src/dialog/youmu.c:412
+msgid "More doubt from ignorant skeptics, I see."
+msgstr "뭘 모르는 회의론자의 의심이 또 나오는군요."
+
+#: src/dialog/youmu.c:414
+msgid "Shall we duel so that I may demonstrate to your satisfaction?!"
+msgstr "납득하실 때까지 보여 드리도록 한판 겨룰까요?!"
+
+#: src/dialog/youmu.c:417
+msgid "W-wait, that is not what I meant, I simply—"
+msgstr "자, 잠깐, 그런 뜻이 아니라 저는 그저—"
+
+#: src/dialog/youmu.c:419
+msgid "I can see it in your expression! The doubt! The fear!"
+msgstr "표정에 다 써 있어요! 의심과 두려움이!"
+
+#: src/dialog/youmu.c:420
+msgid ""
+"But I have become one with my swords, achieving a perfection that no other "
+"before me has been able—"
+msgstr "하지만 저는 이미 검과 하나가 돼서 이제껏 누구도 이루지 못한 완벽함에—"
+
+#: src/dialog/youmu.c:424
+msgid "Ah, I haven’t the time for this nonsense!"
+msgstr "아, 이런 허튼소리를 듣고 있을 시간이 없어요!"
+
+#: src/dialog/youmu.c:425
+msgid "I will not allow you to march onwards to your demise!"
+msgstr "스스로 죽으러 가는 걸 두고 볼 순 없습니다!"
+
+#: src/dialog/youmu.c:427
+msgid "Finally! Then, witness the overwhelming strength of my Rōkanken!"
+msgstr "드디어! 그럼 제 누관검의 압도적인 힘을 보세요!"
+
+#: src/dialog/youmu.c:439
+msgid "Lightning? Hmph. I can outrun it with ease."
+msgstr "번개라고요? 흥. 그 정도는 거뜬히 앞지를 수 있어요."
+
+#: src/dialog/youmu.c:453
+msgid "All according to plan."
+msgstr "전부 계획대로예요."
+
+#: src/dialog/youmu.c:455
+msgid "Your logic is so twisted…"
+msgstr "사고방식이 완전히 뒤틀렸군요…"
+
+#: src/dialog/youmu.c:456
+msgid ""
+"Alas, it cannot be helped. You have likely been affected since before your "
+"arrival."
+msgstr "안타깝지만 어쩔 수 없겠지요. 여기 오시기 전부터 영향을 받으셨을 테니."
+
+#: src/dialog/youmu.c:457
+msgid "I have no choice but to let you through, despite my reservations."
+msgstr "마음에 걸리지만 지나가시게 둘 수밖에 없군요."
+
+#: src/dialog/youmu.c:458
+msgid "Perhaps pure intentions lurk behind that ego of yours."
+msgstr "그 대단한 자존심 뒤에 순수한 뜻이 숨어 있을지도 모르죠."
+
+#: src/dialog/youmu.c:460
+msgid "And perhaps I truly have gone mad. What of it?"
+msgstr "그리고 어쩌면 제가 정말 미쳤을지도 몰라요. 그래서요?"
+
+#: src/dialog/youmu.c:461
+msgid "My mission is crystal clear:"
+msgstr "제 임무는 분명해요."
+
+#: src/dialog/youmu.c:463
+msgid ""
+"… to carry out Lady Yuyuko’s mission, and to bring peace to Gensōkyō and all "
+"connected realms!"
+msgstr "…유유코 님의 명을 받아 환상향과 이어진 모든 세계에 평화를 되찾는 거예요!"
+
+#: src/dialog/youmu.c:464
+msgid "I will not fail!"
+msgstr "실패하지 않겠어요!"
+
+#: src/dialog/youmu.c:466
+msgid "I-I see."
+msgstr "그, 그렇군요."
+
+#: src/dialog/youmu.c:467
+msgid ""
+"Ascend the staircase. You will find the perpetrator waiting for you there."
+msgstr "계단을 올라가세요. 위에서 범인이 기다릴 겁니다."
+
+#: src/dialog/youmu.c:468
+msgid ""
+"Be prepared. The technology she possesses is from a so-called ‘parallel "
+"universe’."
+msgstr "대비하세요. 그 사람이 쓰는 기술은 이른바 ‘평행우주’에서 온 거예요."
+
+#: src/dialog/youmu.c:469
+msgid ""
+"It is unlike anything any of us have encountered before. Even I am not sure "
+"of its specifics."
+msgstr "우리 중 누구도 겪어 본 적 없는 기술이에요. 저조차 자세히는 모르겠어요."
+
+#: src/dialog/youmu.c:472
+msgid ""
+"Fear not, I will slice her infernal machine in half like an invasive weed."
+msgstr "걱정 마세요. 그 지옥의 기계를 잡초처럼 두 동강 내겠어요."
+
+#: src/dialog/youmu.c:489
+msgid "Ah."
+msgstr "아."
+
+#: src/dialog/youmu.c:491
+msgid "Ahaha."
+msgstr "아하하."
+
+#: src/dialog/youmu.c:493
+msgid "Ah-hahaha!"
+msgstr "아하하하!"
+
+#: src/dialog/youmu.c:494
+msgid "Yes. Yes! This is it!"
+msgstr "그래요. 그래! 바로 이거예요!"
+
+#: src/dialog/youmu.c:495
+msgid "What a magnificent arena for a heroic final battle!!"
+msgstr "영웅의 결전을 치르기에 이 얼마나 장엄한 무대란 말인가!!"
+
+#: src/dialog/youmu.c:498
+msgid "Nothing seems to slow you down, hmm?"
+msgstr "무엇도 널 늦출 수 없는 모양이군, 응?"
+
+#: src/dialog/youmu.c:501
+msgid ""
+"Such an annoyance. But that’s to be expected of the folk of this Gensōkyō."
+msgstr "성가시군. 이 환상향의 주민이라면 그러고도 남겠지만."
+
+#: src/dialog/youmu.c:503
+msgid "And I see that you’re a master of the blade, a shinigami no less!"
+msgstr "보아하니 무기의 달인이군요. 그것도 사신이라니!"
+
+#: src/dialog/youmu.c:505
+msgid "Absolutely splendid!"
+msgstr "정말 훌륭해요!"
+
+#: src/dialog/youmu.c:508
+msgid "Ah, I’m no shinigami, especially not now."
+msgstr "아, 난 사신이 아니야. 지금은 특히 더 그렇지."
+
+#: src/dialog/youmu.c:511
+msgid ""
+"The scythe is a rather particular weapon, you must understand. Forgive me "
+"presumptiveness."
+msgstr "낫은 꽤 특이한 무기라서요. 함부로 짐작한 건 용서해 주세요."
+
+#: src/dialog/youmu.c:513
+msgid ""
+"I see. I used to rely on this scythe as a gatekeeper, in the real Gensōkyō."
+msgstr "그렇군. 진짜 환상향에서 문지기를 할 때는 이 낫에 기대어 살았지."
+
+#: src/dialog/youmu.c:515
+msgid "Now, it will be the sigil of a new era!"
+msgstr "이제 이 낫은 새 시대의 상징이 될 거야!"
+
+#: src/dialog/youmu.c:517
+msgid "One that we, the ‘forgotten’, will reign over!"
+msgstr "우리 ‘잊힌 자들’이 지배하는 시대 말이야!"
+
+#: src/dialog/youmu.c:519
+msgid "Such an unwieldy weapon… for anyone to choose it willingly…"
+msgstr "그토록 다루기 힘든 무기를 굳이 골라 쓰다니…"
+
+#: src/dialog/youmu.c:520
+msgid "Either you’re incredibly skilled, or incredibly foolish."
+msgstr "놀라운 달인이거나, 놀라울 만큼 어리석거나 둘 중 하나겠군요."
+
+#: src/dialog/youmu.c:522
+msgid "I wish to find that out!"
+msgstr "어느 쪽인지 알고 싶어요!"
+
+#: src/dialog/youmu.c:523
+msgid "After our duel, let us meet and discuss our techniques!"
+msgstr "결투가 끝나면 만나서 서로의 기술을 이야기해 봐요!"
+
+#: src/dialog/youmu.c:526
+msgid "Techniques? Hah!"
+msgstr "기술이라고? 하!"
+
+#: src/dialog/youmu.c:527
+msgid "I’m sure our existence means nothing to you! And the feeling is mutual!"
+msgstr "우리 존재 따윈 너한테 아무 의미도 없잖아! 우리도 마찬가지고!"
+
+#: src/dialog/youmu.c:530
+msgid "On the contrary, scythe-bearer!"
+msgstr "오히려 그 반대예요, 낫잡이님!"
+
+#: src/dialog/youmu.c:531
+msgid "You’ve created an impeccable stage for our final confrontation."
+msgstr "마지막 대결에 흠잡을 데 없는 무대를 만들었군요."
+
+#: src/dialog/youmu.c:533
+msgid ""
+"But first, please, tell me: what is your mission? What is it you desire?"
+msgstr "하지만 먼저 말해 주세요. 당신의 사명은 무엇이며, 바라는 건 무엇인가요?"
+
+#: src/dialog/youmu.c:535
+msgid ""
+"For us to share this… intimate moment, I desire to know everything about you."
+msgstr "이렇게… 친밀한 순간을 함께하려면 당신의 모든 것을 알고 싶어요."
+
+#: src/dialog/youmu.c:538
+msgid "…!"
+msgstr "…!"
+
+#: src/dialog/youmu.c:539
+msgid "O-Our mission, is t-to—"
+msgstr "우, 우리의 사명은, 그—"
+
+#: src/dialog/youmu.c:544
+msgid "… is to avenge our forgotten f-friends!"
+msgstr "…잊힌 친, 친구들의 복수를 하는 거야!"
+
+#: src/dialog/youmu.c:545
+msgid ""
+"We will create a new era of Gensōkyō, where the truly forgotten can live "
+"another day!"
+msgstr "진정으로 잊힌 이들이 다시 살아갈 수 있는 환상향의 새 시대를 열겠다!"
+
+#: src/dialog/youmu.c:546
+msgid ""
+"Soon, the residents of this land will be driven mad beyond comprehension, "
+"and be ripe to conquer!"
+msgstr "곧 이 땅의 주민은 헤아릴 수 없는 광기에 빠지고, 손쉽게 정복할 수 있겠지!"
+
+#: src/dialog/youmu.c:548
+msgid "So you wish to avenge your fallen compatriots… how noble…"
+msgstr "쓰러진 동료들의 복수를 하려는 거군요… 얼마나 숭고한 뜻인지…"
+
+#: src/dialog/youmu.c:549
+msgid "I can feel it move me to tears…"
+msgstr "감동해서 눈물이 날 것만 같아요…"
+
+#: src/dialog/youmu.c:551
+msgid ""
+"Alas, my mission, given to me by Lady Yuyuko of the Netherworld, directly "
+"conflicts with yours!"
+msgstr "안타깝게도 명계의 유유코 님이 내리신 제 임무는 당신의 사명과 정면으로 부딪혀요!"
+
+#: src/dialog/youmu.c:552
+msgid ""
+"I cannot allow you to drive my compatriots mad, or to subjugate my home!"
+msgstr "제 동료들을 미치게 만들거나 제 고향을 정복하게 두진 않겠어요!"
+
+#: src/dialog/youmu.c:554
+msgid "Perhaps, in another time and place, we could have been friends!"
+msgstr "다른 때, 다른 곳에서 만났다면 친구가 됐을지도 모르는데요!"
+
+#: src/dialog/youmu.c:557
+msgid ""
+"B-Being friends with you h-heartless folk would be a sin! I could never!"
+msgstr "너, 너희처럼 매, 매정한 자와 친구가 되는 건 죄악이야! 절대 안 해!"
+
+#: src/dialog/youmu.c:560
+msgid "What a tragedy!"
+msgstr "비극이군요!"
+
+#: src/dialog/youmu.c:563
+msgid "You’re aiming to be the big ‘hero’ of this Gensōkyō, aren’t you?!"
+msgstr "넌 이 환상향의 대단한 ‘영웅’이 되고 싶은 거지?!"
+
+#: src/dialog/youmu.c:565
+msgid ""
+"Naturally! No different than how you wish to be the hero of ‘your’ Gensōkyō!"
+msgstr "당연하죠! 당신이 ‘당신의’ 환상향의 영웅이 되고 싶은 것과 같아요!"
+
+#: src/dialog/youmu.c:567
+msgid "We’re not so different, you and I."
+msgstr "당신과 저는 그리 다르지 않아요."
+
+#: src/dialog/youmu.c:570
+msgid "Your courage is admirable, I’ll give you that."
+msgstr "네 용기가 훌륭하다는 건 인정하지."
+
+#: src/dialog/youmu.c:572
+msgid "But there’s an enormous difference between us, swordswoman."
+msgstr "하지만 우리 사이에는 엄청난 차이가 있다, 검사여."
+
+#: src/dialog/youmu.c:578
+msgid "For I possess the knowledge of science and rationality!"
+msgstr "내게는 과학의 지식과 이성이 있으니까!"
+
+#: src/dialog/youmu.c:579
+msgid ""
+"In a magic-filled world like this, they cut through delusional opponents "
+"with unparalleled precision!"
+msgstr "이런 마법투성이 세계에서 과학과 이성은 망상에 빠진 상대를 비할 데 없는 정밀함으로 베어 버린다!"
+
+#: src/dialog/youmu.c:580
+msgid ""
+"Let’s see what good your swords do you when you fall prey to true "
+"enlightenment!"
+msgstr "진정한 계몽에 사로잡히고도 그 칼이 얼마나 도움이 되는지 보자!"
+
+#: src/dialog/youmu.c:595
+#, no-c-format
+msgid "Impressive! You’ve pushed me to 10% of my true power!"
+msgstr "대단해요! 제 진정한 힘의 10%를 끌어내셨군요!"
+
+#: src/dialog/youmu.c:597
+msgid "Your despicable pride will be your downfall!"
+msgstr "그 역겨운 교만 때문에 무너질 거다!"
+
+#: src/dialog/youmu.c:599
+msgid "Behold, your judgement before the true nature of reality!"
+msgstr "현실의 참된 본질 앞에서 받을 심판을 보아라!"
+
+#: src/difficulty.c:20
+msgid "Easy"
+msgstr "쉬움"
+
+#: src/difficulty.c:22
+msgid "Hard"
+msgstr "어려움"
+
+#: src/difficulty.c:23
+msgid "Lunatic"
+msgstr "루나틱"
+
+#: src/gamepad.c:108
+msgid "Unknown device"
+msgstr "알 수 없는 장치"
+
+#: src/gamepad.c:897
+msgid "A"
+msgstr "A"
+
+#: src/gamepad.c:898
+msgid "B"
+msgstr "B"
+
+#: src/gamepad.c:899
+msgid "X"
+msgstr "X"
+
+#: src/gamepad.c:900
+msgid "Y"
+msgstr "Y"
+
+#: src/gamepad.c:901 src/menu/cutsceneview.c:54 src/menu/media.c:60
+#: src/menu/musicroom.c:304 src/menu/options.c:876 src/menu/options.c:940
+#: src/menu/options.c:1086 src/menu/options.c:1195 src/menu/options.c:1286
+#: src/menu/replayview.c:499 src/menu/spellpractice.c:278
+#: src/menu/stageselect.c:61
+msgid "Back"
+msgstr "뒤로"
+
+#: src/gamepad.c:902
+msgid "Guide"
+msgstr "Guide"
+
+#: src/gamepad.c:903
+msgid "Start"
+msgstr "Start"
+
+#: src/gamepad.c:904
+msgid "Left Stick"
+msgstr "왼쪽 스틱"
+
+#: src/gamepad.c:905
+msgid "Right Stick"
+msgstr "오른쪽 스틱"
+
+#: src/gamepad.c:906
+msgid "Left Bumper"
+msgstr "왼쪽 범퍼"
+
+#: src/gamepad.c:907
+msgid "Right Bumper"
+msgstr "오른쪽 범퍼"
+
+#: src/gamepad.c:908
+msgid "Up"
+msgstr "위"
+
+#: src/gamepad.c:909
+msgid "Down"
+msgstr "아래"
+
+#: src/gamepad.c:910
+msgid "Left"
+msgstr "왼쪽"
+
+#: src/gamepad.c:911
+msgid "Right"
+msgstr "오른쪽"
+
+#: src/gamepad.c:912
+msgid "Misc"
+msgstr "기타"
+
+#: src/gamepad.c:913
+msgid "P1"
+msgstr "P1"
+
+#: src/gamepad.c:914
+msgid "P2"
+msgstr "P2"
+
+#: src/gamepad.c:915
+msgid "P3"
+msgstr "P3"
+
+#: src/gamepad.c:916
+msgid "P4"
+msgstr "P4"
+
+#: src/gamepad.c:917
+msgid "Touchpad"
+msgstr "터치패드"
+
+#: src/gamepad.c:918
+msgid "Misc 2"
+msgstr "기타 2"
+
+#: src/gamepad.c:919
+msgid "Misc 3"
+msgstr "기타 3"
+
+#: src/gamepad.c:920
+msgid "Misc 4"
+msgstr "기타 4"
+
+#: src/gamepad.c:921
+msgid "Misc 5"
+msgstr "기타 5"
+
+#: src/gamepad.c:922
+msgid "Misc 6"
+msgstr "기타 6"
+
+#: src/gamepad.c:928 src/gamepad.c:943
+msgid "Left Trigger"
+msgstr "왼쪽 트리거"
+
+#: src/gamepad.c:929 src/gamepad.c:944
+msgid "Right Trigger"
+msgstr "오른쪽 트리거"
+
+#: src/gamepad.c:930
+msgid "Stick Up"
+msgstr "스틱 위"
+
+#: src/gamepad.c:931
+msgid "Stick Down"
+msgstr "스틱 아래"
+
+#: src/gamepad.c:932
+msgid "Stick Left"
+msgstr "스틱 왼쪽"
+
+#: src/gamepad.c:933
+msgid "Stick Right"
+msgstr "스틱 오른쪽"
+
+#: src/gamepad.c:939
+msgid "Left X"
+msgstr "왼쪽 X축"
+
+#: src/gamepad.c:940
+msgid "Left Y"
+msgstr "왼쪽 Y축"
+
+#: src/gamepad.c:941
+msgid "Right X"
+msgstr "오른쪽 X축"
+
+#: src/gamepad.c:942
+msgid "Right Y"
+msgstr "오른쪽 Y축"
+
+#: src/i18n/i18n.c:192
+msgid "__NAME__"
+msgstr "한국어"
+
+#: src/menu/charprofile.c:63
+msgid "Hakurei Reimu"
+msgstr "하쿠레이 레이무"
+
+#: src/menu/charprofile.c:64
+msgid "Shrine Maiden of Fantasy"
+msgstr "환상의 무녀"
+
+#: src/menu/charprofile.c:65 src/menu/charprofile.c:75
+msgid "Human"
+msgstr "인간"
+
+#: src/menu/charprofile.c:66
+msgid "Literature (Fiction)"
+msgstr "문학 (소설)"
+
+#: src/menu/charprofile.c:67
+msgid ""
+"The incredibly particular shrine maiden.\n"
+"\n"
+"She’s taking a break from her busy novel-reading schedule to take care of an "
+"incident.\n"
+"\n"
+"Mostly, she has a vague feeling of sentimentality for a bygone era.\n"
+"\n"
+"Regardless, when the residents of Yōkai Mountain show up sobbing at her "
+"door, she has no choice but to put her book down and spring into action."
+msgstr ""
+"취향이 유난히 까다로운 무녀.\n"
+"\n"
+"소설을 읽느라 한창 바쁘지만, 잠시 책을 덮고 이변을 해결하러 나섰다.\n"
+"\n"
+"대체로 지나간 시대가 막연히 그리운 모양이다.\n"
+"\n"
+"어쨌든 요괴의 산 주민들이 울면서 문 앞에 찾아왔으니 책을 내려놓고 나설 수밖에 없다."
+
+#: src/menu/charprofile.c:73
+msgid "Kirisame Marisa"
+msgstr "키리사메 마리사"
+
+#: src/menu/charprofile.c:74
+msgid "Unbelievably Ordinary Magician"
+msgstr "믿기 힘들 만큼 평범한 마법사"
+
+#: src/menu/charprofile.c:76
+msgid "Eclecticism"
+msgstr "절충주의"
+
+#: src/menu/charprofile.c:77
+msgid ""
+"The confident, hyperactive witch.\n"
+"\n"
+"Curious as ever about the limits of magic and the nature of reality, and "
+"when she hears about “eldritch lunacy,” her curiosity gets the better of "
+"her.\n"
+"\n"
+"But maybe this “grimoire” is best left unread?\n"
+"\n"
+"Not that a warning like that would stop her anyways. So, off she goes."
+msgstr ""
+"자신감 넘치고 한시도 가만있지 못하는 마녀.\n"
+"\n"
+"늘 그렇듯 마법의 한계와 현실의 본질이 궁금하다. ‘이계의 광기’ 이야기를 듣자 호기심을 참지 못했다.\n"
+"\n"
+"하지만 이 ‘마도서’는 읽지 않는 편이 낫지 않을까?\n"
+"\n"
+"그런 경고에 멈출 마녀도 아니다. 자, 출발이다."
+
+#: src/menu/charprofile.c:83
+msgid "Konpaku Yōmu"
+msgstr "콘파쿠 요우무"
+
+#: src/menu/charprofile.c:84
+msgid "Swordswoman Between Worlds"
+msgstr "이승과 저승 사이의 검사"
+
+#: src/menu/charprofile.c:85
+msgid "Half-Human, Half-Phantom"
+msgstr "반인반령"
+
+#: src/menu/charprofile.c:86
+msgid "Fencing"
+msgstr "검술"
+
+#: src/menu/charprofile.c:87
+msgid ""
+"The swordswoman of the somewhat-dead.\n"
+"\n"
+"“While you were playing games, I was studying the blade” … is probably what "
+"she’d say.\n"
+"\n"
+"Entirely too serious about everything, and utterly terrified of (half of) "
+"her own existence.\n"
+"\n"
+"Still, she’s been given an important mission by Lady Yuyuko. Hopefully she "
+"doesn’t let it get to her head."
+msgstr ""
+"반쯤 죽은 자들의 검사.\n"
+"\n"
+"“네가 오락을 하는 동안 나는 검을 갈았다.” …아마 그렇게 말할 것이다.\n"
+"\n"
+"무슨 일이든 필요 이상으로 진지하고, 자기 존재의 절반이 몹시 두렵다.\n"
+"\n"
+"그래도 유유코 님에게서 중요한 임무를 받았다. 너무 우쭐해지지 않기를 바랄 뿐이다."
+
+#: src/menu/charprofile.c:95
+msgid "Fairy"
+msgstr "요정"
+
+#: src/menu/charprofile.c:96
+msgid "Thermodynamics"
+msgstr "열역학"
+
+#: src/menu/charprofile.c:97
+msgid ""
+"The lovably-foolish ice fairy.\n"
+"\n"
+"Perhaps she’s a bit dissatisfied after her recent duels with secret gods and "
+"hellish fairies?\n"
+"\n"
+"Consider going easy on her."
+msgstr ""
+"정이 가는 바보 얼음 요정.\n"
+"\n"
+"최근 비신과 지옥의 요정을 상대로 겨룬 결과가 조금 성에 차지 않았나?\n"
+"\n"
+"좀 봐주면서 상대하는 것도 생각해 보자."
+
+#: src/menu/charprofile.c:106
+msgid "Pestilence God"
+msgstr "액신"
+
+#: src/menu/charprofile.c:107
+msgid "Gyroscopic Stabilization"
+msgstr "자이로 안정화"
+
+#: src/menu/charprofile.c:108
+msgid ""
+"Guardian of Yōkai Mountain. Her angular momentum is out of this world!\n"
+"\n"
+"She seems awfully concerned with your health and safety, to the point of "
+"being quite overbearing.\n"
+"\n"
+"You’re old enough to decide your own path in life, though."
+msgstr ""
+"요괴의 산을 지키는 신. 각운동량이 이 세상의 것이 아니다!\n"
+"\n"
+"남의 건강과 안전을 무척 신경 써서, 때에 따라서는 간섭이 심하다.\n"
+"\n"
+"그래도 자기 앞길을 스스로 정할 나이는 됐으니까."
+
+#: src/menu/charprofile.c:115 src/stages/stage3/scuttle.c:37
+msgid "Scuttle"
+msgstr "스커틀"
+
+#: src/menu/charprofile.c:116
+msgid "Agile Insect Engineer"
+msgstr "민첩한 곤충 공학자"
+
+#: src/menu/charprofile.c:117
+msgid "Bombardier Beetle"
+msgstr "폭탄먼지벌레"
+
+#: src/menu/charprofile.c:118
+msgid "Full Stack 'Web' Development"
+msgstr "풀스택 ‘거미줄’ 개발"
+
+#: src/menu/charprofile.c:119
+msgid ""
+"Not all things are computable, and this bug seems to sneak in at a decisive "
+"fork in your commute to the true culprit.\n"
+"\n"
+"The majority of insects do not scheme grand revolutions, yet their presence "
+"alone is enough to upset the course of events."
+msgstr ""
+"세상 모든 것이 계산 가능한 건 아니다. 이 벌레는 진짜 범인에게 가는 길의 중요한 갈림길에 슬쩍 끼어든 모양이다.\n"
+"\n"
+"대부분의 곤충은 거대한 혁명을 꾸미지 않지만, 그 존재만으로도 사태의 흐름을 뒤엎기에 충분하다."
+
+#: src/menu/charprofile.c:128
+msgid "Insect"
+msgstr "곤충"
+
+#: src/menu/charprofile.c:129
+msgid "Evolutionary Socio-Entomology"
+msgstr "진화 사회곤충학"
+
+#: src/menu/charprofile.c:130
+msgid ""
+"A bright bug - or was it insect? - far from her usual stomping grounds.\n"
+"\n"
+"She feels that Insects have lost their “rightful place” in history, whatever "
+"that means.\n"
+"\n"
+"If she thinks she has a raw evolutionary deal, someone ought to tell her "
+"about the trilobites…"
+msgstr ""
+"평소 놀던 곳에서 멀리 나온 똑똑한 벌레, 아니 곤충.\n"
+"\n"
+"곤충이 역사에서 ‘마땅히 누릴 지위’를 잃었다고 생각한다. 그게 무슨 뜻이든 간에.\n"
+"\n"
+"진화가 자기들에게 불공평했다고 생각한다면, 누가 좀 삼엽충 이야기를 해 주면 좋을 텐데…"
+
+#: src/menu/charprofile.c:139
+msgid "Vampire"
+msgstr "흡혈귀"
+
+#: src/menu/charprofile.c:140
+msgid "Hematology"
+msgstr "혈액학"
+
+#: src/menu/charprofile.c:141
+msgid ""
+"Vampiric blast from the past. Doesn’t she know Gensōkyō already has new "
+"bloodsuckers in town?\n"
+"\n"
+"Sucking blood is what she’s good at, but her current job is a gatekeeper, "
+"and her true passion is high fashion.\n"
+"\n"
+"Everyone’s got multiple side-hustles these days…"
+msgstr ""
+"과거에서 불쑥 나타난 흡혈귀. 환상향에 이미 새로운 흡혈귀들이 있다는 걸 모르나?\n"
+"\n"
+"특기는 피 빨기지만, 지금 하는 일은 문지기고, 진정한 열정은 고급 패션이다.\n"
+"\n"
+"요즘엔 다들 부업을 여럿 두는 모양이다…"
+
+#: src/menu/charprofile.c:150
+msgid "Oarfish"
+msgstr "산갈치"
+
+#: src/menu/charprofile.c:151
+msgid "Meteorology (Fulminology)"
+msgstr "기상학 (낙뢰학)"
+
+#: src/menu/charprofile.c:152
+msgid ""
+"Messenger from the clouds, and an amateur meteorologist.\n"
+"\n"
+"Seems to have been reading a few too many outdated psychiatry textbooks in "
+"recent times.\n"
+"\n"
+"Despite being so formal and stuffy, she seems to be the only one who knows "
+"what’s going on."
+msgstr ""
+"구름 위에서 온 전령이자 아마추어 기상학자.\n"
+"\n"
+"최근에 철 지난 정신의학 교과서를 너무 많이 읽은 것 같다.\n"
+"\n"
+"무척 격식을 차리고 고지식하지만, 지금 무슨 일이 벌어지는지 아는 사람은 이분뿐인 듯하다."
+
+#: src/menu/charprofile.c:161
+msgid "Shinigami(?)"
+msgstr "사신(?)"
+
+#: src/menu/charprofile.c:162
+msgid "Theoretical Physics / Forensic Pathology (dual-major)"
+msgstr "이론물리학 / 법의병리학 (복수 전공)"
+
+#: src/menu/charprofile.c:163
+msgid ""
+"Slightly upset over being forgotten.\n"
+"\n"
+"Has apparently gotten herself a tutor in the “dark art” of theoretical "
+"physics. Her side-hustle is megalomania.\n"
+"\n"
+"Literally on top of the world, without a care to spare for those beneath "
+"her. Try not to let too many stones crush the innocent yōkai below when her "
+"Tower of Babel starts to crumble."
+msgstr ""
+"잊힌 일로 기분이 조금 상했다.\n"
+"\n"
+"‘흑마술’ 같은 이론물리학을 가르쳐 줄 선생을 찾은 모양이다. 부업은 과대망상.\n"
+"\n"
+"말 그대로 세상 꼭대기에 올라 있으면서 밑에 있는 이들에게는 관심이 없다. 바벨탑이 무너지기 시작하면 아래의 무고한 요괴들이 돌에 너무 많이 깔리지 않게 하자."
+
+#: src/menu/charprofile.c:170
+msgid "Locked"
+msgstr "잠김"
+
+#: src/menu/charprofile.c:174
+msgid "You have not unlocked this character yet!"
+msgstr "아직 이 캐릭터를 해금하지 않았습니다!"
+
+#: src/menu/charprofile.c:194
+msgid "Species"
+msgstr "종족"
+
+#: src/menu/charprofile.c:195
+msgid "Area of Study"
+msgstr "연구 분야"
+
+#: src/menu/charprofile.c:226 src/menu/media.c:56
+msgid "Character Profiles"
+msgstr "캐릭터 소개"
+
+#: src/menu/charprofile.c:272
+msgid "Press [Fire] for alternate expressions"
+msgstr "[샷]을 눌러 다른 표정 보기"
+
+#: src/menu/charselect.c:170
+msgid "Intuition"
+msgstr "직감"
+
+#: src/menu/charselect.c:171
+msgid "Science"
+msgstr "과학"
+
+#: src/menu/charselect.c:178
+msgid "Select Character"
+msgstr "캐릭터 선택"
+
+#: src/menu/cutsceneview.c:23
+msgid "Cutscene Viewer"
+msgstr "컷신 감상"
+
+#: src/menu/cutsceneview.c:49
+msgid "(Locked)"
+msgstr "(잠김)"
+
+#: src/menu/difficultyselect.c:44
+msgid ""
+"For those just beginning\n"
+"their academic careers"
+msgstr ""
+"이제 막 학문의 길에\n"
+"들어선 분께"
+
+#: src/menu/difficultyselect.c:46
+msgid ""
+"All those years of study\n"
+"have finally paid off"
+msgstr ""
+"오랜 공부가\n"
+"마침내 결실을 맺었군요"
+
+#: src/menu/difficultyselect.c:48
+msgid ""
+"You must really\n"
+"love books"
+msgstr ""
+"책을 정말\n"
+"좋아하시는군요"
+
+#: src/menu/difficultyselect.c:50
+msgid ""
+"You either die a student,\n"
+"or live long enough to\n"
+"become a professor"
+msgstr ""
+"학생으로 죽거나,\n"
+"오래 살아남아\n"
+"교수가 되거나"
+
+#: src/menu/difficultyselect.c:75
+msgid "Select Difficulty"
+msgstr "난이도 선택"
+
+#: src/menu/gameovermenu.c:38
+msgid "Load Quicksave"
+msgstr "빠른 저장 불러오기"
+
+#: src/menu/gameovermenu.c:64
+msgid "Spell Failed"
+msgstr "스펠 실패"
+
+#: src/menu/gameovermenu.c:66
+msgid "Restart"
+msgstr "재시작"
+
+#: src/menu/gameovermenu.c:68 src/menu/gameovermenu.c:87
+msgid "Give up"
+msgstr "포기"
+
+#: src/menu/gameovermenu.c:71
+msgid "Game Over"
+msgstr "게임 오버"
+
+#: src/menu/gameovermenu.c:78
+#, c-format
+msgid "Continue (%i)"
+msgstr "컨티뉴 (%i)"
+
+#: src/menu/gameovermenu.c:80
+msgid "Continue"
+msgstr "컨티뉴"
+
+#: src/menu/gameovermenu.c:85 src/menu/ingamemenu.c:137
+msgid "Restart the Game"
+msgstr "게임 다시 시작"
+
+#: src/menu/gameovermenu.c:87
+msgid "Return to Title"
+msgstr "타이틀로 돌아가기"
+
+#: src/menu/ingamemenu.c:133
+msgid "Game Paused"
+msgstr "일시 정지"
+
+#: src/menu/ingamemenu.c:135 src/menu/ingamemenu.c:161 src/menu/mainmenu.c:130
+#: src/menu/options.c:1201
+msgid "Options"
+msgstr "설정"
+
+#: src/menu/ingamemenu.c:136
+msgid "Return to Game"
+msgstr "게임으로 돌아가기"
+
+#: src/menu/ingamemenu.c:138
+msgid "Stop the Game"
+msgstr "게임 그만두기"
+
+#: src/menu/ingamemenu.c:159
+msgid "Replay Paused"
+msgstr "리플레이 일시 정지"
+
+#: src/menu/ingamemenu.c:162
+msgid "Continue Watching"
+msgstr "이어서 보기"
+
+#: src/menu/ingamemenu.c:163
+msgid "Restart the Stage"
+msgstr "스테이지 다시 시작"
+
+#: src/menu/ingamemenu.c:164
+msgid "Skip the Stage"
+msgstr "스테이지 건너뛰기"
+
+#: src/menu/ingamemenu.c:165
+msgid "Stop Watching"
+msgstr "시청 끝내기"
+
+#: src/menu/mainmenu.c:119
+msgid "Start Story"
+msgstr "스토리 시작"
+
+#: src/menu/mainmenu.c:120
+msgid "Start Extra"
+msgstr "엑스트라 시작"
+
+#: src/menu/mainmenu.c:121 src/menu/stagepractice.c:35
+msgid "Stage Practice"
+msgstr "스테이지 연습"
+
+#: src/menu/mainmenu.c:123 src/menu/spellpractice.c:227
+msgid "Spell Practice"
+msgstr "스펠 연습"
+
+#: src/menu/mainmenu.c:126 src/menu/stageselect.c:21
+msgid "Select Stage"
+msgstr "스테이지 선택"
+
+#: src/menu/mainmenu.c:128 src/menu/replayview.c:386
+msgid "Replays"
+msgstr "리플레이"
+
+#: src/menu/mainmenu.c:129 src/menu/media.c:34
+msgid "Media Room"
+msgstr "감상실"
+
+#: src/menu/mainmenu.c:133
+msgid "Quit"
+msgstr "종료"
+
+#: src/menu/mainmenu.c:245
+msgid ""
+"Unofficial derivative Tōhō Project fangame\n"
+"Not affiliated with ZUN or Team Shanghai Alice"
+msgstr ""
+"동방 프로젝트의 비공식 2차 창작 팬게임\n"
+"ZUN 및 상하이 앨리스 환악단과 무관합니다"
+
+#: src/menu/mainmenu.c:281
+msgid "Please wait warmly…"
+msgstr "잠시 느긋하게 기다려 주세요…"
+
+#: src/menu/media.c:57 src/menu/musicroom.c:139
+msgid "Music Room"
+msgstr "음악실"
+
+#: src/menu/media.c:58
+msgid "Replay Cutscenes"
+msgstr "컷신 다시 보기"
+
+#: src/menu/musicroom.c:127
+msgid "Now playing"
+msgstr "재생 중"
+
+#: src/menu/musicroom.c:175
+msgid ""
+"\n"
+"You have not unlocked this track yet!\n"
+"\n"
+"If you wish to hear it anyway, please select it again to confirm."
+msgstr ""
+"\n"
+"아직 이 곡을 해금하지 않았습니다!\n"
+"\n"
+"그래도 들으려면 곡을 한 번 더 선택하세요."
+
+#: src/menu/musicroom.c:183
+msgid ""
+"\n"
+"No comment available"
+msgstr ""
+"\n"
+"해설 없음"
+
+#: src/menu/musicroom.c:241
+msgid "Unknown track"
+msgstr "알 수 없는 곡"
+
+#: src/menu/options.c:540
+msgid "Reset all settings to defaults?"
+msgstr "설정을 모두 기본값으로 되돌릴까요?"
+
+#: src/menu/options.c:546
+msgid "Reset all settings to the last saved values?"
+msgstr "설정을 모두 마지막으로 저장한 값으로 되돌릴까요?"
+
+#: src/menu/options.c:623 src/menu/options.c:814
+msgid "on"
+msgstr "켜기"
+
+#: src/menu/options.c:624 src/menu/options.c:815
+msgid "off"
+msgstr "끄기"
+
+#: src/menu/options.c:750 src/menu/savereplay.c:140
+msgid "Yes"
+msgstr "예"
+
+#: src/menu/options.c:751 src/menu/savereplay.c:141
+msgid "No"
+msgstr "아니요"
+
+#: src/menu/options.c:779
+msgid "Video Options"
+msgstr "화면 설정"
+
+#: src/menu/options.c:782
+msgid "Fullscreen"
+msgstr "전체 화면"
+
+#: src/menu/options.c:787
+msgid "Display"
+msgstr "디스플레이"
+
+#: src/menu/options.c:791
+msgid "Window size"
+msgstr "창 크기"
+
+#: src/menu/options.c:796
+msgid "Renderer resolution"
+msgstr "렌더링 해상도"
+
+#: src/menu/options.c:801
+msgid "Resizable window"
+msgstr "창 크기 조절 허용"
+
+#: src/menu/options.c:808
+msgid "Pause the game when not focused"
+msgstr "창이 비활성화되면 일시 정지"
+
+#: src/menu/options.c:812
+msgid "Vertical synchronization"
+msgstr "수직 동기화"
+
+#: src/menu/options.c:818
+msgid "adaptive"
+msgstr "적응형"
+
+#: src/menu/options.c:821
+msgid "Skip frames"
+msgstr "프레임 건너뛰기"
+
+#: src/menu/options.c:829
+msgid "Overall rendering quality"
+msgstr "전체 렌더링 품질"
+
+#: src/menu/options.c:833
+msgid "Draw background"
+msgstr "배경 그리기"
+
+#: src/menu/options.c:837
+msgid "Background rendering quality"
+msgstr "배경 렌더링 품질"
+
+#: src/menu/options.c:842
+msgid "Background brightness"
+msgstr "배경 밝기"
+
+#: src/menu/options.c:847
+msgid "Background contrast"
+msgstr "배경 대비"
+
+#: src/menu/options.c:852
+msgid "Background saturation"
+msgstr "배경 채도"
+
+#: src/menu/options.c:859
+msgid "Anti-aliasing"
+msgstr "계단 현상 완화"
+
+#: src/menu/options.c:861
+msgid "none"
+msgstr "없음"
+
+#: src/menu/options.c:862
+msgid "fxaa"
+msgstr "fxaa"
+
+#: src/menu/options.c:864
+msgid "Particle effects"
+msgstr "파티클 효과"
+
+#: src/menu/options.c:866 src/menu/options.c:871
+msgid "minimal"
+msgstr "최소"
+
+#: src/menu/options.c:867 src/menu/options.c:873
+msgid "full"
+msgstr "최대"
+
+#: src/menu/options.c:869
+msgid "Postprocessing effects"
+msgstr "후처리 효과"
+
+#: src/menu/options.c:872
+msgid "fast"
+msgstr "빠르게"
+
+#: src/menu/options.c:897
+msgid "Gamepad Controls"
+msgstr "게임패드 조작"
+
+#: src/menu/options.c:899 src/menu/options.c:1094
+msgid "Move up"
+msgstr "위로 이동"
+
+#: src/menu/options.c:903 src/menu/options.c:1098
+msgid "Move down"
+msgstr "아래로 이동"
+
+#: src/menu/options.c:907 src/menu/options.c:1102
+msgid "Move left"
+msgstr "왼쪽으로 이동"
+
+#: src/menu/options.c:911 src/menu/options.c:1106
+msgid "Move right"
+msgstr "오른쪽으로 이동"
+
+#: src/menu/options.c:917 src/menu/options.c:1112
+msgid "Shoot"
+msgstr "샷"
+
+#: src/menu/options.c:921 src/menu/options.c:1116
+msgid "Focus"
+msgstr "저속 이동"
+
+#: src/menu/options.c:925 src/menu/options.c:1120
+msgid "Use Spell Card"
+msgstr "스펠 카드 사용"
+
+#: src/menu/options.c:929 src/menu/options.c:1124
+msgid "Power Surge / Discharge"
+msgstr "파워 서지 / 방출"
+
+#: src/menu/options.c:935 src/menu/options.c:1138
+msgid "Skip dialog"
+msgstr "대사 건너뛰기"
+
+#: src/menu/options.c:1013
+msgid "Press any button on your gamepad to exit joystick testing mode"
+msgstr "게임패드 버튼을 아무거나 누르면 조이스틱 테스트를 끝냅니다"
+
+#: src/menu/options.c:1016
+#, c-format
+msgid "Press %s on your gamepad to enter joystick testing mode"
+msgstr "게임패드의 %s 버튼을 누르면 조이스틱 테스트를 시작합니다"
+
+#: src/menu/options.c:1031
+msgid "Gamepad Options"
+msgstr "게임패드 설정"
+
+#: src/menu/options.c:1042
+msgid "Enable Gamepad/Joystick support"
+msgstr "게임패드 및 조이스틱 사용"
+
+#: src/menu/options.c:1046
+msgid "Device"
+msgstr "장치"
+
+#: src/menu/options.c:1052 src/menu/options.c:1274
+msgid "Customize controls…"
+msgstr "조작 설정…"
+
+#: src/menu/options.c:1056
+msgid "Remap square input into circular"
+msgstr "사각형 입력을 원형으로 변환"
+
+#: src/menu/options.c:1062
+msgid "Direction snap factor"
+msgstr "방향 고정 강도"
+
+#: src/menu/options.c:1066
+msgid "Diagonal bias"
+msgstr "대각선 보정"
+
+#: src/menu/options.c:1073
+msgid "Dead zone"
+msgstr "데드존"
+
+#: src/menu/options.c:1077
+msgid "Maximum zone"
+msgstr "최대 입력 구간"
+
+#: src/menu/options.c:1081
+msgid "Sensitivity"
+msgstr "감도"
+
+#: src/menu/options.c:1092
+msgid "Controls"
+msgstr "조작"
+
+#: src/menu/options.c:1130
+msgid "Toggle fullscreen"
+msgstr "전체 화면 전환"
+
+#: src/menu/options.c:1134
+msgid "Take a screenshot"
+msgstr "화면 캡처"
+
+#: src/menu/options.c:1144
+msgid "Toggle audio"
+msgstr "소리 켜기/끄기"
+
+#: src/menu/options.c:1150
+msgid "Stop the game immediately"
+msgstr "게임 즉시 중단"
+
+#: src/menu/options.c:1154
+msgid "Restart the game immediately"
+msgstr "게임 즉시 재시작"
+
+#: src/menu/options.c:1158
+msgid "Quick save"
+msgstr "빠른 저장"
+
+#: src/menu/options.c:1162
+msgid "Quick load"
+msgstr "빠른 불러오기"
+
+#: src/menu/options.c:1169
+msgid "Toggle God mode"
+msgstr "무적 모드 전환"
+
+#: src/menu/options.c:1173
+msgid "Skip stage"
+msgstr "스테이지 건너뛰기"
+
+#: src/menu/options.c:1177
+msgid "Power up"
+msgstr "파워 증가"
+
+#: src/menu/options.c:1181
+msgid "Power down"
+msgstr "파워 감소"
+
+#: src/menu/options.c:1185
+msgid "Toggle collision areas overlay"
+msgstr "충돌 영역 표시 전환"
+
+#: src/menu/options.c:1189
+msgid "Toggle time freeze"
+msgstr "시간 정지 전환"
+
+#: src/menu/options.c:1205
+msgid "Player name"
+msgstr "플레이어 이름"
+
+#: src/menu/options.c:1214
+msgid "Language"
+msgstr "언어"
+
+#: src/menu/options.c:1216
+msgid "System"
+msgstr "시스템 기본값"
+
+#: src/menu/options.c:1223
+msgid "Save replays"
+msgstr "리플레이 저장"
+
+#: src/menu/options.c:1225
+msgid "always"
+msgstr "항상"
+
+#: src/menu/options.c:1226
+msgid "never"
+msgstr "안 함"
+
+#: src/menu/options.c:1227
+msgid "ask"
+msgstr "물어보기"
+
+#: src/menu/options.c:1229
+msgid "Auto-restart in Spell Practice"
+msgstr "스펠 연습에서 자동 재시작"
+
+#: src/menu/options.c:1233
+msgid "Power in Spell and Stage Practice"
+msgstr "스펠 및 스테이지 연습의 파워"
+
+#: src/menu/options.c:1241
+msgid "Shoot by default"
+msgstr "기본으로 샷 발사"
+
+#: src/menu/options.c:1245
+msgid "Automatic Power Surge activation"
+msgstr "파워 서지 자동 발동"
+
+#: src/menu/options.c:1249
+msgid "Boss healthbar style"
+msgstr "보스 체력 표시 방식"
+
+#: src/menu/options.c:1251
+msgid "classic"
+msgstr "클래식"
+
+#: src/menu/options.c:1252
+msgid "modern"
+msgstr "모던"
+
+#: src/menu/options.c:1254
+msgid "Floating score text visibility"
+msgstr "획득 점수 팝업 표시"
+
+#: src/menu/options.c:1260
+msgid "SFX Volume"
+msgstr "효과음 음량"
+
+#: src/menu/options.c:1264
+msgid "BGM Volume"
+msgstr "배경음 음량"
+
+#: src/menu/options.c:1268
+msgid "Mute audio"
+msgstr "음소거"
+
+#: src/menu/options.c:1273
+msgid "Video options…"
+msgstr "화면 설정…"
+
+#: src/menu/options.c:1275
+msgid "Gamepad & Joystick options…"
+msgstr "게임패드 및 조이스틱 설정…"
+
+#: src/menu/options.c:1279
+msgid "Reload from last saved"
+msgstr "마지막 저장값 불러오기"
+
+#: src/menu/options.c:1282
+msgid "Reset to defaults"
+msgstr "기본값으로 초기화"
+
+#: src/menu/options.c:1415
+msgid "Press a key to assign, ESC to cancel"
+msgstr "지정할 키를 누르세요. 취소는 ESC"
+
+#: src/menu/options.c:1455
+msgid "All devices"
+msgstr "모든 장치"
+
+#: src/menu/options.c:1461
+msgid "No devices available"
+msgstr "사용 가능한 장치 없음"
+
+#: src/menu/options.c:1503
+msgid "Move an axis to assign, Back to cancel"
+msgstr "지정할 스틱 축을 움직이세요. 취소는 Back"
+
+#: src/menu/options.c:1504
+msgid "Press a button to assign, Back to cancel"
+msgstr "지정할 버튼을 누르세요. 취소는 Back"
+
+#: src/menu/options.c:1520
+msgid "Unbound"
+msgstr "미지정"
+
+#: src/menu/replayview.c:89
+msgid "Failed to load replay events"
+msgstr "리플레이 이벤트를 불러오지 못했습니다"
+
+#: src/menu/replayview.c:98
+#, c-format
+msgid "Can't replay this stage: unknown stage ID %X"
+msgstr "이 스테이지를 재생할 수 없습니다. 알 수 없는 스테이지 ID %X"
+
+#: src/menu/replayview.c:107
+#, c-format
+msgid "Can't replay this stage: unknown player character/mode %X/%X"
+msgstr "이 스테이지를 재생할 수 없습니다. 알 수 없는 캐릭터 및 모드 %X/%X"
+
+#: src/menu/replayview.c:148
+#, c-format
+msgid "Unknown stage %X"
+msgstr "알 수 없는 스테이지 %X"
+
+#: src/menu/replayview.c:494
+msgid "No replays available. Play the game and record some!"
+msgstr "저장된 리플레이가 없습니다. 게임을 플레이하고 기록해 보세요!"
+
+#: src/menu/replayview.c:496
+msgid "There was a problem getting the replay list :("
+msgstr "리플레이 목록을 가져오는 중 문제가 생겼어요 :("
+
+#: src/menu/savereplay.c:73
+msgid "Save Replay?"
+msgstr "리플레이를 저장할까요?"
+
+#: src/menu/spellpractice.c:66
+#, c-format
+msgid "№ %d"
+msgstr "%d번"
+
+#: src/menu/spellpractice.c:135
+msgid "Spell Information"
+msgstr "스펠 정보"
+
+#: src/menu/spellpractice.c:143
+msgid "Type"
+msgstr "유형"
+
+#: src/menu/spellpractice.c:144
+msgid "Health"
+msgstr "체력"
+
+#: src/menu/spellpractice.c:145
+msgid "Duration"
+msgstr "지속 시간"
+
+#: src/menu/spellpractice.c:146
+msgid "Bonus Rank"
+msgstr "보너스 등급"
+
+#: src/menu/spellpractice.c:157
+#, c-format
+msgid "%g s"
+msgstr "%g초"
+
+#: src/menu/spellpractice.c:189
+msgid "Clears/Attempts"
+msgstr "성공/시도"
+
+#: src/menu/stagepractice.c:85
+msgid "??????"
+msgstr "??????"
+
+#: src/player.c:116
+msgid "Full Power!"
+msgstr "풀 파워!"
+
+#: src/player.c:748
+msgid "Power Surge!"
+msgstr "파워 서지!"
+
+#: src/player.c:989
+msgid "Surge Break!"
+msgstr "서지 중단!"
+
+#: src/player.c:1782
+msgid " PIV"
+msgstr " PIV"
+
+#: src/plrmodes/marisa_a.c:761
+msgid "Illusion Laser"
+msgstr "일루전 레이저"
+
+#: src/plrmodes/marisa_a.c:762
+msgid ""
+"Magic missiles and lasers — simple and to the point. They’ve never let you "
+"down before, so why stop now?"
+msgstr "마법 미사일과 레이저. 단순하고 확실하죠. 지금까지 배신한 적도 없는데 굳이 바꿀 필요가 있을까요?"
+
+#: src/plrmodes/marisa_a.c:763
+msgid "Pure Love “Galactic Spark”"
+msgstr "순애「갤럭틱 스파크」"
+
+#: src/plrmodes/marisa_b.c:551
+msgid "Stellar Vortex"
+msgstr "별의 소용돌이"
+
+#: src/plrmodes/marisa_b.c:552
+msgid ""
+"As many bullets as there are stars in the sky. Some of them are bound to "
+"hit. That's called “homing”, right?"
+msgstr "하늘의 별만큼 많은 탄환이라면 몇 발은 맞겠죠. 그걸 ‘유도’라고 부르는 거 맞죠?"
+
+#: src/plrmodes/marisa_b.c:553
+msgid "Magic Sign “Stellar Vortex”"
+msgstr "마부「별의 소용돌이」"
+
+#: src/plrmodes/reimu_a.c:894
+msgid "Yōkai Buster"
+msgstr "요괴 버스터"
+
+#: src/plrmodes/reimu_a.c:895
+msgid ""
+"The tried-and-true: homing amulets and sharp needles. You don’t have the "
+"luxury of time to think about aiming."
+msgstr "믿고 쓰는 조합, 유도 부적과 뾰족한 침. 조준을 궁리할 여유는 없어요."
+
+#: src/plrmodes/reimu_a.c:896
+msgid "Spirit Sign “Fantasy Seal —Burst—”"
+msgstr "영부「몽상봉인 -산-」"
+
+#: src/plrmodes/reimu_b.c:711
+msgid "Dream Shaper"
+msgstr "꿈의 조율사"
+
+#: src/plrmodes/reimu_b.c:712
+msgid ""
+"Turn your understanding of reality upside-down, and tie the boundaries of "
+"spacetime into knots as easily as the ribbons in your hair."
+msgstr "현실에 대한 상식을 뒤집고, 머리 리본을 묶듯 쉽게 시공간의 경계를 매듭지으세요."
+
+#: src/plrmodes/reimu_b.c:713
+msgid "Dream Sign “Ethereal Boundary Rupture”"
+msgstr "몽부「아득한 경계의 파열」"
+
+#: src/plrmodes/youmu_a.c:700
+msgid "Soul Reflection"
+msgstr "영혼의 반영"
+
+#: src/plrmodes/youmu_a.c:701
+msgid ""
+"Human and phantom act together towards a singular purpose. Your inner "
+"duality shall lend you a hand… or a tail."
+msgstr "인간과 유령이 하나의 목표를 위해 함께 움직입니다. 내면의 또 다른 자신이 손을 보태 줄 거예요. 손 대신 꼬리를 내밀지도 모르지만요."
+
+#: src/plrmodes/youmu_a.c:702
+msgid "Soul Sign “Reality-Piercing Apparition”"
+msgstr "혼부「현실을 꿰뚫는 망령」"
+
+#: src/plrmodes/youmu_b.c:624
+msgid "Haunting Revelation"
+msgstr "망령의 계시"
+
+#: src/plrmodes/youmu_b.c:625
+msgid ""
+"Ghosts are real, but they’re nothing to be afraid of. Unless, of course, you "
+"happen to stand in the way of a determined sword-wielding lady…"
+msgstr "유령은 실재하지만 두려워할 건 없습니다. 단, 결의를 다진 검사의 앞을 가로막는다면 이야기가 다르겠지만요."
+
+#: src/plrmodes/youmu_b.c:626
+msgid "Aegis Sword “Saigyō Omnidirectional Slash”"
+msgstr "호검「사이교 전방위 베기」"
+
+#: src/renderer/common/backend.c:121
+msgid "Automatic"
+msgstr "자동"
+
+#: src/renderer/common/backend.c:146
+msgid "Cancel"
+msgstr "취소"
+
+#: src/renderer/common/backend.c:147
+msgid "Run"
+msgstr "실행"
+
+#: src/renderer/common/backend.c:150
+msgid ""
+"Select the rendering API.\n"
+"\n"
+"Change this if the game crashes or displays incorrectly.\n"
+msgstr ""
+"렌더링 API를 선택하세요.\n"
+"\n"
+"게임이 멈추거나 화면이 깨지면 이 설정을 바꿔 보세요.\n"
+
+#: src/stage.c:634
+#, c-format
+msgid "BGM: %s"
+msgstr "배경음: %s"
+
+#: src/stagedraw.c:1364
+msgid "Hi-Score:"
+msgstr "최고 점수:"
+
+#: src/stagedraw.c:1365
+msgid "Score:"
+msgstr "점수:"
+
+#: src/stagedraw.c:1366
+msgid "Lives:"
+msgstr "잔기:"
+
+#: src/stagedraw.c:1367
+msgid "Spell Cards:"
+msgstr "스펠 카드:"
+
+#: src/stagedraw.c:1374
+msgid "Power:"
+msgstr "파워:"
+
+#: src/stagedraw.c:1376
+msgid "Value:"
+msgstr "점수 아이템:"
+
+#: src/stagedraw.c:1378
+msgid "Volts:"
+msgstr "전압:"
+
+#: src/stagedraw.c:1380
+msgid "Graze:"
+msgstr "그레이즈:"
+
+#: src/stagedraw.c:1398 src/stagedraw.c:1399
+msgid "N/A"
+msgstr "해당 없음"
+
+#: src/stagedraw.c:1410
+msgid "Next:"
+msgstr "다음:"
+
+#: src/stagedraw.c:1436
+msgid "Fragments:"
+msgstr "조각:"
+
+#: src/stagedraw.c:1553
+msgid "God Mode is enabled!"
+msgstr "무적 모드가 켜져 있습니다!"
+
+#: src/stagedraw.c:1909 src/stagedraw.c:1916 src/stagedraw.c:1923
+msgid ""
+"Voltage        \n"
+"    Overdrive!"
+msgstr ""
+"전압        \n"
+"    오버드라이브!"
+
+#: src/stagedraw.c:1990
+msgid "Demo"
+msgstr "데모"
+
+#: src/stagedraw.c:2005
+msgid "All Clear!"
+msgstr "올 클리어!"
+
+#: src/stagedraw.c:2005
+msgid "Stage Clear!"
+msgstr "스테이지 클리어!"
+
+#: src/stagedraw.c:2009
+msgid "Stage Clear bonus"
+msgstr "스테이지 클리어 보너스"
+
+#: src/stagedraw.c:2010
+msgid "Life bonus"
+msgstr "잔기 보너스"
+
+#: src/stagedraw.c:2011
+msgid "Voltage bonus"
+msgstr "전압 보너스"
+
+#: src/stagedraw.c:2012
+msgid "Graze bonus"
+msgstr "그레이즈 보너스"
+
+#: src/stagedraw.c:2016
+msgid "All Clear bonus"
+msgstr "올 클리어 보너스"
+
+#: src/stagedraw.c:2021
+#, c-format
+msgid "Difficulty bonus (+%i%%)"
+msgstr "난이도 보너스 (+%i%%)"
+
+#: src/stagedraw.c:2032
+msgid "Press Fire to continue"
+msgstr "샷을 눌러 계속"
+
+#: src/stageinfo.c:119
+msgid "Misty Lake Encounter"
+msgstr "안개의 호수에서 만나다"
+
+#: src/stageinfo.c:120
+msgid "Riverside Hina-Nagashi"
+msgstr "강가의 히나나가시"
+
+#: src/stageinfo.c:121
+msgid "Crawly Mountain Ascent"
+msgstr "벌레들이 들끓는 산길"
+
+#: src/stageinfo.c:122
+msgid "Forgotten Mansion"
+msgstr "잊힌 저택"
+
+#: src/stageinfo.c:123
+msgid "Climbing the Tower of Babel"
+msgstr "바벨탑을 오르다"
+
+#: src/stageinfo.c:124
+msgid "Roof of the World"
+msgstr "세계의 지붕"
+
+#: src/stageinfo.c:125
+msgid "Extra Stage"
+msgstr "엑스트라 스테이지"
+
+#: src/stageinfo.c:125
+msgid "Descent into Madness"
+msgstr "광기로의 추락"
+
+#: src/stageinfo.c:128 src/stageinfo.c:129 src/stageinfo.c:130
+msgid "DPS Test"
+msgstr "DPS 측정"
+
+#: src/stageinfo.c:128
+msgid "Single target"
+msgstr "단일 표적"
+
+#: src/stageinfo.c:129
+msgid "Multiple targets"
+msgstr "다중 표적"
+
+#: src/stageinfo.c:130
+msgid "Boss"
+msgstr "보스"
+
+#: src/stageinfo.c:248
+#, c-format
+msgid "Spell %d"
+msgstr "스펠 %d"
+
+#: src/stageinfo.c:251
+#, c-format
+msgid "Stage %d"
+msgstr "스테이지 %d"
+
+#: src/stages/stage1/spells/snow_halation.c:184
+msgid "What are you doing??"
+msgstr "뭐 하는 거야??"
+
+#: src/stages/stage1/spells/snow_halation.c:185
+msgid "Dodge it properly!"
+msgstr "제대로 피해 봐!"
+
+#: src/stages/stage1/spells/snow_halation.c:186
+msgid "I bet you can’t do it! Idiot!"
+msgstr "넌 절대 못 하지! 바보!"
+
+#: src/stages/stage1/spells/snow_halation.c:187
+msgid "I spent so much time on this attack!"
+msgstr "내가 이 공격 만드는 데 얼마나 오래 걸렸는데!"
+
+#: src/stages/stage1/spells/snow_halation.c:188
+msgid "Maybe it is too smart for secondaries!"
+msgstr "게임도 안 해 본 팬이 풀기엔 너무 머리 쓰는 기술인가 봐!"
+
+#: src/stages/stage1/spells/snow_halation.c:189
+msgid "I think you don’t even understand the timer!"
+msgstr "넌 타이머가 뭔지도 모르는 것 같아!"
+
+#: src/stages/stage1/spells/snow_halation.c:190
+msgid "You- You Idiootttt!"
+msgstr "너, 너 이 바보오오!"
+
+#: src/stages/stage1/stage1.c:30
+msgid "Freeze Sign “Perfect Freeze”"
+msgstr "동부「퍼펙트 프리즈」"
+
+#: src/stages/stage1/stage1.c:38
+msgid "Freeze Sign “Crystal Rain”"
+msgstr "동부「크리스탈 레인」"
+
+#: src/stages/stage1/stage1.c:43
+msgid "Winter Sign “Snow Halation”"
+msgstr "동부「스노 핼레이션」"
+
+#: src/stages/stage1/stage1.c:48
+msgid "Doom Sign “Icicle Cascade”"
+msgstr "액부「고드름 폭포」"
+
+#: src/stages/stage1/stage1.c:55
+msgid "Frost Sign “Crystal Blizzard”"
+msgstr "빙부「크리스탈 블리자드」"
+
+#: src/stages/stage2/stage2.c:25
+msgid "Shard “Amulet of Harm”"
+msgstr "파편「재앙의 부적」"
+
+#: src/stages/stage2/stage2.c:30
+msgid "Lottery Sign “Bad Pick”"
+msgstr "제비부「꽝」"
+
+#: src/stages/stage2/stage2.c:35
+msgid "Lottery Sign “Wheel of Fortune”"
+msgstr "제비부「운명의 수레바퀴」"
+
+#: src/stages/stage2/stage2.c:42
+msgid "Lottery Sign “Monty Hall Danmaku”"
+msgstr "제비부「몬티 홀 탄막」"
+
+#: src/stages/stage2/wriggle.c:15
+msgid "Wriggle"
+msgstr "리글"
+
+#: src/stages/stage3/stage3.c:32
+msgid "Disruption “Logic Bomb”"
+msgstr "교란「논리 폭탄」"
+
+#: src/stages/stage3/stage3.c:40
+msgid "Firefly Sign “Moonlight Rocket”"
+msgstr "형부「달빛 로켓」"
+
+#: src/stages/stage3/stage3.c:45
+msgid "Attractor “Moths to a Flame”"
+msgstr "유인「불나방」"
+
+#: src/stages/stage3/stage3.c:50
+msgid "Bug Sign “Firefly Storm”"
+msgstr "충부「반딧불이 폭풍」"
+
+#: src/stages/stage3/stage3.c:57
+msgid "Lamp Sign “Light Singularity”"
+msgstr "등부「빛의 특이점」"
+
+#: src/stages/stage3/wriggle.c:31
+msgid "Wriggle EX"
+msgstr "리글 EX"
+
+#: src/stages/stage4/stage4.c:30
+msgid "Bloodless “Gate of Walachia”"
+msgstr "무혈「왈라키아의 문」"
+
+#: src/stages/stage4/stage4.c:35
+msgid "Bloodless “Dry Fountain”"
+msgstr "무혈「메마른 분수」"
+
+#: src/stages/stage4/stage4.c:40
+msgid "Bloodless “Red Spike”"
+msgstr "무혈「붉은 말뚝」"
+
+#: src/stages/stage4/stage4.c:48
+msgid "Limit “Animate Wall”"
+msgstr "한계「살아 움직이는 벽」"
+
+#: src/stages/stage4/stage4.c:53
+msgid "Summoning “Demon Wall”"
+msgstr "소환「악마의 벽」"
+
+#: src/stages/stage4/stage4.c:58
+msgid "Power Sign “Blow the Walls”"
+msgstr "역부「벽을 날려라」"
+
+#: src/stages/stage4/stage4.c:63
+msgid "Predation “Vampiric Vapor”"
+msgstr "포식「흡혈의 안개」"
+
+#: src/stages/stage4/stage4.c:70
+msgid "Blood Magic “Vlad’s Army”"
+msgstr "혈마술「블라드의 군대」"
+
+#: src/stages/stage5/stage5.c:25
+msgid "High Voltage “Static Bomb”"
+msgstr "고압「정전기 폭탄」"
+
+#: src/stages/stage5/stage5.c:33
+msgid "High Voltage “Atmospheric Discharge”"
+msgstr "고압「대기 방전」"
+
+#: src/stages/stage5/stage5.c:38
+msgid "Charge Sign “Artificial Lightning”"
+msgstr "전하부「인공 번개」"
+
+#: src/stages/stage5/stage5.c:43
+msgid "Thunderstorm “Double-Striking Lightning”"
+msgstr "뇌우「두 번 치는 번개」"
+
+#: src/stages/stage5/stage5.c:48
+msgid "Current Sign “Induction Field”"
+msgstr "전류부「유도장」"
+
+#: src/stages/stage5/stage5.c:53
+msgid "Current Sign “Inductive Resonance”"
+msgstr "전류부「유도 공진」"
+
+#: src/stages/stage5/stage5.c:58
+msgid "Spark Sign “Natural Cathode”"
+msgstr "섬부「자연 음극」"
+
+#: src/stages/stage5/stage5.c:65
+msgid "Circuit Sign “Overload”"
+msgstr "회로부「과부하」"
+
+#: src/stages/stage5/timeline.c:34
+msgid "Bombs?"
+msgstr "봄?"
+
+#: src/stages/stage6/nonspells/boss_nonspell_3.c:64
+msgid "Paradigm Shift!"
+msgstr "패러다임 전환!"
+
+#: src/stages/stage6/spells/toe.c:660
+msgid "Symmetry broken!"
+msgstr "대칭성이 깨졌다!"
+
+#: src/stages/stage6/spells/toe.c:773
+msgid "Coupling the Higgs!"
+msgstr "힉스 결합!"
+
+#: src/stages/stage6/spells/toe.c:779
+msgid "Perturbation theory"
+msgstr "섭동 이론이"
+
+#: src/stages/stage6/spells/toe.c:780
+msgid "breaking down!"
+msgstr "무너진다!"
+
+#: src/stages/stage6/stage6.c:29
+msgid "Newton Sign “Occam’s Razor”"
+msgstr "뉴턴부「오컴의 면도날」"
+
+#: src/stages/stage6/stage6.c:34
+msgid "Kepler Sign “Orbital Clockwork”"
+msgstr "케플러부「궤도의 시계장치」"
+
+#: src/stages/stage6/stage6.c:39
+msgid "Maxwell Sign “Wave Theory”"
+msgstr "맥스웰부「파동설」"
+
+#: src/stages/stage6/stage6.c:47
+msgid "Eigenstate “Many-World Interpretation”"
+msgstr "고유상태「다세계 해석」"
+
+#: src/stages/stage6/stage6.c:52
+msgid "de Broglie Sign “Wave-Particle Duality”"
+msgstr "드브로이부「파동과 입자의 이중성」"
+
+#: src/stages/stage6/stage6.c:57
+msgid "Ricci Sign “Spacetime Curvature”"
+msgstr "리치부「시공간 곡률」"
+
+#: src/stages/stage6/stage6.c:62
+msgid "LHC “Higgs Boson Uncovered”"
+msgstr "LHC「힉스 보손의 발견」"
+
+#: src/stages/stage6/stage6.c:70
+msgid "Forgotten Universe “Curvature Domination”"
+msgstr "망각우주「곡률 지배」"
+
+#: src/stages/stage6/stage6.c:78
+msgid "Tower of Truth “Theory of Everything”"
+msgstr "진리의 탑「만물의 이론」"
+
+#: src/video.h:17 po/extra_strings.c:4 po/extra_strings.c:8
+#: po/extra_strings.c:12 po/extra_strings.c:16 po/extra_strings.c:20
+#: po/extra_strings.c:24 po/extra_strings.c:28 po/extra_strings.c:32
+#: po/extra_strings.c:36 po/extra_strings.c:40 po/extra_strings.c:44
+#: po/extra_strings.c:48 po/extra_strings.c:52 po/extra_strings.c:56
+#: po/extra_strings.c:60 po/extra_strings.c:64 po/extra_strings.c:68
+#: po/extra_strings.c:72 po/extra_strings.c:76 po/extra_strings.c:80
+#: po/extra_strings.c:84
+msgid "Taisei Project"
+msgstr "타이세이 프로젝트"
+
+#: po/extra_strings.c:2
+msgid "Divine Correction for Outliers"
+msgstr "별종에게 내리는 신의 교정"
+
+#: po/extra_strings.c:3 po/extra_strings.c:7 po/extra_strings.c:11
+#: po/extra_strings.c:23 po/extra_strings.c:27 po/extra_strings.c:31
+#: po/extra_strings.c:35 po/extra_strings.c:39 po/extra_strings.c:43
+#: po/extra_strings.c:47 po/extra_strings.c:51 po/extra_strings.c:55
+#: po/extra_strings.c:59 po/extra_strings.c:63 po/extra_strings.c:67
+#: po/extra_strings.c:71 po/extra_strings.c:75 po/extra_strings.c:79
+#: po/extra_strings.c:83
+msgid "Tuck V"
+msgstr "Tuck V"
+
+#: po/extra_strings.c:5
+msgid ""
+"The decision to arrange a character’s existing theme or to come up with "
+"something entirely new is difficult and likely one ZUN himself struggles "
+"with.\n"
+"\n"
+"I know my strengths lie in the latter, which ultimately resulted in the "
+"stormy composition usually heard at the top of the tower, but Iku has such "
+"an interesting original theme I had to at least accept the challenge.\n"
+"\n"
+"Ultimately, I can’t decide if I did the original justice with this one or "
+"not, but I know it holds a special place in my heart."
+msgstr ""
+"캐릭터의 기존 테마를 편곡할지 완전히 새로운 곡을 쓸지 결정하기란 어렵습니다. 아마 ZUN 씨도 같은 고민을 할 거예요.\n"
+"\n"
+"제 장기는 새 곡 쓰기라 탑 꼭대기에서는 대개 폭풍 같은 곡이 흘러나옵니다. 하지만 이쿠의 원곡은 워낙 흥미로워서 한 번은 편곡에 도전해 보고 싶었어요.\n"
+"\n"
+"결국 원곡의 매력을 제대로 살렸는지는 모르겠지만, 제게는 유난히 마음이 가는 곡입니다."
+
+#: po/extra_strings.c:6
+msgid "Existential Field"
+msgstr "실존의 장"
+
+#: po/extra_strings.c:9
+msgid ""
+"The staff roll theme.\n"
+"\n"
+"A sense of inspiration and the future is maintained from Excitation Field.\n"
+"\n"
+"One that’s a lot gentler than a thunderstorm… perhaps a bit more like a "
+"rainbow."
+msgstr ""
+"제작진 소개 테마.\n"
+"\n"
+"‘여기장’의 영감과 미래를 향한 느낌을 이어 갑니다.\n"
+"\n"
+"뇌우보다는 훨씬 온화한 곡… 어쩌면 무지개를 닮았을지도 모르죠."
+
+#: po/extra_strings.c:10
+msgid "Dream Cycle"
+msgstr "꿈의 순환"
+
+#: po/extra_strings.c:13
+msgid ""
+"The ending’s theme.\n"
+"\n"
+"In summation, class, what have we learned today?\n"
+"\n"
+"Knowledge is the forbidden fruit; from it stem the powers of light and "
+"darkness. But it’s about time the protagonists have had a snack."
+msgstr ""
+"엔딩 테마.\n"
+"\n"
+"자, 여러분. 오늘 무엇을 배웠는지 정리해 볼까요?\n"
+"\n"
+"지식은 금단의 열매이며, 여기서 빛과 어둠의 힘이 생겨납니다. 하지만 이제는 주인공들도 간식이나 좀 먹을 때예요."
+
+#: po/extra_strings.c:14
+msgid "Delta Conclusion"
+msgstr "델타 결론"
+
+#: po/extra_strings.c:15
+msgid "RickyRister"
+msgstr "RickyRister"
+
+#: po/extra_strings.c:17
+msgid ""
+"Gahhhhhh why am *I* the one who has to name this, Akari?!\n"
+"Every song I’ve ever made was named by the recipient.\n"
+"You’re putting too much pressure on meeeeeee.\n"
+"\n"
+"*Ahem* So yeah, it’s a player’s score theme.\n"
+"It incorporates bits from the final boss theme and Kanako’s theme, just like "
+"any other PS theme.\n"
+"What else were you expecting?"
+msgstr ""
+"으아아아, 아카리, 왜 *내가* 제목을 붙여야 해?!\n"
+"내가 쓴 곡은 여태 전부 받은 사람이 제목을 붙였다고.\n"
+"부담이 너무 심하잖아아아.\n"
+"\n"
+"*흠흠* 아무튼 플레이어 스코어 테마야.\n"
+"다른 스코어 테마들처럼 최종 보스와 카나코의 테마를 조금씩 섞었어.\n"
+"달리 뭘 기대했어?"
+
+#: po/extra_strings.c:18
+msgid "Unsettling Knowledge"
+msgstr "불길한 지식"
+
+#: po/extra_strings.c:19
+msgid "jneen-collective"
+msgstr "jneen-collective"
+
+#: po/extra_strings.c:21
+msgid ""
+"The intro cutscene theme.\n"
+"\n"
+"Crackles and flashes of otherworldly knowlege. Maybe a bit sinister, unclear "
+"whether to be trusted."
+msgstr ""
+"서장 컷신의 테마.\n"
+"\n"
+"다른 세계에서 온 지식이 지직거리며 번뜩입니다. 조금 섬뜩하기도 하고, 과연 믿어도 될지 모르겠네요."
+
+#: po/extra_strings.c:22
+msgid "Delta Concision"
+msgstr "델타 간결"
+
+#: po/extra_strings.c:25
+msgid ""
+"An introduction to the occident.\n"
+"\n"
+"Many paths branch from one. Echoes from across the sea yield a new adventure."
+msgstr ""
+"서양으로 향하는 서곡.\n"
+"\n"
+"하나의 길에서 여러 갈래가 뻗습니다. 바다 건너 메아리가 새 모험을 이끌어 냅니다."
+
+#: po/extra_strings.c:26
+msgid "Logic Bombardier"
+msgstr "논리 폭격수"
+
+#: po/extra_strings.c:29
+msgid ""
+"A secret theme for a most beloved character…\n"
+"\n"
+"I wanted to play with the concept of Scuttle’s motif as heard in the tunnel "
+"of light and try to apply it to a full-length song.\n"
+"\n"
+"The results were interesting! Her theme is as much an experiment as her "
+"existence.\n"
+"\n"
+"Supposing she were to appear as a boss, I think it might sound different "
+"given a different role in the incident."
+msgstr ""
+"사랑받는 어느 캐릭터의 숨겨진 테마…\n"
+"\n"
+"빛의 터널에서 들리는 스커틀의 모티프를 가지고 놀면서 완전한 한 곡으로 펼쳐 보고 싶었어요.\n"
+"\n"
+"결과가 재미있었습니다! 스커틀의 존재 자체만큼이나 실험적인 테마예요.\n"
+"\n"
+"보스로 등장한다면 이변에서 다른 역할을 맡는 만큼 곡도 다르게 들릴 것 같아요."
+
+#: po/extra_strings.c:30
+msgid "The Fog Invites Unseen Mischief"
+msgstr "안개가 부르는 보이지 않는 장난"
+
+#: po/extra_strings.c:33
+msgid ""
+"The first stage’s theme.\n"
+"\n"
+"A relaxing mist illustrated with subdued instruments. Familiar shadows stir "
+"trouble just out of view. Ripples of times past dance across Misty Lake."
+msgstr ""
+"첫 스테이지 테마.\n"
+"\n"
+"차분한 악기로 그린 편안한 안개. 친숙한 그림자들이 시야 밖에서 장난을 꾸밉니다. 지나간 시간의 물결이 안개의 호수에 춤춥니다."
+
+#: po/extra_strings.c:34
+msgid "An Impish Reflection on the Water"
+msgstr "물에 비친 장난꾸러기"
+
+#: po/extra_strings.c:37
+msgid ""
+"Cirno’s theme.\n"
+"\n"
+"She’s feeling just as brave this time around, and acting a fair bit "
+"stronger.\n"
+"\n"
+"However, she’s really just a minor annoyance, cold and brittle. The "
+"protagonists brush off her pranks and move on."
+msgstr ""
+"치르노의 테마.\n"
+"\n"
+"이번에도 용기는 여전하고, 제법 더 강해진 모습입니다.\n"
+"\n"
+"그래도 결국 차갑고 부서지기 쉬운 작은 골칫거리죠. 주인공들은 장난을 가볍게 떨쳐 내고 계속 나아갑니다."
+
+#: po/extra_strings.c:38
+msgid "Treasure the Wager, Treasure the Odds"
+msgstr "내기도 소중히, 승산도 소중히"
+
+#: po/extra_strings.c:41
+msgid ""
+"The second stage’s theme.\n"
+"\n"
+"For such a calm and serene path, there sure are a lot of troublemakers — a "
+"deceptively fast-paced theme, to be sure. One excitable example makes a "
+"brief appearance. The rhythm of this theme is meant to make you feel lucky."
+msgstr ""
+"두 번째 스테이지 테마.\n"
+"\n"
+"고요하고 평온한 길 치고는 말썽꾼이 참 많습니다. 생각보다 빠른 곡이죠. 한껏 들뜬 녀석 하나가 잠깐 모습을 보입니다. 운이 좋을 것 같은 느낌을 리듬에 담았어요."
+
+#: po/extra_strings.c:42
+msgid "The Cheerful Presence of a Dark God"
+msgstr "어둠의 신이 주는 유쾌함"
+
+#: po/extra_strings.c:45
+msgid ""
+"Hina Kagiyama’s theme.\n"
+"\n"
+"This time, it’s all up to chance.\n"
+"\n"
+"It’s a little merciful sometimes, but you still have to do your best, no "
+"matter what. Gambling might be a poor stress-reliever…"
+msgstr ""
+"카기야마 히나의 테마.\n"
+"\n"
+"이번에는 모든 게 운에 달렸습니다.\n"
+"\n"
+"가끔은 조금 자비롭지만, 그래도 무슨 일이 있든 최선을 다해야죠. 스트레스를 풀겠다고 도박하는 건 별로 좋은 생각이 아닐지도요…"
+
+#: po/extra_strings.c:46
+msgid "Fizeau’s Finding ~ Lightray Vector"
+msgstr "피조의 발견 ~ 광선 벡터"
+
+#: po/extra_strings.c:49
+msgid ""
+"The third stage’s theme.\n"
+"\n"
+"It’s usually tricky to see in the dark. It pulls you in, engulfs you, like a "
+"sense-smothering flame. But this time, it might be best to protect your "
+"eyes. A fluttering little bug feels most at home in the dead of night, and "
+"most alive in a sea of light."
+msgstr ""
+"세 번째 스테이지 테마.\n"
+"\n"
+"어둠 속에서 무언가를 보기란 여간 어렵지 않죠. 감각을 뒤덮는 불꽃처럼 어둠이 당신을 끌어당기고 집어삼킵니다. 하지만 이번에는 눈을 가리는 편이 나을지도 모릅니다. 팔랑이는 작은 벌레는 한밤중에 가장 편안하고, 빛의 바다에서 가장 생생히 살아 있음을 느낍니다."
+
+#: po/extra_strings.c:50
+msgid "Lightningbug ~ Lightning Heart"
+msgstr "번개벌레 ~ 번개의 심장"
+
+#: po/extra_strings.c:53
+msgid ""
+"Wriggle Nightbug’s theme.\n"
+"\n"
+"A very motivated bug. She’s at the top of the world! — No, someone else is, "
+"she’s in the middle of a tunnel. Regardless, she knows she can do anything "
+"if she puts her mind to it, right?\n"
+"\n"
+"Sounds a little “beach”-like in the introduction…"
+msgstr ""
+"리글 나이트버그의 테마.\n"
+"\n"
+"의욕 넘치는 벌레입니다. 세상 꼭대기에 올랐어요! — 아니, 꼭대기는 다른 사람 차지고, 리글은 터널 한가운데에 있죠. 아무튼 마음만 먹으면 뭐든 할 수 있다는 걸 스스로 알고 있지 않을까요?\n"
+"\n"
+"도입부는 어쩐지 ‘해변’ 느낌이 나요…"
+
+#: po/extra_strings.c:54
+msgid "Evidence of Ki Domestication"
+msgstr "기를 길들인 흔적"
+
+#: po/extra_strings.c:57
+msgid ""
+"The fourth stage’s theme.\n"
+"\n"
+"Another trip back into the orient… like a pendulum swinging back and forth.\n"
+"\n"
+"This theme draws inspiration from a particularly elusive musician living on "
+"the other side of the sea known for the Chinese influences in his music.\n"
+"\n"
+"Smells like rust."
+msgstr ""
+"네 번째 스테이지 테마.\n"
+"\n"
+"진자가 왔다 갔다 하듯 다시 동양으로 향합니다…\n"
+"\n"
+"이 곡은 바다 건너에 사는, 중국풍을 담은 음악으로 알려진 종잡기 어려운 음악가에게서 영감을 얻었습니다.\n"
+"\n"
+"녹 냄새가 나는군요."
+
+#: po/extra_strings.c:58
+msgid "Marginal Red ~ The Red Word"
+msgstr "경계의 붉음 ~ 붉은 말"
+
+#: po/extra_strings.c:61
+msgid ""
+"Kurumi’s theme.\n"
+"\n"
+"Old faces and new dreams. She’s taken a new residence, something a little "
+"more comfortable than a Lake of Blood, but this confrontation is anything "
+"but. A mix of fears make the walls feel like they’re closing in."
+msgstr ""
+"쿠루미의 테마.\n"
+"\n"
+"낯익은 얼굴과 새로운 꿈. 피의 호수보다 조금 더 편안한 새 거처를 마련했지만, 이번 대면은 전혀 편하지 않습니다. 여러 두려움이 얽혀 벽이 사방에서 조여 오는 듯합니다."
+
+#: po/extra_strings.c:62
+msgid "Speak Not Falsely ~ Excitation Field"
+msgstr "거짓을 말하지 말라 ~ 여기장"
+
+#: po/extra_strings.c:65
+msgid ""
+"The fifth stage’s theme.\n"
+"\n"
+"And back again… how did that song go? “No reason to get excited…”\n"
+"\n"
+"But in honesty, this is a combination of Eastern and Western influences now. "
+"If it were like a pendulum up to this point, then this theme is like an "
+"oscillating electric current.\n"
+"\n"
+"Those who climb risk a long fall, so look to the top and don’t make a single "
+"dishonest step."
+msgstr ""
+"다섯 번째 스테이지 테마.\n"
+"\n"
+"그리고 다시 돌아왔습니다… 그 노래가 뭐였죠? “흥분할 이유 없어…”\n"
+"\n"
+"사실 이제는 동서양의 영향이 섞였습니다. 지금까지 진자 같았다면, 이번 곡은 진동하는 전류 같죠.\n"
+"\n"
+"오르는 자에겐 추락할 위험이 따르니, 정상만 보고 한 발짝도 그릇되게 떼지 마세요."
+
+#: po/extra_strings.c:66
+msgid "A Prayer Worth Three Hundred Coulombs"
+msgstr "삼백 쿨롱의 기도"
+
+#: po/extra_strings.c:69
+msgid ""
+"Iku Nagae’s theme.\n"
+"\n"
+"This song went through the wringer. Perhaps that’s appropriate for what the "
+"protagonists have to do. Imagine climbing a tower in the middle of a vicious "
+"thunderstorm and try not to feel exhausted.\n"
+"\n"
+"Iku provides the first tribulation."
+msgstr ""
+"나가에 이쿠의 테마.\n"
+"\n"
+"이 곡은 온갖 고생 끝에 나왔습니다. 주인공들이 겪을 일을 생각하면 딱 맞는 과정이었을지도 모르죠. 모진 뇌우 속에서 탑을 오른다고 상상하면서 지치지 않을 수 있겠어요?\n"
+"\n"
+"이쿠가 첫 시련을 내립니다."
+
+#: po/extra_strings.c:70
+msgid "Summit of Revelations"
+msgstr "계시의 정상"
+
+#: po/extra_strings.c:73
+msgid ""
+"The sixth stage’s theme.\n"
+"\n"
+"At the top of the tower, you can see the world, and at what risk?\n"
+"\n"
+"A grand architectural marvel may take thousands of years to complete… this "
+"song was no different! But the end result feels like a great discovery."
+msgstr ""
+"여섯 번째 스테이지 테마.\n"
+"\n"
+"탑 꼭대기에서는 세상이 내려다보입니다. 얼마나 큰 위험을 무릅썼을까요?\n"
+"\n"
+"경이로운 건축물을 완성하는 데 수천 년이 걸리기도 하죠… 이 곡도 마찬가지였습니다! 그래도 완성된 곡을 들으니 위대한 발견을 한 기분입니다."
+
+#: po/extra_strings.c:74
+msgid "Cosmological Battle ~ The Vacuum Catastrophe"
+msgstr "우주론적 전투 ~ 진공 파국"
+
+#: po/extra_strings.c:77
+msgid ""
+"Elly’s first theme.\n"
+"\n"
+"An old friend. I always found myself inspired by the idea of a completely "
+"inconsequential character from forgotten times climbing to great heights "
+"after fading into obscurity.\n"
+"\n"
+"She may have been a lowly gate guard the last time you saw her, but the "
+"apple’s fallen on her head. She’s a guard of a different kind of gate now."
+msgstr ""
+"엘리의 첫 번째 테마.\n"
+"\n"
+"오랜 친구죠. 잊힌 시대의 보잘것없는 캐릭터가 사람들의 기억에서 사라졌다가 높은 곳까지 오르는 이야기는 언제나 제게 영감을 줍니다.\n"
+"\n"
+"마지막으로 봤을 때는 그저 평범한 문지기였겠지만, 사과가 머리 위로 떨어졌습니다. 이제는 전혀 다른 종류의 문을 지키는 문지기죠."
+
+#: po/extra_strings.c:78
+msgid "Deified Emergent Property ~ Ambivalent Soul"
+msgstr "신격화된 창발적 성질 ~ 양가적 영혼"
+
+#: po/extra_strings.c:81
+msgid ""
+"Elly’s second theme.\n"
+"\n"
+"The most frightening and wondrous powers of the world remain just out of "
+"reach to our mortal minds. But a couple of truly brilliant people just may "
+"have found the bridge between our world and theirs…\n"
+"\n"
+"Elly is a new person now, so an arrange wouldn’t speak the truth."
+msgstr ""
+"엘리의 두 번째 테마.\n"
+"\n"
+"세상에서 가장 무섭고 경이로운 힘은 필멸자인 우리 정신의 손이 닿을 듯 말 듯한 곳에 있습니다. 하지만 정말로 눈부시게 영리한 두 사람은 우리 세계와 그 힘의 세계를 잇는 다리를 발견했을지도 모르죠…\n"
+"\n"
+"엘리는 이제 새로운 사람이 됐으니, 단순한 편곡으로는 진실을 담지 못합니다."
+
+#: po/extra_strings.c:82
+msgid "Immutable Truth"
+msgstr "불변의 진리"
+
+#: po/extra_strings.c:85
+msgid ""
+"Elly’s last spell.\n"
+"\n"
+"The most ambitious and impossibly necessary tasks must encapsulate "
+"absolutely everything. Many think of science as a body of knowledge, a "
+"sealed bubble, within which all “great discoveries” have already been "
+"achieved, but the contrary could not be more true. Science is an unending "
+"series of dark curtains to pull back, each new finding more magnificent and "
+"imperceptible than the last."
+msgstr ""
+"엘리의 마지막 스펠.\n"
+"\n"
+"가장 야심 차고 터무니없으리만큼 필요한 과업이라면 그야말로 모든 것을 담아야 합니다. 과학을 완성된 지식의 집합, 모든 ‘위대한 발견’이 이미 이뤄진 밀폐된 거품처럼 보는 이들이 많지만 실상은 정반대입니다. 과학이란 어둠의 장막을 끝없이 걷어 내는 일이고, 새로 나온 발견은 그전보다 더 놀랍고 감지하기도 어렵습니다."

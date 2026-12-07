@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: taisei\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-28 02:07+0200\n"
+"POT-Creation-Date: 2026-12-07 01:49+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,60 +17,60 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/boss.c:416
+#: src/boss.c:434
 msgid "~ Spell Card Attack! ~"
 msgstr ""
 
-#: src/boss.c:972
+#: src/boss.c:999
 msgid "Spell Card failed…"
 msgstr ""
 
-#: src/boss.c:972
+#: src/boss.c:999
 msgid "Spell Card captured!"
 msgstr ""
 
-#: src/boss.c:982
+#: src/boss.c:1009
 msgid "Clear bonus"
 msgstr ""
 
-#: src/boss.c:983
+#: src/boss.c:1010
 msgid "Time bonus"
 msgstr ""
 
-#: src/boss.c:984
+#: src/boss.c:1011
 msgid "Survival bonus"
 msgstr ""
 
-#: src/boss.c:985
+#: src/boss.c:1012
 msgid "Endurance bonus"
 msgstr ""
 
-#: src/boss.c:987
+#: src/boss.c:1014
 msgid "Diff. multiplier"
 msgstr ""
 
-#: src/boss.c:988 src/stagedraw.c:1959
+#: src/boss.c:1015 src/stagedraw.c:2028
 msgid "Total"
 msgstr ""
 
-#: src/boss.c:1000 src/difficulty.c:21
+#: src/boss.c:1027 src/difficulty.c:21
 msgid "Normal"
 msgstr ""
 
-#: src/boss.c:1001
+#: src/boss.c:1028
 msgid "Survival"
 msgstr ""
 
-#: src/boss.c:1002
+#: src/boss.c:1029
 msgid "Extra"
 msgstr ""
 
-#: src/boss.c:1003
+#: src/boss.c:1030
 msgid "Move"
 msgstr ""
 
-#: src/boss.c:1004 src/difficulty.c:41 src/gamepad.c:973 src/gamepad.c:984
-#: src/menu/options.c:1420
+#: src/boss.c:1031 src/difficulty.c:41 src/gamepad.c:965 src/gamepad.c:976
+#: src/menu/options.c:1424
 msgid "Unknown"
 msgstr ""
 
@@ -104,7 +104,7 @@ msgid ""
 "And don't forget to take it easy!"
 msgstr ""
 
-#: src/cutscenes/cutscene.c:375
+#: src/cutscenes/cutscene.c:376
 #, c-format
 msgid "“%s”"
 msgstr ""
@@ -1542,7 +1542,7 @@ msgstr ""
 
 #: src/cutscenes/youmu_bad_end.inc.h:25
 msgid ""
-"Thus, I must assumed I have caused their demise in some way, despite my best "
+"Thus, I must assume I have caused their demise in some way, despite my best "
 "intentions."
 msgstr ""
 
@@ -1554,7 +1554,7 @@ msgstr ""
 
 #: src/cutscenes/youmu_bad_end.inc.h:27
 msgid ""
-"Hmm… I don’t sense any lost souls here, and nobody liked that passed through "
+"Hmm… I don’t sense any lost souls here, and nobody like that passed through "
 "the Netherworld."
 msgstr ""
 
@@ -1944,7 +1944,7 @@ msgid "Thermodynamic Ice Fairy"
 msgstr ""
 
 #: src/dialog/dialog_macros.h:72 src/menu/charprofile.c:104
-#: src/stages/stage2/hina.c:41
+#: src/stages/stage2/hina.c:43
 msgid "Kagiyama Hina"
 msgstr ""
 
@@ -1965,7 +1965,7 @@ msgid "High-Society Phlebotomist"
 msgstr ""
 
 #: src/dialog/dialog_macros.h:75 src/menu/charprofile.c:148
-#: src/stages/stage5/iku.c:110
+#: src/stages/stage5/iku.c:112
 msgid "Nagae Iku"
 msgstr ""
 
@@ -4571,15 +4571,16 @@ msgid ""
 "enlightenment!"
 msgstr ""
 
-#: src/dialog/youmu.c:594
+#: src/dialog/youmu.c:595
+#, no-c-format
 msgid "Impressive! You’ve pushed me to 10% of my true power!"
 msgstr ""
 
-#: src/dialog/youmu.c:596
+#: src/dialog/youmu.c:597
 msgid "Your despicable pride will be your downfall!"
 msgstr ""
 
-#: src/dialog/youmu.c:598
+#: src/dialog/youmu.c:599
 msgid "Behold, your judgement before the true nature of reality!"
 msgstr ""
 
@@ -4595,153 +4596,155 @@ msgstr ""
 msgid "Lunatic"
 msgstr ""
 
-#: src/gamepad.c:116
+#: src/gamepad.c:108
 msgid "Unknown device"
 msgstr ""
 
-#: src/gamepad.c:905
+#: src/gamepad.c:897
 msgid "A"
 msgstr ""
 
-#: src/gamepad.c:906
+#: src/gamepad.c:898
 msgid "B"
 msgstr ""
 
-#: src/gamepad.c:907
+#: src/gamepad.c:899
 msgid "X"
 msgstr ""
 
-#: src/gamepad.c:908
+#: src/gamepad.c:900
 msgid "Y"
 msgstr ""
 
-#: src/gamepad.c:909 src/menu/cutsceneview.c:54 src/menu/media.c:60
-#: src/menu/options.c:874 src/menu/options.c:938 src/menu/options.c:1082
-#: src/menu/options.c:1191 src/menu/options.c:1282 src/menu/replayview.c:488
+#: src/gamepad.c:901 src/menu/cutsceneview.c:54 src/menu/media.c:60
+#: src/menu/musicroom.c:304 src/menu/options.c:876 src/menu/options.c:940
+#: src/menu/options.c:1086 src/menu/options.c:1195 src/menu/options.c:1286
+#: src/menu/replayview.c:499 src/menu/spellpractice.c:278
+#: src/menu/stageselect.c:61
 msgid "Back"
 msgstr ""
 
-#: src/gamepad.c:910
+#: src/gamepad.c:902
 msgid "Guide"
 msgstr ""
 
-#: src/gamepad.c:911
+#: src/gamepad.c:903
 msgid "Start"
 msgstr ""
 
-#: src/gamepad.c:912
+#: src/gamepad.c:904
 msgid "Left Stick"
 msgstr ""
 
-#: src/gamepad.c:913
+#: src/gamepad.c:905
 msgid "Right Stick"
 msgstr ""
 
-#: src/gamepad.c:914
+#: src/gamepad.c:906
 msgid "Left Bumper"
 msgstr ""
 
-#: src/gamepad.c:915
+#: src/gamepad.c:907
 msgid "Right Bumper"
 msgstr ""
 
-#: src/gamepad.c:916
+#: src/gamepad.c:908
 msgid "Up"
 msgstr ""
 
-#: src/gamepad.c:917
+#: src/gamepad.c:909
 msgid "Down"
 msgstr ""
 
-#: src/gamepad.c:918
+#: src/gamepad.c:910
 msgid "Left"
 msgstr ""
 
-#: src/gamepad.c:919
+#: src/gamepad.c:911
 msgid "Right"
 msgstr ""
 
-#: src/gamepad.c:920
+#: src/gamepad.c:912
 msgid "Misc"
 msgstr ""
 
-#: src/gamepad.c:921
+#: src/gamepad.c:913
 msgid "P1"
 msgstr ""
 
-#: src/gamepad.c:922
+#: src/gamepad.c:914
 msgid "P2"
 msgstr ""
 
-#: src/gamepad.c:923
+#: src/gamepad.c:915
 msgid "P3"
 msgstr ""
 
-#: src/gamepad.c:924
+#: src/gamepad.c:916
 msgid "P4"
 msgstr ""
 
-#: src/gamepad.c:925
+#: src/gamepad.c:917
 msgid "Touchpad"
 msgstr ""
 
-#: src/gamepad.c:926
+#: src/gamepad.c:918
 msgid "Misc 2"
 msgstr ""
 
-#: src/gamepad.c:927
+#: src/gamepad.c:919
 msgid "Misc 3"
 msgstr ""
 
-#: src/gamepad.c:928
+#: src/gamepad.c:920
 msgid "Misc 4"
 msgstr ""
 
-#: src/gamepad.c:929
+#: src/gamepad.c:921
 msgid "Misc 5"
 msgstr ""
 
-#: src/gamepad.c:930
+#: src/gamepad.c:922
 msgid "Misc 6"
 msgstr ""
 
-#: src/gamepad.c:936 src/gamepad.c:951
+#: src/gamepad.c:928 src/gamepad.c:943
 msgid "Left Trigger"
 msgstr ""
 
-#: src/gamepad.c:937 src/gamepad.c:952
+#: src/gamepad.c:929 src/gamepad.c:944
 msgid "Right Trigger"
 msgstr ""
 
-#: src/gamepad.c:938
+#: src/gamepad.c:930
 msgid "Stick Up"
 msgstr ""
 
-#: src/gamepad.c:939
+#: src/gamepad.c:931
 msgid "Stick Down"
 msgstr ""
 
-#: src/gamepad.c:940
+#: src/gamepad.c:932
 msgid "Stick Left"
 msgstr ""
 
-#: src/gamepad.c:941
+#: src/gamepad.c:933
 msgid "Stick Right"
 msgstr ""
 
-#: src/gamepad.c:947
+#: src/gamepad.c:939
 msgid "Left X"
 msgstr ""
 
-#: src/gamepad.c:948
+#: src/gamepad.c:940
 msgid "Left Y"
 msgstr ""
 
-#: src/gamepad.c:949
+#: src/gamepad.c:941
 msgid "Right X"
 msgstr ""
 
-#: src/gamepad.c:950
+#: src/gamepad.c:942
 msgid "Right Y"
 msgstr ""
 
@@ -5044,40 +5047,40 @@ msgstr ""
 msgid "Select Difficulty"
 msgstr ""
 
-#: src/menu/gameovermenu.c:36
+#: src/menu/gameovermenu.c:38
 msgid "Load Quicksave"
 msgstr ""
 
-#: src/menu/gameovermenu.c:62
+#: src/menu/gameovermenu.c:64
 msgid "Spell Failed"
 msgstr ""
 
-#: src/menu/gameovermenu.c:64
+#: src/menu/gameovermenu.c:66
 msgid "Restart"
 msgstr ""
 
-#: src/menu/gameovermenu.c:66 src/menu/gameovermenu.c:84
+#: src/menu/gameovermenu.c:68 src/menu/gameovermenu.c:87
 msgid "Give up"
 msgstr ""
 
-#: src/menu/gameovermenu.c:69
+#: src/menu/gameovermenu.c:71
 msgid "Game Over"
 msgstr ""
 
-#: src/menu/gameovermenu.c:76
+#: src/menu/gameovermenu.c:78
 #, c-format
 msgid "Continue (%i)"
 msgstr ""
 
-#: src/menu/gameovermenu.c:78
+#: src/menu/gameovermenu.c:80
 msgid "Continue"
 msgstr ""
 
-#: src/menu/gameovermenu.c:82 src/menu/ingamemenu.c:137
+#: src/menu/gameovermenu.c:85 src/menu/ingamemenu.c:137
 msgid "Restart the Game"
 msgstr ""
 
-#: src/menu/gameovermenu.c:84
+#: src/menu/gameovermenu.c:87
 msgid "Return to Title"
 msgstr ""
 
@@ -5086,7 +5089,7 @@ msgid "Game Paused"
 msgstr ""
 
 #: src/menu/ingamemenu.c:135 src/menu/ingamemenu.c:161 src/menu/mainmenu.c:130
-#: src/menu/options.c:1197
+#: src/menu/options.c:1201
 msgid "Options"
 msgstr ""
 
@@ -5130,15 +5133,15 @@ msgstr ""
 msgid "Stage Practice"
 msgstr ""
 
-#: src/menu/mainmenu.c:123 src/menu/spellpractice.c:219
+#: src/menu/mainmenu.c:123 src/menu/spellpractice.c:227
 msgid "Spell Practice"
 msgstr ""
 
-#: src/menu/mainmenu.c:126
+#: src/menu/mainmenu.c:126 src/menu/stageselect.c:21
 msgid "Select Stage"
 msgstr ""
 
-#: src/menu/mainmenu.c:128 src/menu/replayview.c:375
+#: src/menu/mainmenu.c:128 src/menu/replayview.c:386
 msgid "Replays"
 msgstr ""
 
@@ -5150,13 +5153,17 @@ msgstr ""
 msgid "Quit"
 msgstr ""
 
-#: src/menu/mainmenu.c:242
+#: src/menu/mainmenu.c:245
 msgid ""
 "Unofficial derivative Tōhō Project fangame\n"
 "Not affiliated with ZUN or Team Shanghai Alice"
 msgstr ""
 
-#: src/menu/media.c:57 src/menu/musicroom.c:138
+#: src/menu/mainmenu.c:281
+msgid "Please wait warmly…"
+msgstr ""
+
+#: src/menu/media.c:57 src/menu/musicroom.c:139
 msgid "Music Room"
 msgstr ""
 
@@ -5164,11 +5171,11 @@ msgstr ""
 msgid "Replay Cutscenes"
 msgstr ""
 
-#: src/menu/musicroom.c:126
+#: src/menu/musicroom.c:127
 msgid "Now playing"
 msgstr ""
 
-#: src/menu/musicroom.c:174
+#: src/menu/musicroom.c:175
 msgid ""
 "\n"
 "You have not unlocked this track yet!\n"
@@ -5176,413 +5183,417 @@ msgid ""
 "If you wish to hear it anyway, please select it again to confirm."
 msgstr ""
 
-#: src/menu/musicroom.c:182
+#: src/menu/musicroom.c:183
 msgid ""
 "\n"
 "No comment available"
 msgstr ""
 
-#: src/menu/musicroom.c:240
+#: src/menu/musicroom.c:241
 msgid "Unknown track"
 msgstr ""
 
-#: src/menu/options.c:538
+#: src/menu/options.c:540
 msgid "Reset all settings to defaults?"
 msgstr ""
 
-#: src/menu/options.c:544
+#: src/menu/options.c:546
 msgid "Reset all settings to the last saved values?"
 msgstr ""
 
-#: src/menu/options.c:621 src/menu/options.c:812
+#: src/menu/options.c:623 src/menu/options.c:814
 msgid "on"
 msgstr ""
 
-#: src/menu/options.c:622 src/menu/options.c:813
+#: src/menu/options.c:624 src/menu/options.c:815
 msgid "off"
 msgstr ""
 
-#: src/menu/options.c:748 src/menu/savereplay.c:140
+#: src/menu/options.c:750 src/menu/savereplay.c:140
 msgid "Yes"
 msgstr ""
 
-#: src/menu/options.c:749 src/menu/savereplay.c:141
+#: src/menu/options.c:751 src/menu/savereplay.c:141
 msgid "No"
 msgstr ""
 
-#: src/menu/options.c:777
+#: src/menu/options.c:779
 msgid "Video Options"
 msgstr ""
 
-#: src/menu/options.c:780
+#: src/menu/options.c:782
 msgid "Fullscreen"
 msgstr ""
 
-#: src/menu/options.c:785
+#: src/menu/options.c:787
 msgid "Display"
 msgstr ""
 
-#: src/menu/options.c:789
+#: src/menu/options.c:791
 msgid "Window size"
 msgstr ""
 
-#: src/menu/options.c:794
+#: src/menu/options.c:796
 msgid "Renderer resolution"
 msgstr ""
 
-#: src/menu/options.c:799
+#: src/menu/options.c:801
 msgid "Resizable window"
 msgstr ""
 
-#: src/menu/options.c:806
+#: src/menu/options.c:808
 msgid "Pause the game when not focused"
 msgstr ""
 
-#: src/menu/options.c:810
+#: src/menu/options.c:812
 msgid "Vertical synchronization"
 msgstr ""
 
-#: src/menu/options.c:816
+#: src/menu/options.c:818
 msgid "adaptive"
 msgstr ""
 
-#: src/menu/options.c:819
+#: src/menu/options.c:821
 msgid "Skip frames"
 msgstr ""
 
-#: src/menu/options.c:827
+#: src/menu/options.c:829
 msgid "Overall rendering quality"
 msgstr ""
 
-#: src/menu/options.c:831
+#: src/menu/options.c:833
 msgid "Draw background"
 msgstr ""
 
-#: src/menu/options.c:835
+#: src/menu/options.c:837
 msgid "Background rendering quality"
 msgstr ""
 
-#: src/menu/options.c:840
+#: src/menu/options.c:842
 msgid "Background brightness"
 msgstr ""
 
-#: src/menu/options.c:845
+#: src/menu/options.c:847
 msgid "Background contrast"
 msgstr ""
 
-#: src/menu/options.c:850
+#: src/menu/options.c:852
 msgid "Background saturation"
 msgstr ""
 
-#: src/menu/options.c:857
+#: src/menu/options.c:859
 msgid "Anti-aliasing"
 msgstr ""
 
-#: src/menu/options.c:859
+#: src/menu/options.c:861
 msgid "none"
 msgstr ""
 
-#: src/menu/options.c:860
+#: src/menu/options.c:862
 msgid "fxaa"
 msgstr ""
 
-#: src/menu/options.c:862
+#: src/menu/options.c:864
 msgid "Particle effects"
 msgstr ""
 
-#: src/menu/options.c:864 src/menu/options.c:869
+#: src/menu/options.c:866 src/menu/options.c:871
 msgid "minimal"
 msgstr ""
 
-#: src/menu/options.c:865 src/menu/options.c:871
+#: src/menu/options.c:867 src/menu/options.c:873
 msgid "full"
 msgstr ""
 
-#: src/menu/options.c:867
+#: src/menu/options.c:869
 msgid "Postprocessing effects"
 msgstr ""
 
-#: src/menu/options.c:870
+#: src/menu/options.c:872
 msgid "fast"
 msgstr ""
 
-#: src/menu/options.c:895
+#: src/menu/options.c:897
 msgid "Gamepad Controls"
 msgstr ""
 
-#: src/menu/options.c:897 src/menu/options.c:1090
+#: src/menu/options.c:899 src/menu/options.c:1094
 msgid "Move up"
 msgstr ""
 
-#: src/menu/options.c:901 src/menu/options.c:1094
+#: src/menu/options.c:903 src/menu/options.c:1098
 msgid "Move down"
 msgstr ""
 
-#: src/menu/options.c:905 src/menu/options.c:1098
+#: src/menu/options.c:907 src/menu/options.c:1102
 msgid "Move left"
 msgstr ""
 
-#: src/menu/options.c:909 src/menu/options.c:1102
+#: src/menu/options.c:911 src/menu/options.c:1106
 msgid "Move right"
 msgstr ""
 
-#: src/menu/options.c:915 src/menu/options.c:1108
+#: src/menu/options.c:917 src/menu/options.c:1112
 msgid "Shoot"
 msgstr ""
 
-#: src/menu/options.c:919 src/menu/options.c:1112
+#: src/menu/options.c:921 src/menu/options.c:1116
 msgid "Focus"
 msgstr ""
 
-#: src/menu/options.c:923 src/menu/options.c:1116
+#: src/menu/options.c:925 src/menu/options.c:1120
 msgid "Use Spell Card"
 msgstr ""
 
-#: src/menu/options.c:927 src/menu/options.c:1120
+#: src/menu/options.c:929 src/menu/options.c:1124
 msgid "Power Surge / Discharge"
 msgstr ""
 
-#: src/menu/options.c:933 src/menu/options.c:1134
+#: src/menu/options.c:935 src/menu/options.c:1138
 msgid "Skip dialog"
 msgstr ""
 
-#: src/menu/options.c:1011
+#: src/menu/options.c:1013
 msgid "Press any button on your gamepad to exit joystick testing mode"
 msgstr ""
 
-#: src/menu/options.c:1014
+#: src/menu/options.c:1016
 #, c-format
 msgid "Press %s on your gamepad to enter joystick testing mode"
 msgstr ""
 
-#: src/menu/options.c:1027
+#: src/menu/options.c:1031
 msgid "Gamepad Options"
 msgstr ""
 
-#: src/menu/options.c:1038
+#: src/menu/options.c:1042
 msgid "Enable Gamepad/Joystick support"
 msgstr ""
 
-#: src/menu/options.c:1042
+#: src/menu/options.c:1046
 msgid "Device"
 msgstr ""
 
-#: src/menu/options.c:1048 src/menu/options.c:1270
+#: src/menu/options.c:1052 src/menu/options.c:1274
 msgid "Customize controls…"
 msgstr ""
 
-#: src/menu/options.c:1052
+#: src/menu/options.c:1056
 msgid "Remap square input into circular"
 msgstr ""
 
-#: src/menu/options.c:1058
+#: src/menu/options.c:1062
 msgid "Direction snap factor"
 msgstr ""
 
-#: src/menu/options.c:1062
+#: src/menu/options.c:1066
 msgid "Diagonal bias"
 msgstr ""
 
-#: src/menu/options.c:1069
+#: src/menu/options.c:1073
 msgid "Dead zone"
 msgstr ""
 
-#: src/menu/options.c:1073
+#: src/menu/options.c:1077
 msgid "Maximum zone"
 msgstr ""
 
-#: src/menu/options.c:1077
+#: src/menu/options.c:1081
 msgid "Sensitivity"
 msgstr ""
 
-#: src/menu/options.c:1088
+#: src/menu/options.c:1092
 msgid "Controls"
 msgstr ""
 
-#: src/menu/options.c:1126
+#: src/menu/options.c:1130
 msgid "Toggle fullscreen"
 msgstr ""
 
-#: src/menu/options.c:1130
+#: src/menu/options.c:1134
 msgid "Take a screenshot"
 msgstr ""
 
-#: src/menu/options.c:1140
+#: src/menu/options.c:1144
 msgid "Toggle audio"
 msgstr ""
 
-#: src/menu/options.c:1146
+#: src/menu/options.c:1150
 msgid "Stop the game immediately"
 msgstr ""
 
-#: src/menu/options.c:1150
+#: src/menu/options.c:1154
 msgid "Restart the game immediately"
 msgstr ""
 
-#: src/menu/options.c:1154
+#: src/menu/options.c:1158
 msgid "Quick save"
 msgstr ""
 
-#: src/menu/options.c:1158
+#: src/menu/options.c:1162
 msgid "Quick load"
 msgstr ""
 
-#: src/menu/options.c:1165
+#: src/menu/options.c:1169
 msgid "Toggle God mode"
 msgstr ""
 
-#: src/menu/options.c:1169
+#: src/menu/options.c:1173
 msgid "Skip stage"
 msgstr ""
 
-#: src/menu/options.c:1173
+#: src/menu/options.c:1177
 msgid "Power up"
 msgstr ""
 
-#: src/menu/options.c:1177
-msgid "Power down"
-msgstr ""
-
 #: src/menu/options.c:1181
-msgid "Disable background rendering (HoM effect)"
+msgid "Power down"
 msgstr ""
 
 #: src/menu/options.c:1185
 msgid "Toggle collision areas overlay"
 msgstr ""
 
-#: src/menu/options.c:1201
+#: src/menu/options.c:1189
+msgid "Toggle time freeze"
+msgstr ""
+
+#: src/menu/options.c:1205
 msgid "Player name"
 msgstr ""
 
-#: src/menu/options.c:1210
+#: src/menu/options.c:1214
 msgid "Language"
 msgstr ""
 
-#: src/menu/options.c:1219
-msgid "Save replays"
-msgstr ""
-
-#: src/menu/options.c:1221
-msgid "always"
-msgstr ""
-
-#: src/menu/options.c:1222
-msgid "never"
+#: src/menu/options.c:1216
+msgid "System"
 msgstr ""
 
 #: src/menu/options.c:1223
-msgid "ask"
+msgid "Save replays"
 msgstr ""
 
 #: src/menu/options.c:1225
-msgid "Auto-restart in Spell Practice"
+msgid "always"
+msgstr ""
+
+#: src/menu/options.c:1226
+msgid "never"
+msgstr ""
+
+#: src/menu/options.c:1227
+msgid "ask"
 msgstr ""
 
 #: src/menu/options.c:1229
+msgid "Auto-restart in Spell Practice"
+msgstr ""
+
+#: src/menu/options.c:1233
 msgid "Power in Spell and Stage Practice"
 msgstr ""
 
-#: src/menu/options.c:1237
+#: src/menu/options.c:1241
 msgid "Shoot by default"
 msgstr ""
 
-#: src/menu/options.c:1241
+#: src/menu/options.c:1245
 msgid "Automatic Power Surge activation"
 msgstr ""
 
-#: src/menu/options.c:1245
+#: src/menu/options.c:1249
 msgid "Boss healthbar style"
 msgstr ""
 
-#: src/menu/options.c:1247
+#: src/menu/options.c:1251
 msgid "classic"
 msgstr ""
 
-#: src/menu/options.c:1248
+#: src/menu/options.c:1252
 msgid "modern"
 msgstr ""
 
-#: src/menu/options.c:1250
+#: src/menu/options.c:1254
 msgid "Floating score text visibility"
 msgstr ""
 
-#: src/menu/options.c:1256
+#: src/menu/options.c:1260
 msgid "SFX Volume"
 msgstr ""
 
-#: src/menu/options.c:1260
+#: src/menu/options.c:1264
 msgid "BGM Volume"
 msgstr ""
 
-#: src/menu/options.c:1264
+#: src/menu/options.c:1268
 msgid "Mute audio"
 msgstr ""
 
-#: src/menu/options.c:1269
+#: src/menu/options.c:1273
 msgid "Video options…"
 msgstr ""
 
-#: src/menu/options.c:1271
+#: src/menu/options.c:1275
 msgid "Gamepad & Joystick options…"
 msgstr ""
 
-#: src/menu/options.c:1275
+#: src/menu/options.c:1279
 msgid "Reload from last saved"
 msgstr ""
 
-#: src/menu/options.c:1278
+#: src/menu/options.c:1282
 msgid "Reset to defaults"
 msgstr ""
 
-#: src/menu/options.c:1411
+#: src/menu/options.c:1415
 msgid "Press a key to assign, ESC to cancel"
 msgstr ""
 
-#: src/menu/options.c:1451
+#: src/menu/options.c:1455
 msgid "All devices"
 msgstr ""
 
-#: src/menu/options.c:1457
+#: src/menu/options.c:1461
 msgid "No devices available"
 msgstr ""
 
-#: src/menu/options.c:1499
+#: src/menu/options.c:1503
 msgid "Move an axis to assign, Back to cancel"
 msgstr ""
 
-#: src/menu/options.c:1500
+#: src/menu/options.c:1504
 msgid "Press a button to assign, Back to cancel"
 msgstr ""
 
-#: src/menu/options.c:1516
+#: src/menu/options.c:1520
 msgid "Unbound"
 msgstr ""
 
-#: src/menu/replayview.c:87
+#: src/menu/replayview.c:89
 msgid "Failed to load replay events"
 msgstr ""
 
-#: src/menu/replayview.c:96
+#: src/menu/replayview.c:98
 #, c-format
 msgid "Can't replay this stage: unknown stage ID %X"
 msgstr ""
 
-#: src/menu/replayview.c:103
+#: src/menu/replayview.c:107
 #, c-format
 msgid "Can't replay this stage: unknown player character/mode %X/%X"
 msgstr ""
 
-#: src/menu/replayview.c:142
+#: src/menu/replayview.c:148
 #, c-format
 msgid "Unknown stage %X"
 msgstr ""
 
-#: src/menu/replayview.c:483
+#: src/menu/replayview.c:494
 msgid "No replays available. Play the game and record some!"
 msgstr ""
 
-#: src/menu/replayview.c:485
+#: src/menu/replayview.c:496
 msgid "There was a problem getting the replay list :("
 msgstr ""
 
@@ -5590,37 +5601,37 @@ msgstr ""
 msgid "Save Replay?"
 msgstr ""
 
-#: src/menu/spellpractice.c:64
+#: src/menu/spellpractice.c:66
 #, c-format
 msgid "№ %d"
 msgstr ""
 
-#: src/menu/spellpractice.c:133
+#: src/menu/spellpractice.c:135
 msgid "Spell Information"
 msgstr ""
 
-#: src/menu/spellpractice.c:141
+#: src/menu/spellpractice.c:143
 msgid "Type"
 msgstr ""
 
-#: src/menu/spellpractice.c:142
+#: src/menu/spellpractice.c:144
 msgid "Health"
 msgstr ""
 
-#: src/menu/spellpractice.c:143
+#: src/menu/spellpractice.c:145
 msgid "Duration"
 msgstr ""
 
-#: src/menu/spellpractice.c:144
+#: src/menu/spellpractice.c:146
 msgid "Bonus Rank"
 msgstr ""
 
-#: src/menu/spellpractice.c:153
+#: src/menu/spellpractice.c:157
 #, c-format
 msgid "%g s"
 msgstr ""
 
-#: src/menu/spellpractice.c:181
+#: src/menu/spellpractice.c:189
 msgid "Clears/Attempts"
 msgstr ""
 
@@ -5632,81 +5643,85 @@ msgstr ""
 msgid "Full Power!"
 msgstr ""
 
-#: src/player.c:734
+#: src/player.c:748
 msgid "Power Surge!"
 msgstr ""
 
-#: src/player.c:1586
+#: src/player.c:989
+msgid "Surge Break!"
+msgstr ""
+
+#: src/player.c:1782
 msgid " PIV"
 msgstr ""
 
-#: src/plrmodes/marisa_a.c:759
+#: src/plrmodes/marisa_a.c:761
 msgid "Illusion Laser"
 msgstr ""
 
-#: src/plrmodes/marisa_a.c:760
+#: src/plrmodes/marisa_a.c:762
 msgid ""
 "Magic missiles and lasers — simple and to the point. They’ve never let you "
 "down before, so why stop now?"
 msgstr ""
 
-#: src/plrmodes/marisa_a.c:761
+#: src/plrmodes/marisa_a.c:763
 msgid "Pure Love “Galactic Spark”"
 msgstr ""
 
-#: src/plrmodes/marisa_b.c:554
+#: src/plrmodes/marisa_b.c:551
 msgid "Stellar Vortex"
 msgstr ""
 
-#: src/plrmodes/marisa_b.c:555
+#: src/plrmodes/marisa_b.c:552
 msgid ""
 "As many bullets as there are stars in the sky. Some of them are bound to "
 "hit. That's called “homing”, right?"
 msgstr ""
 
-#: src/plrmodes/marisa_b.c:556
+#: src/plrmodes/marisa_b.c:553
 msgid "Magic Sign “Stellar Vortex”"
 msgstr ""
 
-#: src/plrmodes/reimu_a.c:897
+#: src/plrmodes/reimu_a.c:894
 msgid "Yōkai Buster"
 msgstr ""
 
-#: src/plrmodes/reimu_a.c:898
+#: src/plrmodes/reimu_a.c:895
 msgid ""
 "The tried-and-true: homing amulets and sharp needles. You don’t have the "
 "luxury of time to think about aiming."
 msgstr ""
 
-#: src/plrmodes/reimu_a.c:899
+#: src/plrmodes/reimu_a.c:896
 msgid "Spirit Sign “Fantasy Seal —Burst—”"
 msgstr ""
 
-#: src/plrmodes/reimu_b.c:713
+#: src/plrmodes/reimu_b.c:711
 msgid "Dream Shaper"
 msgstr ""
 
-#: src/plrmodes/reimu_b.c:714
+#: src/plrmodes/reimu_b.c:712
 msgid ""
 "Turn your understanding of reality upside-down, and tie the boundaries of "
 "spacetime into knots as easily as the ribbons in your hair."
 msgstr ""
 
-#: src/plrmodes/reimu_b.c:715
+#: src/plrmodes/reimu_b.c:713
 msgid "Dream Sign “Ethereal Boundary Rupture”"
 msgstr ""
 
-#: src/plrmodes/youmu_a.c:708
+#: src/plrmodes/youmu_a.c:700
 msgid "Soul Reflection"
 msgstr ""
 
-#: src/plrmodes/youmu_a.c:709
+#: src/plrmodes/youmu_a.c:701
 msgid ""
 "Human and phantom act together towards a singular purpose. Your inner "
 "duality shall lend you a hand… or a tail."
 msgstr ""
 
-#: src/plrmodes/youmu_a.c:710
+#: src/plrmodes/youmu_a.c:702
 msgid "Soul Sign “Reality-Piercing Apparition”"
 msgstr ""
 
@@ -5724,122 +5739,122 @@ msgstr ""
 msgid "Aegis Sword “Saigyō Omnidirectional Slash”"
 msgstr ""
 
-#: src/renderer/common/backend.c:118
+#: src/renderer/common/backend.c:121
 msgid "Automatic"
 msgstr ""
 
-#: src/renderer/common/backend.c:143
+#: src/renderer/common/backend.c:146
 msgid "Cancel"
 msgstr ""
 
-#: src/renderer/common/backend.c:144
+#: src/renderer/common/backend.c:147
 msgid "Run"
 msgstr ""
 
-#: src/renderer/common/backend.c:147
+#: src/renderer/common/backend.c:150
 msgid ""
 "Select the rendering API.\n"
 "\n"
 "Change this if the game crashes or displays incorrectly.\n"
 msgstr ""
 
-#: src/stage.c:622
+#: src/stage.c:634
 #, c-format
 msgid "BGM: %s"
 msgstr ""
 
-#: src/stagedraw.c:1328
+#: src/stagedraw.c:1364
 msgid "Hi-Score:"
 msgstr ""
 
-#: src/stagedraw.c:1329
+#: src/stagedraw.c:1365
 msgid "Score:"
 msgstr ""
 
-#: src/stagedraw.c:1330
+#: src/stagedraw.c:1366
 msgid "Lives:"
 msgstr ""
 
-#: src/stagedraw.c:1331
+#: src/stagedraw.c:1367
 msgid "Spell Cards:"
 msgstr ""
 
-#: src/stagedraw.c:1338
+#: src/stagedraw.c:1374
 msgid "Power:"
 msgstr ""
 
-#: src/stagedraw.c:1340
+#: src/stagedraw.c:1376
 msgid "Value:"
 msgstr ""
 
-#: src/stagedraw.c:1342
+#: src/stagedraw.c:1378
 msgid "Volts:"
 msgstr ""
 
-#: src/stagedraw.c:1344
+#: src/stagedraw.c:1380
 msgid "Graze:"
 msgstr ""
 
-#: src/stagedraw.c:1357 src/stagedraw.c:1358
+#: src/stagedraw.c:1398 src/stagedraw.c:1399
 msgid "N/A"
 msgstr ""
 
-#: src/stagedraw.c:1370
+#: src/stagedraw.c:1410
 msgid "Next:"
 msgstr ""
 
-#: src/stagedraw.c:1396
+#: src/stagedraw.c:1436
 msgid "Fragments:"
 msgstr ""
 
-#: src/stagedraw.c:1509
+#: src/stagedraw.c:1553
 msgid "God Mode is enabled!"
 msgstr ""
 
-#: src/stagedraw.c:1858 src/stagedraw.c:1859 src/stagedraw.c:1861
+#: src/stagedraw.c:1909 src/stagedraw.c:1916 src/stagedraw.c:1923
 msgid ""
 "Voltage        \n"
 "    Overdrive!"
 msgstr ""
 
-#: src/stagedraw.c:1923
+#: src/stagedraw.c:1990
 msgid "Demo"
 msgstr ""
 
-#: src/stagedraw.c:1937
+#: src/stagedraw.c:2005
 msgid "All Clear!"
 msgstr ""
 
-#: src/stagedraw.c:1937
+#: src/stagedraw.c:2005
 msgid "Stage Clear!"
 msgstr ""
 
-#: src/stagedraw.c:1941
+#: src/stagedraw.c:2009
 msgid "Stage Clear bonus"
 msgstr ""
 
-#: src/stagedraw.c:1942
+#: src/stagedraw.c:2010
 msgid "Life bonus"
 msgstr ""
 
-#: src/stagedraw.c:1943
+#: src/stagedraw.c:2011
 msgid "Voltage bonus"
 msgstr ""
 
-#: src/stagedraw.c:1944
+#: src/stagedraw.c:2012
 msgid "Graze bonus"
 msgstr ""
 
-#: src/stagedraw.c:1948
+#: src/stagedraw.c:2016
 msgid "All Clear bonus"
 msgstr ""
 
-#: src/stagedraw.c:1953
+#: src/stagedraw.c:2021
 #, c-format
 msgid "Difficulty bonus (+%i%%)"
 msgstr ""
 
-#: src/stagedraw.c:1963
+#: src/stagedraw.c:2032
 msgid "Press Fire to continue"
 msgstr ""
 
@@ -5875,6 +5890,22 @@ msgstr ""
 msgid "Descent into Madness"
 msgstr ""
 
+#: src/stageinfo.c:128 src/stageinfo.c:129 src/stageinfo.c:130
+msgid "DPS Test"
+msgstr ""
+
+#: src/stageinfo.c:128
+msgid "Single target"
+msgstr ""
+
+#: src/stageinfo.c:129
+msgid "Multiple targets"
+msgstr ""
+
+#: src/stageinfo.c:130
+msgid "Boss"
+msgstr ""
+
 #: src/stageinfo.c:248
 #, c-format
 msgid "Spell %d"
@@ -5885,31 +5916,31 @@ msgstr ""
 msgid "Stage %d"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:187
+#: src/stages/stage1/spells/snow_halation.c:184
 msgid "What are you doing??"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:188
+#: src/stages/stage1/spells/snow_halation.c:185
 msgid "Dodge it properly!"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:189
+#: src/stages/stage1/spells/snow_halation.c:186
 msgid "I bet you can’t do it! Idiot!"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:190
+#: src/stages/stage1/spells/snow_halation.c:187
 msgid "I spent so much time on this attack!"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:191
+#: src/stages/stage1/spells/snow_halation.c:188
 msgid "Maybe it is too smart for secondaries!"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:192
+#: src/stages/stage1/spells/snow_halation.c:189
 msgid "I think you don’t even understand the timer!"
 msgstr ""
 
-#: src/stages/stage1/spells/snow_halation.c:193
+#: src/stages/stage1/spells/snow_halation.c:190
 msgid "You- You Idiootttt!"
 msgstr ""
 
@@ -6022,18 +6053,22 @@ msgid "Charge Sign “Artificial Lightning”"
 msgstr ""
 
 #: src/stages/stage5/stage5.c:43
-msgid "Current Sign “Induction Field”"
+msgid "Thunderstorm “Double-Striking Lightning”"
 msgstr ""
 
 #: src/stages/stage5/stage5.c:48
-msgid "Current Sign “Inductive Resonance”"
+msgid "Current Sign “Induction Field”"
 msgstr ""
 
 #: src/stages/stage5/stage5.c:53
+msgid "Current Sign “Inductive Resonance”"
+msgstr ""
+
+#: src/stages/stage5/stage5.c:58
 msgid "Spark Sign “Natural Cathode”"
 msgstr ""
 
-#: src/stages/stage5/stage5.c:60
+#: src/stages/stage5/stage5.c:65
 msgid "Circuit Sign “Overload”"
 msgstr ""
 
@@ -6045,19 +6080,19 @@ msgstr ""
 msgid "Paradigm Shift!"
 msgstr ""
 
-#: src/stages/stage6/spells/toe.c:662
+#: src/stages/stage6/spells/toe.c:660
 msgid "Symmetry broken!"
 msgstr ""
 
-#: src/stages/stage6/spells/toe.c:775
+#: src/stages/stage6/spells/toe.c:773
 msgid "Coupling the Higgs!"
 msgstr ""
 
-#: src/stages/stage6/spells/toe.c:781
+#: src/stages/stage6/spells/toe.c:779
 msgid "Perturbation theory"
 msgstr ""
 
-#: src/stages/stage6/spells/toe.c:782
+#: src/stages/stage6/spells/toe.c:780
 msgid "breaking down!"
 msgstr ""
 

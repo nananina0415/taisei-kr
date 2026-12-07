@@ -14,7 +14,6 @@
 
 #define I18N_LOCALEID_SYSTEM  "system"
 #define I18N_LOCALEID_BUILTIN "en"
-#define I18N_LOCALENAME_SYSTEM  N_("System")
 #define I18N_LOCALENAME_BUILTIN "English"
 
 void i18n_init(void);

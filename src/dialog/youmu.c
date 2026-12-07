@@ -591,6 +591,7 @@ DIALOG_TASK(youmu, Stage6PreFinal) {
 	FACE(elly, angry);
 
 	FACE(youmu, chuuni);
+	/* xgettext:no-c-format */
 	MSG(youmu, "Impressive! You’ve pushed me to 10% of my true power!");
 
 	MSG(elly, "Your despicable pride will be your downfall!");

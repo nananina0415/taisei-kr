@@ -125,9 +125,9 @@ static void stageinfo_fill(StagesExports *e) {
 	add_stage(7, e->stagex.procs, STAGE_SPECIAL, (StageTitle){.title = N_("Extra Stage")},      N_("Descent into Madness"),        e->stagex.spells, D_Extra);
 
 #ifdef TAISEI_BUILDCONF_TESTING_STAGES
-	add_stage(0x40|0, e->testing.dps_single, STAGE_SPECIAL, (StageTitle){.title = "DPS Test"}, "Single target",    NULL, D_Normal);
-	add_stage(0x40|1, e->testing.dps_multi,  STAGE_SPECIAL, (StageTitle){.title = "DPS Test"}, "Multiple targets", NULL, D_Normal);
-	add_stage(0x40|2, e->testing.dps_boss,   STAGE_SPECIAL, (StageTitle){.title = "DPS Test"}, "Boss",             NULL, D_Normal);
+	add_stage(0x40|0, e->testing.dps_single, STAGE_SPECIAL, (StageTitle){.title = N_("DPS Test")}, N_("Single target"),    NULL, D_Normal);
+	add_stage(0x40|1, e->testing.dps_multi,  STAGE_SPECIAL, (StageTitle){.title = N_("DPS Test")}, N_("Multiple targets"), NULL, D_Normal);
+	add_stage(0x40|2, e->testing.dps_boss,   STAGE_SPECIAL, (StageTitle){.title = N_("DPS Test")}, N_("Boss"),             NULL, D_Normal);
 #endif
 
 	// generate spellpractice stages

@@ -278,7 +278,7 @@ void draw_loading_screen(void) {
 
 	set_ortho(SCREEN_W, SCREEN_H);
 	fill_screen("loading");
-	text_draw("Please wait warmly…", &(TextParams) {
+	text_draw(_("Please wait warmly…"), &(TextParams) {
 		.align = ALIGN_CENTER,
 		.pos = { SCREEN_W/2, SCREEN_H-20 },
 		.font = "standard",
