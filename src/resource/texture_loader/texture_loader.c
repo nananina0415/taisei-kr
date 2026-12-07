@@ -733,6 +733,45 @@ void texture_loader_stage1(ResourceLoadState *st) {
 	texture_loader_continue(ld);
 }
 
+// 8비트 픽스맵들의 색 채널(알파 제외)을 sRGB에서 선형으로 바꾼다. 바꿀 수 없는 형식이 있으면 아무것도 바꾸지 않고 false
+static bool linearize_pixmaps_cpu(TextureLoadData *ld) {
+	if(ld->params.class != TEXTURE_CLASS_2D) {
+		return false;
+	}
+
+	for(uint i = 0; i < ld->num_pixmaps; ++i) {
+		if(PIXMAP_FORMAT_DEPTH(ld->pixmaps[i].format) != 8) {
+			return false;
+		}
+	}
+
+	// shader/lib/util.glslh의 srgb_to_linear와 같은 식
+	uint8_t lut[256];
+
+	for(uint v = 0; v < 256; ++v) {
+		float c = v / 255.0f;
+		float l = c <= 0.04045f ? c / 12.92f : powf((c + 0.055f) / 1.055f, 2.4f);
+		lut[v] = (uint8_t)(l * 255.0f + 0.5f);
+	}
+
+	for(uint i = 0; i < ld->num_pixmaps; ++i) {
+		Pixmap *pm = ld->pixmaps + i;
+		uint channels = PIXMAP_FORMAT_LAYOUT(pm->format);
+		uint color_channels = min(channels, 3u);
+		uint8_t *px = pm->data.untyped;
+		size_t num_pixels = pm->data_size / channels;
+
+		for(size_t p = 0; p < num_pixels; ++p, px += channels) {
+			for(uint c = 0; c < color_channels; ++c) {
+				px[c] = lut[px[c]];
+			}
+		}
+	}
+
+	log_info("%s: Converted %u mip levels into linear colorspace on the CPU", ld->st->name, ld->num_pixmaps);
+	return true;
+}
+
 void texture_loader_continue(TextureLoadData *ld) {
 	texture_loader_cleanup_stage1(ld);
 	bool preprocess_needed = is_preprocess_needed(ld);
@@ -762,6 +801,17 @@ void texture_loader_continue(TextureLoadData *ld) {
 	}
 
 	if(have_explicit_mips) {
+		// sRGB를 바로 읽지 못하는 렌더러에서 밉맵이 따로 있는 텍스처는 셰이더 전처리 대신 모든 밉 단계를 CPU에서 선형 색으로 바꾼다
+		if(
+			ld->preprocess.linearize &&
+			!ld->preprocess.multiply_alpha &&
+			!ld->preprocess.apply_alphamap &&
+			linearize_pixmaps_cpu(ld)
+		) {
+			ld->preprocess.linearize = false;
+			preprocess_needed = false;
+		}
+
 		assert(!preprocess_needed);
 
 		if(preprocess_needed) {
