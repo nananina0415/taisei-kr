@@ -54,8 +54,13 @@ vec3 trace_screenspace_reflection(vec3 pos, vec3 n, sampler2D screen_depth, samp
 
 void main(void) {
 	vec2 uv = texCoord - wave_offset;
-	float height = wave_height * water_sampleWarpedNoise(uv * 4, mat2(2), vec2(time, 0));
+	#define HEIGHT(p) (wave_height * water_sampleWarpedNoise((p) * 4, mat2(2), vec2(time, 0)))
+	float height = HEIGHT(uv);
+#ifdef R_NO_DERIVATIVES
+	vec2 dheightduv = R_DFDUV(HEIGHT, height, uv);
+#else
 	vec2 dheightduv = dFduv(height, uv);
+#endif
 
 	mat3 tbn = mat3(normalize(tangent), normalize(bitangent), normalize(normal));
 	vec3 n = normalize(tbn*vec3(-dheightduv, 1));

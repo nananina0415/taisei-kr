@@ -105,6 +105,16 @@ static TextureType gles20_texture_type_fallback(TextureType type, TextureFlags f
 	return TEX_TYPE_INVALID;
 }
 
+// 압축 텍스처는 ETC1만 쓴다. ETC1은 vc4(라즈베리 파이 3)가 하드웨어로 풀어 무압축 RGBA의 1/8 메모리로 올라간다.
+// S3TC·ASTC는 Mesa가 흉내 내는 형식이라 부분 올리기(glCompressedTexSubImage2D)가 실패하므로, 로더가 무압축으로 풀어 올린다
+static bool gles20_texture_type_query(TextureType type, TextureFlags flags, PixmapFormat pxfmt, TextureTypeQueryResult *result) {
+	if(TEX_TYPE_IS_COMPRESSED(type) && type != TEX_TYPE_COMPRESSED_ETC1_RGB) {
+		return false;
+	}
+
+	return _r_backend_gl33.funcs.texture_type_query(type, flags, pxfmt, result);
+}
+
 static Texture *gles20_texture_create(const TextureParams *params) {
 	if(TEX_TYPE_IS_COMPRESSED(params->type) ||
 		_r_backend_gl33.funcs.texture_type_query(params->type, params->flags, PIXMAP_FORMAT_RGBA8, NULL)
@@ -191,6 +201,7 @@ RendererBackend _r_backend_gles20 = {
 		.draw_indexed = gles20_draw_indexed,
 		.framebuffer_copy = gles20_fbcopy_framebuffer_copy,
 		.texture_create = gles20_texture_create,
+		.texture_type_query = gles20_texture_type_query,
 		.framebuffer_read_async = gles20_framebuffer_read_async,
 		.texture_dump = gles_texture_dump,
 	},

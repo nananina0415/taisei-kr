@@ -67,7 +67,7 @@ void gl33_framebuffer_attach(Framebuffer *framebuffer, Texture *tex, uint mipmap
 
 	r_framebuffer(framebuffer);
 	gl33_sync_framebuffer();
-	glFramebufferTexture2D(GL_DRAW_FRAMEBUFFER, r_attachment_to_gl_attachment[attachment], GL_TEXTURE_2D, gl_tex, mipmap);
+	glFramebufferTexture2D(gl33_draw_framebuffer_target(), r_attachment_to_gl_attachment[attachment], GL_TEXTURE_2D, gl_tex, mipmap);
 	r_framebuffer(prev_fb);
 
 	framebuffer->attachments[attachment] = tex;
@@ -145,7 +145,15 @@ void gl33_framebuffer_prepare(Framebuffer *framebuffer) {
 				}
 			}
 
-			glDrawBuffers(FRAMEBUFFER_MAX_OUTPUTS, drawbufs);
+			// GPU가 허용하는 수보다 많이 넘기면 호출 전체가 무시된다(vc4는 1개)
+			static GLint max_drawbufs;
+
+			if(max_drawbufs <= 0) {
+				glGetIntegerv(GL_MAX_DRAW_BUFFERS, &max_drawbufs);
+				max_drawbufs = clamp(max_drawbufs, 1, FRAMEBUFFER_MAX_OUTPUTS);
+			}
+
+			glDrawBuffers(max_drawbufs, drawbufs);
 		} else {
 			// TODO: maybe simulate this by modifying framebuffer attachments?
 		}

@@ -45,4 +45,10 @@
 	#include "sdlgpu.glslh"
 #endif
 
+// OpenGL ES 2.0 백엔드(gles20)의 대상 GPU(라즈베리 파이 3 vc4)에는 GL_OES_standard_derivatives가 없어,
+// 프래그먼트 셰이더에서 dFdx·dFdy·fwidth 대신 R_NO_DERIVATIVES 쪽 근사식을 쓴다
+#ifdef BACKEND_GLES20
+	#define R_NO_DERIVATIVES
+#endif
+
 #endif

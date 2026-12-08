@@ -194,6 +194,17 @@ static GLenum target_from_class_and_layer(TextureClass cls, uint layer) {
 	return target;
 }
 
+// 텍스처 저장 공간을 glTexStorage2D로 미리 잡을지. ES 2.0의 압축 텍스처(ETC1)는 부분 올리기
+// (glCompressedTexSubImage2D)를 받지 않으므로, 미리 잡지 않고 단계마다 glCompressedTexImage2D로 통째로 올린다
+static bool gl33_texture_uses_storage(Texture *tex) {
+	if(!glext.texture_storage) {
+		return false;
+	}
+
+	bool es2 = glext.version.is_es && !GLES_ATLEAST(3, 0);
+	return !(es2 && (tex->fmt_info->flags & GLTEX_COMPRESSED));
+}
+
 static void gl33_texture_set(Texture *tex, uint mipmap, uint layer, const Pixmap *image) {
 	assert(mipmap < tex->params.mipmaps);
 	assert(image != NULL);
@@ -229,7 +240,18 @@ static void gl33_texture_set(Texture *tex, uint mipmap, uint layer, const Pixmap
 	GLenum xfmt = xfer->gl_format;
 	GLenum xtype = xfer->gl_type;
 
-	if(tex->fmt_info->flags & GLTEX_COMPRESSED) {
+	if((tex->fmt_info->flags & GLTEX_COMPRESSED) && !gl33_texture_uses_storage(tex)) {
+		glCompressedTexImage2D(
+			gl_target,
+			mipmap,
+			ifmt,
+			width,
+			height,
+			0,
+			image->data_size,
+			image_data
+		);
+	} else if(tex->fmt_info->flags & GLTEX_COMPRESSED) {
 		glCompressedTexSubImage2D(
 			gl_target,
 			mipmap,
@@ -415,7 +437,7 @@ Texture *gl33_texture_create(const TextureParams *params) {
 	GLenum xfmt = xfer->gl_format;
 	GLenum xtype = xfer->gl_type;
 
-	if(glext.texture_storage) {
+	if(gl33_texture_uses_storage(tex)) {
 		glTexStorage2D(gl_target, p->mipmaps, ifmt, p->width, p->height);
 	} else for(uint i = 0; i < p->mipmaps; ++i) {
 		uint w, h;

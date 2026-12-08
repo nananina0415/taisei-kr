@@ -54,7 +54,11 @@ void main(void) {
 
 	vec4 c = vec4(0);
 
+#ifdef R_NO_DERIVATIVES
+	float d = 2.22 * r_quadTexCoordFwidth().x;
+#else
 	float d = fwidth(uv.x);
+#endif
 	float circleBase = 1.0 - sdCircle(uv, 0.5);
 	float circle = smoothstep(0.5 - d, 0.5 + d, circleBase);
 	c = alphaCompose(c, vec4(0.25 * circle));

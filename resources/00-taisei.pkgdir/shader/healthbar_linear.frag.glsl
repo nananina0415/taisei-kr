@@ -22,7 +22,11 @@ void main(void) {
     float hp = fill.x;
     float alt = fill.y;
 
+#ifdef R_NO_DERIVATIVES
+    vec2 primSize = 1.0 / r_quadTexCoordFwidth();
+#else
     vec2 primSize = 1.0 / fwidth(uv);
+#endif
     vec2 fragCoord = uv * primSize;
 
     float barHeightPx = primSize.y * 0.238;
@@ -39,7 +43,12 @@ void main(void) {
     float borderInner = capsule(fragCoord, barLeft, barRight, barHeightPx - lineWidthPx);
     float borderOuter = capsule(fragCoord, barLeft, barRight, barHeightPx + lineWidthPx);
     float borderOutline = min(borderOuter, 1.0 - borderInner);
+#ifdef R_NO_DERIVATIVES
+    // capsule은 1 - 거리/반지름이라 화소 하나에 1/반지름쯤 바뀐다
+    float border = sdf(1.0 / barHeightPx, borderOutline);
+#else
     float border = sdf(fwidth(borderOutline), borderOutline);
+#endif
 
     float glow = sdf(0.75, borderOuter * 0.5);
 

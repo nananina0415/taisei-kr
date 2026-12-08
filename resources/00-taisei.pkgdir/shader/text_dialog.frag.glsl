@@ -5,7 +5,10 @@
 #include "lib/util.glslh"
 
 float sampleNoise(vec2 tc) {
+#ifndef R_NO_DERIVATIVES
+	// 미분 함수가 없으면 가로세로 비를 맞추지 않고 그대로 읽는다(노이즈 무늬가 글 상자 비율만큼 늘어난다)
 	tc.y *= fwidth(tc.x) / fwidth(tc.y);
+#endif
 	return texture(tex_aux0, tc).r;
 }
 

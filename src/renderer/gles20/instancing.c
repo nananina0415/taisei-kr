@@ -206,7 +206,9 @@ void gles20_draw_instanced(
 
 	GLsizei stride = vertex_floats * sizeof(float);
 
-	for(uint i = 0; i < varr->num_attributes; ++i) {
+	const uint max_attribs = gl33_max_vertex_attribs();
+
+	for(uint i = 0; i < varr->num_attributes && i < max_attribs; ++i) {
 		glDisableVertexAttribArray(i);
 	}
 

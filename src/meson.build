@@ -481,7 +481,7 @@ else
     if nnix_pi_dir != ''
         taisei_main_src += files(nnix_pi_dir / 'platform.c')
         taisei_link_args += [
-            '-Wl,--wrap=main,--wrap=exit,--wrap=SDL_PumpEvents',
+            '-Wl,--wrap=main,--wrap=exit,--wrap=SDL_PumpEvents,--wrap=SDL_GL_SwapWindow',
             meson.get_external_property('nnix_pi_runtime'),
             '-L' + (meson.get_external_property('nnix_pi_sysroot') / 'usr/lib'),
             '-lasound', '-lunwind', '-pthread', '-ldl', '-lm',

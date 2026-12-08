@@ -989,6 +989,24 @@ static inline GLuint fbo_num(Framebuffer *fb) {
 	return fb->gl_fbo;
 }
 
+GLenum gl33_draw_framebuffer_target(void) {
+	return GLES_ATLEAST(3, 0) || !glext.version.is_es ? GL_DRAW_FRAMEBUFFER : GL_FRAMEBUFFER;
+}
+
+uint gl33_max_vertex_attribs(void) {
+	static GLint max_attribs;
+
+	if(max_attribs <= 0) {
+		glGetIntegerv(GL_MAX_VERTEX_ATTRIBS, &max_attribs);
+
+		if(max_attribs <= 0) {
+			max_attribs = 16;
+		}
+	}
+
+	return max_attribs;
+}
+
 void gl33_sync_framebuffer(void) {
 	Framebuffer *pending = R.framebuffer.pending;
 
@@ -997,7 +1015,7 @@ void gl33_sync_framebuffer(void) {
 	}
 
 	if(fbo_num(R.framebuffer.active) != fbo_num(pending)) {
-		glBindFramebuffer(GL_DRAW_FRAMEBUFFER, fbo_num(pending));
+		glBindFramebuffer(gl33_draw_framebuffer_target(), fbo_num(pending));
 		R.framebuffer.active = pending;
 	}
 

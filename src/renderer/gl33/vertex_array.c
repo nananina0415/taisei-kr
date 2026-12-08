@@ -60,7 +60,11 @@ static void gl33_vertex_array_update_layout(VertexArray *varr) {
 		}
 	}
 
-	for(uint i = 0; i < varr->num_attributes; ++i) {
+	// GPU가 허용하는 정점 속성 수(vc4는 8). 그 이상의 속성은 셰이더가 쓰지 않는다
+	// (ES 2.0의 gles20은 인스턴스 속성을 uniform으로 넘긴다)
+	const uint max_attribs = gl33_max_vertex_attribs();
+
+	for(uint i = 0; i < varr->num_attributes && i < max_attribs; ++i) {
 		VertexAttribFormat *a = varr->attribute_layout + i;
 		assert((uint)a->spec.type < sizeof(va_type_to_gl_type)/sizeof(GLenum));
 		assert(a->attachment < VAO_MAX_BUFFERS);
@@ -123,7 +127,7 @@ static void gl33_vertex_array_update_layout(VertexArray *varr) {
 		DIAGNOSTIC(pop)
 	}
 
-	for(uint i = varr->num_attributes; i < varr->prev_num_attributes; ++i) {
+	for(uint i = varr->num_attributes; i < varr->prev_num_attributes && i < max_attribs; ++i) {
 		gl33_sync_vao();
 		glDisableVertexAttribArray(i);
 	}

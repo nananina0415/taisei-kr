@@ -31,8 +31,13 @@ vec3 bottomLayer(mat3 tbn, vec2 uv, vec3 pos);
 void main(void) {
 	vec2 uv = waterTexCoord;
 
-	float height =  water_sampleWarpedNoise(uv, mat2(2), vec2(-time, 0));
+	#define HEIGHT(p) water_sampleWarpedNoise((p), mat2(2), vec2(-time, 0))
+	float height = HEIGHT(uv);
+#ifdef R_NO_DERIVATIVES
+	vec2 dheightduv = R_DFDUV(HEIGHT, height, uv).yx;
+#else
 	vec2 dheightduv = dFduv(height, uv).yx;
+#endif
 	vec2 dheightduv2 = dheightduv * dheightduv;
 	float wave_highlight = max(dheightduv2.y - 5 * dheightduv2.x, 0);
 

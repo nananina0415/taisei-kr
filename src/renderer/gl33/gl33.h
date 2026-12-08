@@ -31,6 +31,12 @@ typedef enum BufferBindingIndex {
 // Internal helper functions
 
 GLenum gl33_prim_to_gl_prim(Primitive prim);
+
+// 그리기용 프레임버퍼를 묶을 대상. ES 2.0에는 GL_DRAW_FRAMEBUFFER가 없어 GL_FRAMEBUFFER(그리기·읽기 함께)를 쓴다
+GLenum gl33_draw_framebuffer_target(void);
+
+// GPU가 허용하는 정점 속성 수(GL_MAX_VERTEX_ATTRIBS). 이 번호 이상의 속성은 GL에 넘기지 않는다
+uint gl33_max_vertex_attribs(void);
 void gl33_begin_draw(VertexArray *varr, void **state);
 void gl33_end_draw(void *state);
 

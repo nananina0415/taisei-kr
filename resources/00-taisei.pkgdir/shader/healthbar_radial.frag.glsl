@@ -39,7 +39,11 @@ void main(void) {
     float normMinAltAngle = fillNormAngles.z;
     float normMaxAltAngle = fillNormAngles.w;
 
+#ifdef R_NO_DERIVATIVES
+    float smoothing = r_quadTexCoordFwidth().x * globalDist;
+#else
     float smoothing = fwidth(uv.x) * globalDist;
+#endif
 
     // float i0raw = iDist * centerDist;
     float i0 = sdf(smoothing, i0raw);

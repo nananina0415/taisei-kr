@@ -25,4 +25,17 @@ UNIFORM(517) vec4 r_viewport;
 UNIFORM(518) vec2 r_colorOutputSizes[4];  // NOTE: should match FRAMEBUFFER_MAX_OUTPUTS in renderer/api.h
 UNIFORM(522) vec2 r_depthOutputSize;
 
+#if defined(R_NO_DERIVATIVES) && defined(FRAG_STAGE)
+// fwidth(texCoord) 대신: 축에 맞춘 사각형(모델 공간 한 변 1)을 그릴 때 텍스처 좌표가 화면 화소 하나에 바뀌는 양
+vec2 r_quadTexCoordFwidth() {
+	mat4 m = r_projectionMatrix * r_modelViewMatrix;
+	vec2 half_vp = 0.5 * r_viewport.zw;
+	float px_x = length((m * vec4(1, 0, 0, 0)).xy * half_vp);
+	float px_y = length((m * vec4(0, 1, 0, 0)).xy * half_vp);
+	float tc_x = length((r_textureMatrix * vec4(1, 0, 0, 0)).xy);
+	float tc_y = length((r_textureMatrix * vec4(0, 1, 0, 0)).xy);
+	return vec2(tc_x / max(px_x, 1e-6), tc_y / max(px_y, 1e-6));
+}
+#endif
+
 #endif

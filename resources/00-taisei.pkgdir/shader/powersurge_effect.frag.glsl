@@ -45,7 +45,11 @@ void main(void) {
 	c = colormap(c);
 
 	vec4 m = vec4(vec3(0), 1);
+#ifdef R_NO_DERIVATIVES
+	float t = (time + c.a * 0.2) * 0.1 + 92.123431;
+#else
 	float t = (time + c.a * 0.2) * 0.1 + 92.123431 + fwidth(c.a);
+#endif
 
 	m.rgb += texture(flowlayer, uv + 0.0524 * vec2(3.123*sin(t*1.632), t*36.345)).rgb;
 	m.rgb += texture(flowlayer, uv + 0.0531 * vec2(t*13.624, -t*49.851)).rgb;

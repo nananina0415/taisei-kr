@@ -29,9 +29,14 @@ void main(void) {
 	mat2 m = mat2(0, -1,
 				  1,  0);
 
-	float n = water_sampleWarpedNoise(uv * 4, m, vec2(0, -0.25 * time));
+	#define NOISE(p) water_sampleWarpedNoise((p) * 4, m, vec2(0, -0.25 * time))
+	float n = NOISE(uv);
 
+#ifdef R_NO_DERIVATIVES
+	vec2 dnduv = v * R_DFDUV(NOISE, n, uv) * 0.2;
+#else
 	vec2 dnduv = v * dFduv(n, uv) * 0.2;
+#endif
 	vec2 dnduv2 = dnduv * dnduv * 0.5;
 
 	vec2 reflect_uv = vec2(texCoord.x, 1 - texCoord.y);
@@ -48,13 +53,19 @@ void main(void) {
 
 	vec4 surface;
 
+#ifndef R_NO_DERIVATIVES
 	vec2 dUVdx = dFdx(reflect_uv);
 	vec2 dUVdy = dFdy(reflect_uv);
+#endif
 
 	if(reflection_vignette < 1.0/127.0) {
 		surface = water_color;
 	} else {
+#ifdef R_NO_DERIVATIVES
+		vec4 reflection = texture(tex, reflect_uv);
+#else
 		vec4 reflection = textureGrad(tex, reflect_uv, dUVdx, dUVdy);
+#endif
 		reflection.rgb = mix(reflection.rgb, water_color.rgb, reflection.a * 0.5);
 		reflection = reflection * reflection_color * (0.5 * reflection_vignette);
 		surface = alphaCompose(water_color, reflection);

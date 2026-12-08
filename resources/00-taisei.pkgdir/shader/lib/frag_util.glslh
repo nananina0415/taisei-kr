@@ -1,9 +1,20 @@
 #ifndef FRAG_UTIL_H
 #define FRAG_UTIL_H
 
+#include "defs.glslh"
+
+#ifdef R_NO_DERIVATIVES
+
+// 미분 함수가 없을 때: uv의 함수 F를 uv에서 조금 옮겨 다시 계산한 차분으로 uv에 대한 기울기를 구한다.
+// F는 uv 하나를 받는 함수형 매크로 이름이고, f는 이미 계산한 F(uv)다. GLSL 3.30에는 매크로 줄 이어쓰기가 없어 한 줄로 쓴다
+#define R_DFDUV_STEP 0.002
+#define R_DFDUV(F, f, uv) (vec2(F((uv) + vec2(R_DFDUV_STEP, 0.0)) - (f), F((uv) + vec2(0.0, R_DFDUV_STEP)) - (f)) / R_DFDUV_STEP)
+
+#else
+
 // dFduv computes the gradient of the function f(u,v) with respect to uv.
 // By contrast, vec2(dFdx(f), dFdy(f)) would be the gradient of f(x,y) with
-// respect to the fragment coordinates x and y. 
+// respect to the fragment coordinates x and y.
 vec2 dFduv(float f, vec2 uv) {
 	vec2 duvdx = dFdx(uv);
 	vec2 duvdy = dFdy(uv);
@@ -15,5 +26,7 @@ vec2 dFduv(float f, vec2 uv) {
 	vec2 dfduv = inverse(duvdxy)*vec2(dfdx,dfdy);
 	return dfduv;
 }
+
+#endif
 
 #endif
