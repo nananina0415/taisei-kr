@@ -27,15 +27,33 @@
 #include "replay/state.h"
 #include "replay/struct.h"
 #include "resource/bgm.h"
+#include "resource/font.h"
+#include "resource/material.h"
+#include "resource/sprite.h"
 #include "stagedraw.h"
 #include "stageinfo.h"
 #include "stageobjects.h"
 #include "stagetext.h"
 #include "util/env.h"
+#include "util/graphics.h"
 #include "util/strbuf.h"
+#include "video.h"
 #include "watchdog.h"
 
+// 스테이지를 시작하기 전에 리소스를 모두 불러오고, 화면 밖 버퍼에 한 번씩 그려 첫 사용 지연을 미리 치른 뒤,
+// 프레임 시간이 안정되면 스테이지 진행(로직 틱)을 시작한다. 그동안 게임 시간(global.frames)은 흐르지 않는다
+typedef struct StageWarmup {
+	hrtime_t start_time;
+	hrtime_t last_tick_time;
+	uint load_cursor;
+	uint stable_ticks;
+	bool loaded;
+	bool drawn;
+	bool done;
+} StageWarmup;
+
 typedef struct StageSceneState {
+	StageWarmup warmup;
 	StageInfo *stage;
 	ResourceGroup *rg;
 	CallChain cc;
@@ -268,6 +286,8 @@ static void stage_leave_ingame_menu(CallChainResult ccr) {
 
 static void stage_enter_ingame_menu(MenuData *m, BGM *bgm, CallChain next) {
 	events_emit(TE_GAME_PAUSE_STATE_CHANGED, true, NULL, NULL);
+	// 메뉴는 평소 그리기 간격으로 그린다. 게임으로 돌아오면 다음 로직 틱이 다시 정한다
+	framerate_set_skip_boost(0);
 	auto ctx = ALLOC(IngameMenuCallContext, { .next = next });
 	setup_ingame_menu_bgm(ctx, bgm);
 	pause_all_sfx();
@@ -968,9 +988,187 @@ static void stage_replay_sync(StageSceneState *state) {
 
 static void process_input(StageSceneState *state);
 
+// 한 로직 틱에 리소스를 기다리는 최대 시간. 넘으면 다음 틱에 이어서 기다리고, 그 사이 로딩 화면을 그린다
+#define WARMUP_LOAD_BUDGET   SDL_MS_TO_NS(12)
+// 이만큼 연속으로 틱 간격이 1틱 시간의 1.25배 안에 들면 안정된 것으로 본다(60틱 = 1초)
+#define WARMUP_STABLE_TICKS  60
+#define WARMUP_TICK_LIMIT    (HRTIME_RESOLUTION * 5 / (4 * FPS))
+// 이 시간 안에 안정되지 않아도 스테이지를 시작한다
+#define WARMUP_TIMEOUT       (10 * HRTIME_RESOLUTION)
+
+static bool stage_warmup_needed(StageSceneState *state) {
+	// 빨리 감기(퀵로드·리플레이 건너뛰기)와 리플레이 검증에서는 기다리지 않는다
+	return !global.is_replay_verification && !should_skip_frame(state);
+}
+
+// 준비 단계의 로직 틱. 스테이지를 시작해도 되면 true를 돌려준다
+static bool stage_warmup_logic(StageSceneState *state) {
+	StageWarmup *w = &state->warmup;
+	hrtime_t now = time_get();
+
+	if(!w->start_time) {
+		w->start_time = now;
+		w->last_tick_time = now;
+	}
+
+	if(!w->loaded) {
+		hrtime_t deadline = now + WARMUP_LOAD_BUDGET;
+
+		while(res_group_load_next(state->rg, &w->load_cursor)) {
+			if(time_get() >= deadline) {
+				return false;
+			}
+		}
+
+		w->loaded = true;
+		w->last_tick_time = time_get();
+		log_info("Stage warmup: %u resources loaded in %.2fs",
+			w->load_cursor, (double)(w->last_tick_time - w->start_time) / HRTIME_RESOLUTION);
+		return false;
+	}
+
+	if(!w->drawn) {
+		// 화면 밖 그리기는 그리기 단계에서 한다
+		w->last_tick_time = now;
+		return false;
+	}
+
+	hrtime_t dt = now - w->last_tick_time;
+	w->last_tick_time = now;
+	w->stable_ticks = dt <= WARMUP_TICK_LIMIT ? w->stable_ticks + 1 : 0;
+
+	bool stable = w->stable_ticks >= WARMUP_STABLE_TICKS;
+	bool timed_out = now - w->start_time >= WARMUP_TIMEOUT;
+
+	if(stable || timed_out) {
+		log_info("Stage warmup: %s after %.2fs",
+			stable ? "frame time stable" : "timed out", (double)(now - w->start_time) / HRTIME_RESOLUTION);
+		return true;
+	}
+
+	return false;
+}
+
+static void stage_warmup_draw_texture(Texture *tex) {
+	if(tex == NULL) {
+		return;
+	}
+
+	r_shader_standard();
+	r_uniform_sampler("tex", tex);
+	r_draw_quad();
+}
+
+static void stage_warmup_draw_resource(ResourceType type, void *data, void *arg) {
+	switch(type) {
+		case RES_TEXTURE:
+			stage_warmup_draw_texture(data);
+			break;
+
+		case RES_SPRITE:
+			stage_warmup_draw_texture(((Sprite*)data)->tex);
+			break;
+
+		case RES_MATERIAL: {
+			PBRMaterial *m = data;
+			stage_warmup_draw_texture(m->diffuse_map);
+			stage_warmup_draw_texture(m->normal_map);
+			stage_warmup_draw_texture(m->ambient_map);
+			stage_warmup_draw_texture(m->roughness_map);
+			stage_warmup_draw_texture(m->depth_map);
+			stage_warmup_draw_texture(m->ao_map);
+			break;
+		}
+
+		case RES_SHADER_PROGRAM:
+			r_shader_ptr(data);
+			r_draw_quad();
+			break;
+
+		default:
+			break;
+	}
+}
+
+// 불러온 텍스처와 셰이더를 작은 화면 밖 버퍼에 한 번씩 그린다.
+// 드라이버가 처음 그릴 때 하는 텍스처 올리기·셰이더 변환을 스테이지 시작 전에 끝내 둔다
+static void stage_warmup_draw(StageSceneState *state) {
+	enum { W = 16, H = 16 };
+
+	Texture *tex = r_texture_create(&(TextureParams) {
+		.type = TEX_TYPE_RGBA_8,
+		.class = TEXTURE_CLASS_2D,
+		.width = W,
+		.height = H,
+		.filter.min = TEX_FILTER_NEAREST,
+		.filter.mag = TEX_FILTER_NEAREST,
+		.wrap.s = TEX_WRAP_CLAMP,
+		.wrap.t = TEX_WRAP_CLAMP,
+		.mipmap_mode = TEX_MIPMAP_MANUAL,
+		.mipmaps = 1,
+	});
+
+	Framebuffer *fb = r_framebuffer_create();
+	r_framebuffer_attach(fb, tex, 0, FRAMEBUFFER_ATTACH_COLOR0);
+	r_framebuffer_viewport(fb, 0, 0, W, H);
+
+	r_state_push();
+	r_framebuffer(fb);
+	r_framebuffer_clear(fb, BUFFER_COLOR, RGBA(0, 0, 0, 0), 1);
+	r_blend(BLEND_PREMUL_ALPHA);
+	r_mat_proj_push_ortho(1, 1);
+	r_mat_mv_push_identity();
+	r_mat_mv_translate(0.5f, 0.5f, 0);
+
+	hrtime_t t = time_get();
+	res_group_foreach_loaded(state->rg, stage_warmup_draw_resource, NULL);
+	r_flush_sprites();
+
+	r_mat_mv_pop();
+	r_mat_proj_pop();
+	r_state_pop();
+
+	r_framebuffer_destroy(fb);
+	r_texture_destroy(tex);
+
+	log_info("Stage warmup: offscreen draws took %.2fs", (double)(time_get() - t) / HRTIME_RESOLUTION);
+}
+
+static void stage_warmup_render(StageSceneState *state) {
+	StageWarmup *w = &state->warmup;
+
+	if(w->loaded && !w->drawn) {
+		stage_warmup_draw(state);
+		w->drawn = true;
+	}
+
+	set_ortho(SCREEN_W, SCREEN_H);
+	text_draw(_("Please wait warmly…"), &(TextParams) {
+		.align = ALIGN_CENTER,
+		.pos = { SCREEN_W/2, SCREEN_H/2 },
+		.font = "standard",
+		.shader = "text_default",
+		.color = RGBA(1, 1, 1, 1),
+	});
+}
+
 static SceneAction stage_scene_logic(void *arg) {
 	StageSceneState *state = arg;
 	StageInfo *stage = state->stage;
+
+	if(!state->warmup.done) {
+		if(!stage_warmup_needed(state) || stage_warmup_logic(state)) {
+			state->warmup.done = true;
+		} else {
+			events_poll(NULL, 0);
+			return SCENE_ACTION_WAIT;
+		}
+	}
+
+	// 폭탄을 쓰는 중이거나 피격돼 다시 나타나기 전에는 화면이 끊겨도 되므로 그리기 간격을 늘리고,
+	// 그리기 때문에 늦어진 로직 틱을 몰아서 돌려 게임 속도를 유지한다
+	bool skip_ok = player_is_bomb_active(&global.plr) || !player_is_alive(&global.plr);
+	framerate_set_skip_boost(skip_ok ? FRAMESKIP_BOOST_DEFAULT : 0);
 
 	stage_update_fps(state);
 
@@ -1085,6 +1283,12 @@ static SceneAction stage_scene_logic(void *arg) {
 static void stage_scene_render(void *arg) {
 	StageSceneState *state = arg;
 	StageInfo *stage = state->stage;
+
+	if(!state->warmup.done) {
+		stage_warmup_render(state);
+		draw_transition();
+		return;
+	}
 
 	rng_lock(&global.rand_game);
 	rng_make_active(&global.rand_visual);
@@ -1283,6 +1487,7 @@ static void stage_scene_end(void *ctx) {
 	StageSceneState *s = ctx;
 	assert(s == _current_stage_state);
 
+	framerate_set_skip_boost(0);
 	recover_after_skip(s);
 
 	Replay *quicksave = s->quicksave;

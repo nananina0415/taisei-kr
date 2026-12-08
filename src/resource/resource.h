@@ -166,6 +166,14 @@ void res_group_release(ResourceGroup *rg) attr_nonnull_all;
 void res_group_preload(ResourceGroup *rg, ResourceType type, ResourceFlags flags, ...)
 	attr_sentinel;
 
+// 묶음의 *cursor번째 리소스가 다 불러와질 때까지 기다리고 *cursor를 하나 넘긴다.
+// 넘길 리소스가 없으면(모두 불러왔으면) false를 돌려준다. 메인 스레드에서 부른다
+bool res_group_load_next(ResourceGroup *rg, uint *cursor) attr_nonnull_all;
+
+// 묶음에서 불러오기를 마친 리소스를 하나씩 func에 넘긴다
+typedef void (*ResourceGroupForeachFunc)(ResourceType type, void *data, void *arg);
+void res_group_foreach_loaded(ResourceGroup *rg, ResourceGroupForeachFunc func, void *arg) attr_nonnull(1, 2);
+
 void res_util_strip_ext(char *path);
 char *res_util_basename(const char *prefix, const char *path);
 

@@ -971,6 +971,27 @@ static ResourceStatus wait_for_resource_load(InternalResource *ires, uint32_t wa
 	return pump_or_wait_for_resource_load(ires, want_flags, false);
 }
 
+bool res_group_load_next(ResourceGroup *rg, uint *cursor) {
+	if(*cursor >= rg->refs.num_elements) {
+		return false;
+	}
+
+	InternalResource *ires = dynarray_get(&rg->refs, *cursor);
+	wait_for_resource_load(ires, 0);
+	++*cursor;
+	return true;
+}
+
+void res_group_foreach_loaded(ResourceGroup *rg, ResourceGroupForeachFunc func, void *arg) {
+	dynarray_foreach_elem(&rg->refs, void **ref, {
+		InternalResource *ires = *ref;
+
+		if(ires->status == RES_STATUS_LOADED && ires->res.data) {
+			func(ires->res.type, ires->res.data, arg);
+		}
+	});
+}
+
 static ResourceStatus pump_or_wait_for_dependencies(InternalResLoadState *st, bool pump_only) {
 	ResourceStatus dep_status = RES_STATUS_LOADED;
 

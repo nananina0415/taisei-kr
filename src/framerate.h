@@ -19,5 +19,11 @@ typedef struct {
 } FPSCounter;
 
 uint32_t get_effective_frameskip(void);
+
+// 화면이 끊겨도 되는 구간(폭탄·피격 등)에서 쓰는 그리기 간격. 0이면 끈다.
+// 켜져 있으면 그리기 간격을 이 값 이상으로 늘리고, 늦어진 로직 틱을 한 바퀴에 이 값까지 몰아서 돌린다
+#define FRAMESKIP_BOOST_DEFAULT 4
+void framerate_set_skip_boost(uint32_t frameskip);
+uint32_t framerate_get_skip_boost(void);
 void fpscounter_reset(FPSCounter *fps);
 void fpscounter_update(FPSCounter *fps, hrtime_t when);

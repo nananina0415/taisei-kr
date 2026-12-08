@@ -41,6 +41,16 @@ void fpscounter_update(FPSCounter *fps, hrtime_t when) {
 	fps->last_update_time = update_time;
 }
 
+static uint32_t skip_boost;
+
+void framerate_set_skip_boost(uint32_t frameskip) {
+	skip_boost = frameskip;
+}
+
+uint32_t framerate_get_skip_boost(void) {
+	return global.frameskip > 0 ? 0 : skip_boost;
+}
+
 uint32_t get_effective_frameskip(void) {
 	uint32_t frameskip;
 
@@ -48,6 +58,7 @@ uint32_t get_effective_frameskip(void) {
 		frameskip = global.frameskip;
 	} else {
 		frameskip = config_get_int(CONFIG_VID_FRAMESKIP);
+		frameskip = max(frameskip, skip_boost);
 	}
 
 	return frameskip;

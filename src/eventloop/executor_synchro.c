@@ -87,19 +87,33 @@ static hrtime_t timer_pacer_deadline(const TimerPacer *p, uint frames) {
 	return p->base + (frames * HRTIME_RESOLUTION) / p->fps;
 }
 
-static hrtime_t timer_pacer_update(TimerPacer *p, WaitState *wait) {
+// 이번 바퀴에 돌릴 로직 틱 수를 *ticks에 넣는다. 보통은 1틱이고, 그리기 간격을 늘린 구간
+// (framerate_get_skip_boost)에서는 늦어진 만큼 그 값까지 몰아서 돌려 게임 속도를 유지한다
+static hrtime_t timer_pacer_update(TimerPacer *p, WaitState *wait, uint *ticks) {
+	uint boost = framerate_get_skip_boost();
+	uint lag_limit = max((uint)MAX_LAG_FRAMES, boost);
 	hrtime_t deadline = timer_pacer_deadline(p, p->frames + 1);
 	hrtime_t now = time_get();
+
+	*ticks = 1;
 
 	if(now < deadline) {
 		wait_until(wait, deadline);
 		++p->frames;
-	} else if(now - deadline > MAX_LAG_FRAMES * HRTIME_RESOLUTION / p->fps) {
+	} else if(now - deadline > lag_limit * HRTIME_RESOLUTION / p->fps) {
 		attr_unused double lag_frames = ((now - deadline) * p->fps) / (double)HRTIME_RESOLUTION;
-		log_debug("Lagged by %g frames (limit %d), not catching up", lag_frames, MAX_LAG_FRAMES);
+		log_debug("Lagged by %g frames (limit %d), not catching up", lag_frames, lag_limit);
 		*p = timer_pacer_init(p->fps);
 	} else {
 		++p->frames;
+
+		if(boost > 1) {
+			// 지금까지 지나야 했던 틱 수와의 차이만큼 더 돌린다
+			uint64_t due = ((now - p->base) * p->fps) / HRTIME_RESOLUTION;
+			uint extra = due > p->frames ? min((uint)(due - p->frames), boost - 1) : 0;
+			p->frames += extra;
+			*ticks += extra;
+		}
 	}
 
 	return timer_pacer_deadline(p, p->frames + 1);
@@ -531,8 +545,11 @@ static uint display_pacer_update(
 	return ticks;
 }
 
-static bool should_render_frame(uint frame_num) {
-	return !global.is_replay_verification && (frame_num % get_effective_frameskip() == 0);
+// 로직 틱 수 기준으로 그리기 간격마다 한 번 그린다. 한 바퀴에 여러 틱을 돌려도
+// 간격의 경계를 넘었을 때만 그린다(prev_ticks: 이번 바퀴 전, ticks: 이번 바퀴 뒤의 누적 틱 수)
+static bool should_render_frame(uint prev_ticks, uint ticks) {
+	uint frameskip = get_effective_frameskip();
+	return !global.is_replay_verification && (prev_ticks / frameskip != ticks / frameskip);
 }
 
 static SceneAction run_logic(Scene **pscene, uint logic_ticks) {
@@ -737,7 +754,7 @@ void eventloop_run(void) {
 			next_deadline = timer_pacer_deadline(&pacer.timer, 1);
 			pacer.prev_mode = pacer.current_mode;
 		} else if(pacer.current_mode == PMODE_TIMER) {
-			next_deadline = timer_pacer_update(&pacer.timer, &pacer.wait);
+			next_deadline = timer_pacer_update(&pacer.timer, &pacer.wait, &logic_ticks);
 		} else if(pacer.current_mode == PMODE_DISPLAY) {
 			logic_ticks = display_pacer_update(&pacer.display, &pacer.wait, blocked_time, prev_work_time);
 			next_deadline = pacer.display.last_sync_time + approx_frametime;
@@ -807,7 +824,10 @@ void eventloop_run(void) {
 			continue;
 		}
 
-		if(should_render_frame(frame_num++)) {
+		uint prev_frame_num = frame_num;
+		frame_num += logic_ticks;
+
+		if(should_render_frame(prev_frame_num, frame_num)) {
 			scene_render_frame(scene);
 
 			hrtime_t work_end_time = time_get();

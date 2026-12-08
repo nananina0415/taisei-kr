@@ -570,6 +570,29 @@ INLINE uint display_centered_pos(uint display) {
 	return SDL_WINDOWPOS_CENTERED;
 }
 
+// 실행 환경이 TAISEI_FULLSCREEN_EXCLUSIVE를 켜면, 전체 화면을 바탕 화면 해상도 대신
+// 요청한 크기(w×h)에 가장 가까운 화면 모드로 바꿔 띄운다. 끄면 바탕 화면 해상도를 그대로 쓴다
+static void video_apply_exclusive_fullscreen_mode(uint w, uint h, uint32_t flags) {
+	if(!(flags & SDL_WINDOW_FULLSCREEN) || !env_get("TAISEI_FULLSCREEN_EXCLUSIVE", false)) {
+		return;
+	}
+
+	SDL_DisplayMode mode;
+	SDL_DisplayID display = SDL_GetDisplayForWindow(video.window);
+
+	if(!SDL_GetClosestFullscreenDisplayMode(display, w, h, 0.0f, false, &mode)) {
+		log_sdl_error(LOG_WARN, "SDL_GetClosestFullscreenDisplayMode");
+		return;
+	}
+
+	if(!SDL_SetWindowFullscreenMode(video.window, &mode)) {
+		log_sdl_error(LOG_WARN, "SDL_SetWindowFullscreenMode");
+		return;
+	}
+
+	log_info("Exclusive fullscreen mode: %ix%i@%gHz", mode.w, mode.h, mode.refresh_rate);
+}
+
 static void video_new_window_internal(uint display, uint w, uint h, uint32_t flags, bool fallback) {
 	if(video.window) {
 		r_unclaim_window(video.window);
@@ -589,6 +612,7 @@ static void video_new_window_internal(uint display, uint w, uint h, uint32_t fla
 		SDL_ShowWindow(video.window);
 
 		// These often fail to apply at creation / before SDL_ShowWindow for some reason (SDL bug?)
+		video_apply_exclusive_fullscreen_mode(w, h, flags);
 		SDL_SetWindowFullscreen(video.window, flags & SDL_WINDOW_FULLSCREEN);
 		SDL_SetWindowResizable(video.window, flags & SDL_WINDOW_RESIZABLE);
 
