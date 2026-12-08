@@ -38,7 +38,12 @@ preset_fast = [
 atlas_common_args = [
     # Padding to prevent filter bleeding.
     # 1 is normally enough, but not when mipmaps are involved.
-    '--border=2'
+    '--border=2',
+    # 원본 그림은 게임 좌표(800×600)의 2배 해상도다. 640×480 화면에서 1:1이 되도록 0.4배로 줄인다
+    '--downscale=0.4',
+    # 라즈베리 파이 3(vc4)이 받는 최대 텍스처 크기
+    '--max-width=2048',
+    '--max-height=2048',
 ]
 
 atlases = [

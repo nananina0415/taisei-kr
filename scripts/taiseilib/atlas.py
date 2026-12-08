@@ -250,6 +250,35 @@ class Sprite:
 
         self._trimmed = True
 
+    def downscale(self, factor):
+        # 이미지 픽셀 수를 factor배로 줄인다. scale을 그만큼 키워 화면에 그려지는 크기(virtual_size)는 유지한다.
+        # 가장자리가 어두워지지 않도록 알파를 곱한 상태(RGBa)에서 줄인다.
+        assert self.image is not None
+        assert not self._premultiplied
+
+        if factor >= 1:
+            return
+
+        w, h = self.image.size
+        new_size = (max(1, round(w * factor)), max(1, round(h * factor)))
+
+        if new_size == (w, h):
+            return
+
+        rgba = self.image.convert('RGBA')
+        self.image.close()
+        small = rgba.convert('RGBa').resize(new_size, Image.Resampling.LANCZOS).convert('RGBA')
+        rgba.close()
+        self.image = small
+
+        if self.alphamap_image is not None:
+            alphamap_small = self.alphamap_image.resize(new_size, Image.Resampling.LANCZOS)
+            self.alphamap_image.close()
+            self.alphamap_image = alphamap_small
+            self._check_alphamap()
+
+        self.config['scale'] = '{:.17g}'.format(self.scale * w / new_size[0])
+
     def premultiply(self):
         if self._premultiplied:
             return

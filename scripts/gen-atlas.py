@@ -655,6 +655,7 @@ def gen_atlas(args):
 
         for future in as_completed(sprite_futures):
             sprite = future.result()
+            sprite.downscale(args.downscale)
             sprites[sprite.name] = sprite
             b = get_border(sprite)
             rects[sprite.name] = (
@@ -762,6 +763,9 @@ def main(args):
         help='Maximum atlas bin height (default: 8192)')
     parser.add_argument('--samples', type=int, default=0, metavar='NUM',
         help='How many intermediate sizes to try; increases quality but very slow (default: 0, base size only)')
+
+    parser.add_argument('--downscale', type=float, default=1.0, metavar='FACTOR',
+        help='Shrink sprite images by FACTOR (< 1) while keeping their on-screen size (default: 1, no change)')
 
     parser.add_argument('--border', '-b', type=int, default=1, metavar='WIDTH',
         help='Protective border width around each sprite in pixels (default: 1)')
