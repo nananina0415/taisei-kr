@@ -1,3 +1,5 @@
 
 source = res/fonts/ShareTechMono-Regular.ttf
 size = 14
+
+fallbacks = small_cjk

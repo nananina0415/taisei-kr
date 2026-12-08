@@ -109,9 +109,10 @@ static void ent_draw_item(EntityInterface *ent) {
 		}
 	}
 
-	float alpha = 1;
+	// 아이템 본체는 설정한 투명도(item_alpha)를 곱해 그린다. 화면 위쪽 밖을 알리는 표시는 그대로 둔다
+	float alpha = config_get_float(CONFIG_ITEM_ALPHA);
 	if(i->type == ITEM_PIV && !i->auto_collect) {
-		alpha = clamp(2.0f - (global.frames - i->birthtime) / 60.0f, 0.1f, 1.0f);
+		alpha *= clamp(2.0f - (global.frames - i->birthtime) / 60.0f, 0.1f, 1.0f);
 	}
 
 	r_draw_sprite(&(SpriteParams) {

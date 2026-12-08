@@ -1255,6 +1255,14 @@ MenuData* create_options_menu(void) {
 		b = bind_scale(CONFIG_SCORETEXT_ALPHA, 0, 1, 0.05)
 	);
 
+	add_menu_entry(m, N_("Player shot visibility"), do_nothing,
+		b = bind_scale(CONFIG_PLAYER_SHOT_ALPHA, 0, 1, 0.05)
+	);
+
+	add_menu_entry(m, N_("Item visibility"), do_nothing,
+		b = bind_scale(CONFIG_ITEM_ALPHA, 0, 1, 0.05)
+	);
+
 	add_menu_separator(m);
 
 	add_menu_entry(m, N_("SFX Volume"), do_nothing,

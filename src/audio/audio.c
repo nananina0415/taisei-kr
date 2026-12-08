@@ -75,15 +75,22 @@ static void load_config_files(void) {
 	parse_keyvalue_file_cb(SFX_PATH_PREFIX "volumes.conf", store_sfx_volume, NULL);
 }
 
+// 음량 게이지 값(0~1)을 게인으로 바꾼다. 귀는 소리 크기를 로그로 느끼므로 제곱해서
+// 중간 구간을 줄인다(50%는 게인 0.25, -12dB). 0과 100%의 게인은 그대로다
+static double volume_to_gain(double volume) {
+	return volume * volume;
+}
+
 static bool audio_config_updated(SDL_Event *evt, void *arg) {
 	if(config_get_int(CONFIG_MUTE_AUDIO)) {
 		B.group_set_volume(CHANGROUP_SFX_GAME, 0.0);
 		B.group_set_volume(CHANGROUP_SFX_UI, 0.0);
 		B.group_set_volume(CHANGROUP_BGM, 0.0);
 	} else {
-		B.group_set_volume(CHANGROUP_SFX_GAME, config_get_float(CONFIG_SFX_VOLUME));
-		B.group_set_volume(CHANGROUP_SFX_UI, config_get_float(CONFIG_SFX_VOLUME));
-		B.group_set_volume(CHANGROUP_BGM, config_get_float(CONFIG_BGM_VOLUME));
+		double sfx_gain = volume_to_gain(config_get_float(CONFIG_SFX_VOLUME));
+		B.group_set_volume(CHANGROUP_SFX_GAME, sfx_gain);
+		B.group_set_volume(CHANGROUP_SFX_UI, sfx_gain);
+		B.group_set_volume(CHANGROUP_BGM, volume_to_gain(config_get_float(CONFIG_BGM_VOLUME)));
 	}
 
 	return false;

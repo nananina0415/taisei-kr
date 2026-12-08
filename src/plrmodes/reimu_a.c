@@ -105,7 +105,7 @@ TASK(reimu_spirit_needle, { cmplx pos; cmplx vel; real damage; ShaderProgram *sh
 			.move = trail_move,
 			.draw_rule = trail_draw,
 			.layer = LAYER_PARTICLE_LOW,
-			.flags = PFLAG_NOREFLECT,
+			.flags = PFLAG_NOREFLECT | PFLAG_PLAYERSHOTTRAIL,
 		);
 	}
 }
@@ -126,7 +126,7 @@ static Projectile *reimu_spirit_spawn_ofuda_particle(Projectile *p, int t, real 
 		.move = move_linear(p->move.velocity * rng_range(0.6, 1.0) * vfactor),
 		.draw_rule = pdraw_timeout_scalefade(1, 1.5, 1, 0),
 		.layer = LAYER_PARTICLE_LOW,
-		.flags = PFLAG_NOREFLECT | PFLAG_REQUIREDPARTICLE | PFLAG_MANUALANGLE,
+		.flags = PFLAG_NOREFLECT | PFLAG_REQUIREDPARTICLE | PFLAG_MANUALANGLE | PFLAG_PLAYERSHOTTRAIL,
 		.scale = REIMU_SPIRIT_HOMING_SCALE,
 	);
 }

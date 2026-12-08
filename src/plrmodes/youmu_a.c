@@ -193,7 +193,7 @@ TASK(youmu_mirror_myon_proj, { cmplx pos; cmplx vel; real dmg; Color clr; Shader
 			.draw_rule = myon_draw_proj_trail,
 			.timeout = 10,
 			.move = trail_move,
-			.flags = PFLAG_NOREFLECT | PFLAG_MANUALANGLE,
+			.flags = PFLAG_NOREFLECT | PFLAG_MANUALANGLE | PFLAG_PLAYERSHOTTRAIL,
 			.angle = p->angle,
 			.scale = 0.6,
 		);

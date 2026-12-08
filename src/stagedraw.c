@@ -1599,7 +1599,27 @@ void stage_draw_bottom_text(void) {
 	});
 
 	ReplayState *rst = &global.replay.input;
-	if(rst->replay != NULL && (!stage_is_demo_mode() || rst->play.desync_frame >= 0)) {
+	bool show_replay_info = rst->replay != NULL && (!stage_is_demo_mode() || rst->play.desync_frame >= 0);
+
+	// 실행 환경이 조작 안내(TAISEI_CONTROLS_HINT)를 주면 FPS와 같은 줄 왼쪽에 같은 글꼴로 표시한다.
+	// 그 자리에 리플레이 정보가 나올 때는 표시하지 않는다
+	static const char *controls_hint;
+	static bool controls_hint_read;
+
+	if(!controls_hint_read) {
+		controls_hint = env_get_string_nonempty("TAISEI_CONTROLS_HINT", NULL);
+		controls_hint_read = true;
+	}
+
+	if(controls_hint && !show_replay_info) {
+		text_draw(controls_hint, &(TextParams) {
+			.pos = { 0, SCREEN_H - 0.5 * text_height(font, controls_hint, 0) },
+			.font_ptr = font,
+			.color = RGB(1, 1, 1),
+		});
+	}
+
+	if(show_replay_info) {
 		r_shader_ptr(stagedraw.hud_text.shader);
 		// XXX: does it make sense to use the monospace font here?
 

@@ -475,6 +475,16 @@ static void ent_draw_projectile(EntityInterface *ent) {
 	r_blend(proj->blend);
 	r_shader_ptr(proj->shader);
 
+	// 폭탄을 뺀 플레이어 탄과 그 잔상은 설정한 투명도를 곱해 그리고, 그린 뒤 원래 값으로 되돌린다
+	float opacity = proj->opacity;
+
+	if(
+		(proj->type == PROJ_PLAYER && proj->damage_type != DMG_PLAYER_BOMB) ||
+		(proj->flags & PFLAG_PLAYERSHOTTRAIL)
+	) {
+		proj->opacity *= config_get_float(CONFIG_PLAYER_SHOT_ALPHA);
+	}
+
 #ifdef PROJ_DEBUG
 	static Projectile prev_state;
 	memcpy(&prev_state, proj, sizeof(Projectile));
@@ -488,6 +498,8 @@ static void ent_draw_projectile(EntityInterface *ent) {
 #else
 	proj->draw_rule.func(proj, global.frames - proj->birthtime, proj->draw_rule.args);
 #endif
+
+	proj->opacity = opacity;
 }
 
 real projectile_cull_distance(Projectile *proj) {

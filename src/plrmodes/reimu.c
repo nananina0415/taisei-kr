@@ -69,7 +69,7 @@ Projectile *reimu_common_ofuda_swawn_trail(Projectile *p) {
 		.move = move_linear(p->move.velocity * 0.5),
 		.draw_rule = pdraw_timeout_scalefade(1, 2, 1, 0),
 		.layer = LAYER_PARTICLE_LOW,
-		.flags = PFLAG_NOREFLECT,
+		.flags = PFLAG_NOREFLECT | PFLAG_PLAYERSHOTTRAIL,
 	);
 
 	// TODO maybe replace this with something better looking and less task-hungry

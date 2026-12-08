@@ -80,6 +80,7 @@ typedef enum ProjFlags {
 	PFLAG_NOAUTOREMOVE = (1 << 15),         // [ALL] Don't automatically remove when outside viewport.
 	PFLAG_INDESTRUCTIBLE = (1 << 16),       // [PROJ_ENEMY, PROJ_PLAYER] Projectile doesn't get destroyed on collision.
 	PFLAG_SURGEEFFECT = (1 << 17),          // [ALL] Apply Power Surge effect to this projectile, even when Power Surge is not active
+	PFLAG_PLAYERSHOTTRAIL = (1 << 18),      // [PROJ_PARTICLE] 플레이어 탄의 잔상. 플레이어 탄과 같은 투명도 설정(player_shot_alpha)으로 그린다
 
 	PFLAG_NOSPAWNEFFECTS = PFLAG_NOSPAWNFADE | PFLAG_NOSPAWNFLARE,
 } ProjFlags;

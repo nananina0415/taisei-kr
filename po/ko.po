@@ -5681,6 +5681,14 @@ msgstr "모던"
 msgid "Floating score text visibility"
 msgstr "획득 점수 팝업 표시"
 
+#: src/menu/options.c:1258
+msgid "Player shot visibility"
+msgstr "내 탄 표시"
+
+#: src/menu/options.c:1262
+msgid "Item visibility"
+msgstr "아이템 표시"
+
 #: src/menu/options.c:1260
 msgid "SFX Volume"
 msgstr "효과음 음량"

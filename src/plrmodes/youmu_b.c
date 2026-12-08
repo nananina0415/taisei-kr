@@ -67,7 +67,7 @@ static void youmu_homing_trail(YoumuBController *ctrl, Projectile *p, cmplx v, i
 		.timeout = to,
 		.scale = 0.5,
 		.angle = vrng_angle(R[4]),
-		.flags = PFLAG_NOREFLECT | PFLAG_PLRSPECIALPARTICLE | PFLAG_MANUALANGLE,
+		.flags = PFLAG_NOREFLECT | PFLAG_PLRSPECIALPARTICLE | PFLAG_MANUALANGLE | PFLAG_PLAYERSHOTTRAIL,
 		.layer = LAYER_PARTICLE_MID,
 	);
 
@@ -78,7 +78,7 @@ static void youmu_homing_trail(YoumuBController *ctrl, Projectile *p, cmplx v, i
 		.move = move_asymptotic_simple(-0.5*v*cdir(0.2*sin(u+3*re(p->pos)/VIEWPORT_W*M_TAU) + 0.2*cos(u+3*im(p->pos)/VIEWPORT_H*M_TAU)), 2),
 		.draw_rule = pdraw_timeout_scalefade_exp(0.5+0.5*I, 3+7*I, 1, 0, 2),
 		.timeout = to,
-		.flags = PFLAG_NOREFLECT,
+		.flags = PFLAG_NOREFLECT | PFLAG_PLAYERSHOTTRAIL,
 		.layer = LAYER_PARTICLE_LOW,
 	);
 }
@@ -243,7 +243,7 @@ TASK(youmu_orb_homing_spirit_expire, { BoxedProjectile p; }) {
 		.pos = p->pos,
 		.move = p->move,
 		.angle = p->angle,
-		.flags = PFLAG_NOREFLECT | PFLAG_REQUIREDPARTICLE | PFLAG_MANUALANGLE,
+		.flags = PFLAG_NOREFLECT | PFLAG_REQUIREDPARTICLE | PFLAG_MANUALANGLE | PFLAG_PLAYERSHOTTRAIL,
 		.layer = LAYER_PLAYER_SHOT,
 	);
 }

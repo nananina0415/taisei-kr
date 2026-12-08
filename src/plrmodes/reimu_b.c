@@ -426,7 +426,7 @@ TASK(reimu_dream_needle, {
 			.move = move_linear(p->move.velocity * 0.8),
 			.draw_rule = pdraw_timeout_scalefade(0, 3, 1, 0),
 			.layer = LAYER_PARTICLE_LOW,
-			.flags = PFLAG_NOREFLECT,
+			.flags = PFLAG_NOREFLECT | PFLAG_PLAYERSHOTTRAIL,
 		);
 
 		YIELD;

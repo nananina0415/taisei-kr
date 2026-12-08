@@ -439,6 +439,8 @@ static bool events_handler_key_down(SDL_Event *event, void *arg) {
 		{ config_get_int(CONFIG_KEY_LEFT), TE_MENU_CURSOR_LEFT },
 		{ config_get_int(CONFIG_KEY_SHOT), TE_MENU_ACCEPT },
 		{ config_get_int(CONFIG_KEY_BOMB), TE_MENU_ABORT },
+		// 조이스틱 한 버튼이 스페셜과 메뉴 취소를 함께 맡도록 스페셜 키도 메뉴 취소로 받는다
+		{ config_get_int(CONFIG_KEY_SPECIAL), TE_MENU_ABORT },
 
 		{SDL_SCANCODE_UNKNOWN, -1}
 	};
