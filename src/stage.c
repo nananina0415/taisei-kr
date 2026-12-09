@@ -76,6 +76,7 @@ static StageSceneState *_current_stage_state;  // TODO remove this shitty hack
 
 #define BGM_FADE_LONG (2.0 * FADE_TIME / (double)FPS)
 #define BGM_FADE_SHORT (FADE_TIME / (double)FPS)
+#define DEMO_PREVIEW_TICKS (10 * FPS)
 
 static inline bool is_quickloading(StageSceneState *state) {
 	return state->quicksave && state->quicksave == global.replay.input.replay;
@@ -997,8 +998,8 @@ static void process_input(StageSceneState *state);
 #define WARMUP_TIMEOUT       (10 * HRTIME_RESOLUTION)
 
 static bool stage_warmup_needed(StageSceneState *state) {
-	// 빨리 감기(퀵로드·리플레이 건너뛰기)와 리플레이 검증에서는 기다리지 않는다
-	return !global.is_replay_verification && !should_skip_frame(state);
+	// 리플레이 검증(화면 없음)에서는 기다리지 않는다
+	return !global.is_replay_verification;
 }
 
 // 준비 단계의 로직 틱. 스테이지를 시작해도 되면 true를 돌려준다
@@ -1156,7 +1157,8 @@ static SceneAction stage_scene_logic(void *arg) {
 	StageSceneState *state = arg;
 	StageInfo *stage = state->stage;
 
-	if(!state->warmup.done) {
+	// 빨리 감기(데모 앞부분·퀵로드) 중에는 그대로 진행하고, 끝난 뒤 준비 단계를 거친다
+	if(!state->warmup.done && !should_skip_frame(state)) {
 		if(!stage_warmup_needed(state) || stage_warmup_logic(state)) {
 			state->warmup.done = true;
 		} else {
@@ -1216,7 +1218,9 @@ static SceneAction stage_scene_logic(void *arg) {
 			ReplayEvent *last_event = dynarray_get_ptr(
 				&rstg->events, rstg->events.num_elements - 1);
 
-			if(
+			if(stage_is_demo_mode() && global.frames - (int64_t)rstg->skip_frames >= DEMO_PREVIEW_TICKS) {
+				stage_finish(GAMEOVER_ABORT);
+			} else if(
 				global.frames == last_event->frame - FADE_TIME &&
 				last_event->type != EV_RESUME
 			) {
@@ -1284,7 +1288,9 @@ static void stage_scene_render(void *arg) {
 	StageSceneState *state = arg;
 	StageInfo *stage = state->stage;
 
-	if(!state->warmup.done) {
+	// 준비 단계와 빨리 감기 중에는 스테이지를 그리지 않고 로딩 문구만 그린다.
+	// 빨리 감기 중 스테이지를 그리면 화면이 드문드문 바뀌어 렉처럼 보이고, 그리는 시간만큼 빨리 감기도 늦어진다
+	if(!state->warmup.done || should_skip_frame(state)) {
 		stage_warmup_render(state);
 		draw_transition();
 		return;
