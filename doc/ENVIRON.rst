@@ -363,6 +363,36 @@ Frame Dump Mode
    will encode faster. Larger values may create a large backlog of frames to encode that will consume a lot of RAM,
    depending on your CPU’s capabilities.
 
+taisei-kr (NNIX on PI)
+~~~~~~~~~~~~~~~~~~~~~~
+
+이 절의 변수는 taisei-kr 포크에만 있다. 라즈베리 파이 실행 파일은 ``apps/taisei/pi/platform.c``\ 가 ``TAISEI_FULLSCREEN_EXCLUSIVE``, ``TAISEI_LETTERBOX``, ``TAISEI_CONTROLS_HINT``, ``TAISEI_FRAME_STATS``\ 를 정해 실행한다.
+
+``TAISEI_FULLSCREEN_EXCLUSIVE``
+   | Default: ``0``
+
+   ``1``\ 이고 전체 화면이면, 바탕 화면 해상도 대신 설정의 해상도(``vid_width``\ ×\ ``vid_height``)에 가장 가까운 화면 모드로 바꿔 띄운다.
+
+``TAISEI_LETTERBOX``
+   | Default: unset
+
+   ``왼쪽,위,오른쪽,아래`` 형식으로 640×480 화면 기준에서 그리지 않고 검게 둘 가장자리 화소 수를 정한다. 값이 있으면 뷰포트를 그 안 영역으로 두고 화면비를 다시 맞추지 않는다. 모니터가 화면을 4:3이 아닌 패널에 늘려 표시할 때 그 안이 4:3으로 보이게 하는 용도다. 실제 화면 크기가 640×480과 다르면 같은 비율로 옮긴다. 형식이 맞지 않으면 오류를 기록하고 쓰지 않는다.
+
+``TAISEI_CONTROLS_HINT``
+   | Default: unset
+
+   값이 있으면 스테이지 화면 맨 아래 FPS 줄 왼쪽에 같은 글꼴로 그 문자열을 보인다. 그 자리에 리플레이 정보가 나올 때는 보이지 않는다.
+
+``TAISEI_FRAME_STATS``
+   | Default: ``0``
+
+   ``1``\ 이면 5초마다 초당 로직 틱·렌더 수와 한 바퀴의 구간별 시간(대기·로직·그리기·화면 표시의 평균과 최대, ms)을 로그에 남긴다.
+
+``TAISEI_CAPTURE_FRAMES``
+   | Default: unset
+
+   ``파일 이름 앞부분;프레임,프레임,...`` 형식이다. 스테이지 프레임(``global.frames``)이 목록의 값에 이르면 화면을 ``<앞부분><프레임 8자리>.png``\ 로 저장하고, 마지막 프레임을 저장한 뒤 60프레임 뒤에 끝낸다. 프레임은 오름차순으로 적는다. 렌더러가 건너뛴 프레임은 경고를 남기고 넘어간다. 렌더러 비교(``apps/taisei/compare_frames.py``)에 쓴다.
+
 Miscellaneous
 ~~~~~~~~~~~~~
 
