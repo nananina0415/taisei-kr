@@ -1019,13 +1019,13 @@ void stage_draw_viewport(void) {
 	// CAUTION: Very intricate pixel perfect scaling that will ruin your day.
 	float facw = dest_vp.w / SCREEN_W;
 	float fach = dest_vp.h / SCREEN_H;
-	// fach is equal to facw up to roundoff error.
-	float scale = fach;
+	// 4:3 뷰포트에서는 facw와 fach가 반올림 오차만큼만 다르다. 레터박스(TAISEI_LETTERBOX)를 쓰면 뷰포트가 4:3이 아니어서
+	// 두 배율이 다르므로, 맵이 자기 자리를 채우도록 가로는 facw, 세로는 fach로 늘린다
 
 	r_mat_mv_push();
 	r_mat_mv_scale(1/facw, 1/fach, 1);
 	r_mat_mv_translate(roundf(facw * VIEWPORT_X), roundf(fach * VIEWPORT_Y), 0);
-	r_mat_mv_scale(roundf(scale * VIEWPORT_W), roundf(scale * VIEWPORT_H), 1);
+	r_mat_mv_scale(roundf(facw * VIEWPORT_W), roundf(fach * VIEWPORT_H), 1);
 	r_mat_mv_translate(0.5, 0.5, 0);
 	r_draw_quad();
 	r_mat_mv_pop();

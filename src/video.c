@@ -296,9 +296,57 @@ static IntExtent video_get_screen_framebuffer_size(void) {
 	return s;
 }
 
+// TAISEI_LETTERBOX="왼쪽,위,오른쪽,아래": 640×480 화면 기준으로 그리지 않고 검게 둘 가장자리 화소 수.
+// 모니터가 화면을 4:3이 아닌 패널에 늘려 표시할 때(nnix-on-pi), 그 안 영역을 4:3 화면으로 쓴다.
+// 실제 화면 크기가 640×480과 다르면 같은 비율로 옮긴다
+#define LETTERBOX_REF_WIDTH  640.0f
+#define LETTERBOX_REF_HEIGHT 480.0f
+
+typedef struct VideoLetterbox {
+	bool enabled;
+	// 화면 크기에 대한 비율
+	float left, top, right, bottom;
+} VideoLetterbox;
+
+static const VideoLetterbox *video_letterbox(void) {
+	static VideoLetterbox letterbox;
+	static bool parsed;
+
+	if(!parsed) {
+		parsed = true;
+		const char *spec = env_get("TAISEI_LETTERBOX", NULL);
+		int l, t, r, b;
+
+		if(spec && sscanf(spec, "%d,%d,%d,%d", &l, &t, &r, &b) == 4 &&
+			l >= 0 && t >= 0 && r >= 0 && b >= 0 &&
+			l + r < LETTERBOX_REF_WIDTH && t + b < LETTERBOX_REF_HEIGHT
+		) {
+			letterbox = (VideoLetterbox) {
+				.enabled = true,
+				.left = l / LETTERBOX_REF_WIDTH,
+				.top = t / LETTERBOX_REF_HEIGHT,
+				.right = r / LETTERBOX_REF_WIDTH,
+				.bottom = b / LETTERBOX_REF_HEIGHT,
+			};
+			log_info("Letterbox: %i,%i,%i,%i (%gx%g)", l, t, r, b, LETTERBOX_REF_WIDTH, LETTERBOX_REF_HEIGHT);
+		} else if(spec && *spec) {
+			log_error("TAISEI_LETTERBOX: expected \"left,top,right,bottom\"");
+		}
+	}
+
+	return &letterbox;
+}
+
 static FloatExtent video_get_viewport_size_for_framebuffer(IntExtent framebuffer_size) {
 	float w = framebuffer_size.w;
 	float h = framebuffer_size.h;
+	const VideoLetterbox *lb = video_letterbox();
+
+	if(lb->enabled) {
+		// 레터박스 안이 모니터에서 4:3으로 보이므로 화면비를 다시 맞추지 않는다
+		return (FloatExtent) { w * (1 - lb->left - lb->right), h * (1 - lb->top - lb->bottom) };
+	}
+
 	float r = w / h;
 
 	if(r > VIDEO_ASPECT_RATIO) {
@@ -312,6 +360,15 @@ static FloatExtent video_get_viewport_size_for_framebuffer(IntExtent framebuffer
 
 static void video_get_viewport_for_framebuffer(FloatRect *vp, IntExtent framebuffer_size) {
 	vp->extent = video_get_viewport_size_for_framebuffer(framebuffer_size);
+	const VideoLetterbox *lb = video_letterbox();
+
+	if(lb->enabled) {
+		// 뷰포트 원점은 화면 왼쪽 아래다
+		vp->x = (int)(framebuffer_size.w * lb->left);
+		vp->y = (int)(framebuffer_size.h * lb->bottom);
+		return;
+	}
+
 	vp->x = (int)((framebuffer_size.w - vp->w) * 0.5);
 	vp->y = (int)((framebuffer_size.h - vp->h) * 0.5);
 }
