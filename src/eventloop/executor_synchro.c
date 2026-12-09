@@ -677,8 +677,67 @@ static bool decide_low_latency(FramePacer *pacer, uint target_fps) {
 	return true;
 }
 
+// TAISEI_FRAME_STATS가 켜져 있으면 몇 초마다 한 바퀴의 구간별 시간(대기·로직·그리기·화면 표시)을 로그에 남긴다
+#define FRAME_STATS_INTERVAL (5 * HRTIME_RESOLUTION)
+
+typedef struct FrameStatsSpan {
+	hrtime_t sum;
+	hrtime_t max;
+} FrameStatsSpan;
+
+typedef struct FrameStats {
+	hrtime_t window_start;
+	uint loops;
+	uint ticks;
+	uint renders;
+	FrameStatsSpan wait;
+	FrameStatsSpan logic;
+	FrameStatsSpan render;
+	FrameStatsSpan present;
+} FrameStats;
+
+static void frame_stats_add(FrameStatsSpan *s, hrtime_t t) {
+	s->sum += t;
+	s->max = max(s->max, t);
+}
+
+static void frame_stats_report(FrameStats *st, hrtime_t now) {
+	if(!st->window_start) {
+		*st = (FrameStats) { .window_start = now };
+		return;
+	}
+
+	hrtime_t span = now - st->window_start;
+
+	if(span < FRAME_STATS_INTERVAL) {
+		return;
+	}
+
+	double secs = (double)span / HRTIME_RESOLUTION;
+	#define AVG_MS(s, n) ((n) ? SDL_NS_TO_MS((double)(s).sum) / (n) : 0.0)
+	#define MAX_MS(s) SDL_NS_TO_MS((double)(s).max)
+
+	log_info(
+		"Frame stats %.1fs: ticks %.1f/s, renders %.1f/s, loops %u | "
+		"wait %.1f/%.1f, logic %.1f/%.1f, render %.1f/%.1f, present %.1f/%.1f ms (avg/max)",
+		secs, st->ticks / secs, st->renders / secs, st->loops,
+		AVG_MS(st->wait, st->loops), MAX_MS(st->wait),
+		AVG_MS(st->logic, st->loops), MAX_MS(st->logic),
+		AVG_MS(st->render, st->renders), MAX_MS(st->render),
+		AVG_MS(st->present, st->renders), MAX_MS(st->present)
+	);
+
+	#undef AVG_MS
+	#undef MAX_MS
+
+	*st = (FrameStats) { .window_start = now };
+}
+
 void eventloop_run(void) {
 	assert(thread_current_is_main());
+
+	bool frame_stats_enabled = env_get("TAISEI_FRAME_STATS", false);
+	FrameStats frame_stats = {};
 
 	if(evloop.current_scene == NULL) {
 		return;
@@ -744,6 +803,7 @@ void eventloop_run(void) {
 		hrtime_t next_deadline;
 		hrtime_t approx_frametime = HRTIME_RESOLUTION / evloop.frame_times.target_fps;
 		uint logic_ticks = 1;
+		hrtime_t pace_begin_time = time_get();
 
 		if(pacer.current_mode != pacer.prev_mode || evloop.frame_times.target_fps != scene->target_fps) {
 			evloop.frame_times.target_fps = scene->target_fps;
@@ -792,6 +852,13 @@ void eventloop_run(void) {
 		hrtime_t work_begin_time = time_get();
 		global.fps.busy.last_update_time = work_begin_time;
 
+		if(frame_stats_enabled) {
+			frame_stats_report(&frame_stats, work_begin_time);
+			frame_stats.loops++;
+			frame_stats.ticks += logic_ticks;
+			frame_stats_add(&frame_stats.wait, work_begin_time - pace_begin_time);
+		}
+
 		if(!scene_start_time) {
 			scene_start_time = work_begin_time;
 		}
@@ -801,6 +868,10 @@ void eventloop_run(void) {
 		auto prev_scene = scene;
 		scene_logic_ticks += logic_ticks;
 		SceneAction laction = run_logic(&scene, logic_ticks);
+
+		if(frame_stats_enabled) {
+			frame_stats_add(&frame_stats.logic, time_get() - work_begin_time);
+		}
 
 		if(scene != prev_scene) {
 			scene_start_time = work_begin_time;
@@ -828,6 +899,7 @@ void eventloop_run(void) {
 		frame_num += logic_ticks;
 
 		if(should_render_frame(prev_frame_num, frame_num)) {
+			hrtime_t render_begin_time = time_get();
 			scene_render_frame(scene);
 
 			hrtime_t work_end_time = time_get();
@@ -837,7 +909,14 @@ void eventloop_run(void) {
 			prev_present_start_time = work_end_time;
 
 			r_present_frame();
-			fpscounter_update(&global.fps.render, time_get());
+			hrtime_t present_end_time = time_get();
+			fpscounter_update(&global.fps.render, present_end_time);
+
+			if(frame_stats_enabled) {
+				frame_stats.renders++;
+				frame_stats_add(&frame_stats.render, work_end_time - render_begin_time);
+				frame_stats_add(&frame_stats.present, present_end_time - work_end_time);
+			}
 		} else {
 			prev_present_start_time = time_get();
 			prev_work_time = prev_present_start_time - work_begin_time;
