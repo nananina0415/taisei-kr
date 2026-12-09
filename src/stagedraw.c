@@ -70,6 +70,9 @@ static struct {
 		float target_alpha;
 	} clear_screen;
 
+	// 배경을 새로 그리지 않고 직전 배경을 그대로 쓸 수 있는 남은 렌더 수(StageProcs.bg_redraw_interval)
+	uint bg_reuse_left;
+
 	bool framerate_graphs;
 	bool objpool_stats;
 
@@ -365,6 +368,9 @@ void stage_draw_init(void) {
 
 	stagedraw.clear_screen.alpha = 0;
 	stagedraw.clear_screen.target_alpha = 0;
+
+	// 스테이지의 첫 렌더는 배경을 반드시 새로 그린다
+	stagedraw.bg_reuse_left = 0;
 
 	events_register_handler(&(EventHandler) {
 		stage_draw_event, NULL, EPRIO_SYSTEM,
@@ -1054,15 +1060,81 @@ static void set_bg_color_filter_uniforms(void) {
 	r_uniform_vec3_vec("filter_offset", offset);
 }
 
+// TAISEI_FRAME_STATS가 켜져 있으면 5초마다 스테이지 그리기의 단계별 평균 시간을 로그에 남긴다
+// TAISEI_FRAME_STATS=2이면 단계마다 GPU 작업이 끝날 때까지 기다려(glFinish) 단계별 GPU 시간까지 잰다(측정용, 느려진다)
+static struct {
+	hrtime_t window_start;
+	hrtime_t bg, objects, post, screen;
+	uint frames;
+	int enabled;
+	void (*finish)(void);
+} draw_stats = { .enabled = -1 };
+
+static void draw_stats_finish(void) {
+	if(draw_stats.finish) {
+		draw_stats.finish();
+	}
+}
+
+static void draw_stats_report(hrtime_t now) {
+	if(draw_stats.enabled < 0) {
+		draw_stats.enabled = env_get("TAISEI_FRAME_STATS", 0);
+
+		if(draw_stats.enabled > 1) {
+			draw_stats.finish = (void (*)(void))SDL_GL_GetProcAddress("glFinish");
+		}
+	}
+
+	if(!draw_stats.enabled) {
+		return;
+	}
+
+	if(!draw_stats.window_start) {
+		draw_stats.window_start = now;
+		return;
+	}
+
+	if(now - draw_stats.window_start < 5 * HRTIME_RESOLUTION || !draw_stats.frames) {
+		return;
+	}
+
+	double n = draw_stats.frames;
+	log_info("Draw stats (%u frames): bg %.1f, objects %.1f, overlay+post %.1f, screen+hud %.1f ms (avg)",
+		draw_stats.frames,
+		SDL_NS_TO_MS((double)draw_stats.bg) / n,
+		SDL_NS_TO_MS((double)draw_stats.objects) / n,
+		SDL_NS_TO_MS((double)draw_stats.post) / n,
+		SDL_NS_TO_MS((double)draw_stats.screen) / n
+	);
+
+	draw_stats.window_start = now;
+	draw_stats.bg = draw_stats.objects = draw_stats.post = draw_stats.screen = 0;
+	draw_stats.frames = 0;
+}
+
 void stage_draw_scene(StageInfo *stage) {
 	FBPair *background = stage_get_fbpair(FBPAIR_BG);
 	FBPair *foreground = stage_get_fbpair(FBPAIR_FG);
 
 	bool draw_bg = !config_get_int(CONFIG_NO_STAGEBG);
 
+	draw_stats_finish();
+	hrtime_t t0 = time_get();
+	draw_stats_report(t0);
+
 	if(draw_bg) {
-		stage_render_bg(stage);
+		if(stagedraw.bg_reuse_left > 0) {
+			// background->front에 남아 있는 직전 배경을 아래에서 그대로 깐다
+			--stagedraw.bg_reuse_left;
+		} else {
+			stage_render_bg(stage);
+			uint interval = stage->procs->bg_redraw_interval;
+			stagedraw.bg_reuse_left = interval > 1 ? interval - 1 : 0;
+		}
 	}
+
+	draw_stats_finish();
+	hrtime_t t1 = time_get();
 
 	// prepare for 2D rendering into the game viewport framebuffer
 	r_framebuffer(foreground->back);
@@ -1092,6 +1164,9 @@ void stage_draw_scene(StageInfo *stage) {
 	stage_draw_objects();
 
 	end_viewport_shake();
+
+	draw_stats_finish();
+	hrtime_t t2 = time_get();
 
 	// prepare to apply postprocessing
 	fbpair_swap(foreground);
@@ -1123,6 +1198,9 @@ void stage_draw_scene(StageInfo *stage) {
 
 	stagedraw.current_postprocess_fbpair = NULL;
 
+	draw_stats_finish();
+	hrtime_t t3 = time_get();
+
 	// prepare for 2D rendering into the main framebuffer (actual screen)
 	r_framebuffer(video_get_screen_framebuffer());
 	set_ortho(SCREEN_W, SCREEN_H);
@@ -1138,6 +1216,16 @@ void stage_draw_scene(StageInfo *stage) {
 
 	// draw "bottom text" (FPS, replay info, etc.)
 	stage_draw_bottom_text();
+
+	if(draw_stats.enabled > 0) {
+		draw_stats_finish();
+		hrtime_t t4 = time_get();
+		draw_stats.bg += t1 - t0;
+		draw_stats.objects += t2 - t1;
+		draw_stats.post += t3 - t2;
+		draw_stats.screen += t4 - t3;
+		draw_stats.frames++;
+	}
 }
 
 #define HUD_X_PADDING 16

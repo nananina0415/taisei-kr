@@ -40,6 +40,8 @@ struct StageProcs {
 	ShaderRule *shader_rules;
 	ShaderRule *postprocess_rules;
 	StageProcs *spellpractice_procs;
+	// 배경을 렌더 몇 번에 한 번 새로 그릴지(0·1이면 매번). 건너뛴 렌더는 직전 배경을 그대로 쓴다
+	uint bg_redraw_interval;
 };
 
 typedef enum StageTitleType {

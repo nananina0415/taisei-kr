@@ -58,7 +58,7 @@ static void stage3_bg_setup_pbr_env(Camera3D *cam, PBREnvironment *env) {
 	glm_vec3_copy(dd->ambient_color, env->ambient_color);
 	glm_vec3_copy(dd->environment_color, env->environment_color);
 	camera3d_apply_inverse_transforms(cam, env->cam_inverse_transform);
-	env->environment_map = stage3_draw_data->envmap;
+	// 환경 반사(environment_map)는 넣지 않는다: 라즈베리 파이에서 배경 시간의 약 37%를 쓰지만 화면 차이는 거의 없다
 	env->disable_tonemap = true;
 }
 
@@ -109,8 +109,6 @@ void stage3_drawsys_init(void) {
 	pbr_load_model(&stage3_draw_data->models.ground, "stage3/ground", "stage3/ground");	pbr_load_model(&stage3_draw_data->models.leaves, "stage3/leaves", "stage3/leaves");
 	pbr_load_model(&stage3_draw_data->models.rocks,  "stage3/rocks",  "stage3/rocks");
 	pbr_load_model(&stage3_draw_data->models.trees,  "stage3/trees",  "stage3/trees");
-
-	stage3_draw_data->envmap = res_texture("stage3/envmap");
 }
 
 void stage3_drawsys_shutdown(void) {

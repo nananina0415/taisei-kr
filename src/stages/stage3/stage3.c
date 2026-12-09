@@ -60,6 +60,9 @@ struct stage3_spells_s stage3_spells = {
 	},
 };
 
+// 숲 배경은 렌더 두 번에 한 번만 새로 그린다(라즈베리 파이에서 배경 한 장이 렌더 예산을 넘는다)
+#define STAGE3_BG_REDRAW_INTERVAL 2
+
 static void stage3_start(void) {
 	stage3_drawsys_init();
 	stage3_bg_init_fullstage();
@@ -99,8 +102,6 @@ static void stage3_preload(ResourceGroup *rg) {
 	res_group_preload(rg, RES_BGM, RESF_OPTIONAL, "stage3", "stage3boss", NULL);
 	res_group_preload(rg, RES_TEXTURE, RESF_DEFAULT,
 		"fractal_noise",
-		"ibl_brdf_lut",
-		"stage3/envmap",
 		"stage3/spellbg1",
 		"stage3/wspellbg",
 		"stage3/wspellclouds",
@@ -149,6 +150,7 @@ StageProcs stage3_procs = {
 	.preload = stage3_preload,
 	.shader_rules = stage3_bg_effects,
 	.postprocess_rules = stage3_postprocess,
+	.bg_redraw_interval = STAGE3_BG_REDRAW_INTERVAL,
 	.spellpractice_procs = &(StageProcs) {
 		.begin = stage3_spellpractice_start,
 		.draw = stage3_draw,
@@ -156,5 +158,6 @@ StageProcs stage3_procs = {
 		.preload = stage3_preload,
 		.shader_rules = stage3_bg_effects,
 		.postprocess_rules = stage3_postprocess,
+		.bg_redraw_interval = STAGE3_BG_REDRAW_INTERVAL,
 	},
 };

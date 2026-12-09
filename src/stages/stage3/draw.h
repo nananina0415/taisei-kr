@@ -20,8 +20,6 @@ typedef struct Stage3DrawData {
 		PBRModel trees;
 	} models;
 
-	Texture *envmap;
-
 	vec3 environment_color;
 	vec3 ambient_color;
 	vec4 fog_color;
